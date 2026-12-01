@@ -754,12 +754,19 @@ async function load() {
     const r = await fetch('api/items', {cache:'no-store'});
     j = await r.json();
   } else {
-    const [groups, sents] = await Promise.all([
+    const [groups, sents, seed] = await Promise.all([
       fetch('data.json', {cache:'no-store'}).then(r => r.json()),
-      fetch('sentences.json', {cache:'no-store'}).then(r => r.json()).catch(() => [])
+      fetch('sentences.json', {cache:'no-store'}).then(r => r.json()).catch(() => []),
+      fetch('seed.json', {cache:'no-store'}).then(r => r.json()).catch(() => null)
     ]);
     SENTS = sents || [];
-    j = { groups: groups, saved: readSavedLocal() };
+    let saved = readSavedLocal();
+    // 首次访问：用内置种子数据填满，之后以本地记录为准
+    if (!Object.keys(saved).length && seed && seed.saved && Object.keys(seed.saved).length) {
+      saved = seed.saved;
+      writeSavedLocal(saved);
+    }
+    j = { groups: groups, saved: saved };
   }
   DATA = j.groups; SAVED = j.saved || {};
   // 笔记视图的文件夹、选择视图的分类都默认折叠：openFolders / openGroups 初始为空
