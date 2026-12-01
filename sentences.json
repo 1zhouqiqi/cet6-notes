@@ -1,0 +1,167 @@
+[
+  {
+    "id": "01",
+    "zh": "中华民族崇尚自强自立的精神，这一精神深植于中国文化之中，是民族生存与发展的重要支撑。",
+    "versions": [
+      {
+        "label": "结构分最高",
+        "tag": "struct",
+        "en": "The Chinese nation advocates the spirit of self-reliance and self-improvement, a spirit deeply rooted in Chinese culture and serving as an important support for the nation's survival and development.",
+        "analysis": [
+          "主干：The Chinese nation（主）+ advocates（谓）+ the spirit…（宾）",
+          "同位语 a spirit… 顶替“这一精神”，省掉另起一句",
+          "两个分词并列修饰 a spirit：deeply rooted in… + serving as…",
+          "结果：三个分句压成一条主谓链，一句话到底"
+        ]
+      },
+      {
+        "label": "词汇分最高",
+        "tag": "lexis",
+        "en": "The Chinese nation upholds the spirit of self-reliance and self-improvement, which is ingrained in Chinese culture and constitutes a vital pillar for the nation's survival and development.",
+        "analysis": [
+          "upholds 推崇、坚守（比 values 正式，带维护感）",
+          "ingrained 深植（比 rooted 更强调潜移默化）",
+          "constitutes 构成（替代 is，书面）",
+          "vital pillar 重要支柱（比 important support 有分量）",
+          "self-reliance and self-improvement 自强自立（固定搭配，顺序不能反）"
+        ]
+      },
+      {
+        "label": "均衡（推荐）",
+        "tag": "balanced",
+        "en": "The Chinese nation values the spirit of self-reliance and self-improvement, which is deeply rooted in Chinese culture and serves as a vital pillar for the nation's survival and development.",
+        "analysis": [
+          "主谓一致：the Chinese nation 是单数 → serves 必须加 s",
+          "介词：rooted 后只能跟 in，不能写 into",
+          "which 指代 the spirit，不是 the nation",
+          "support / pillar 可数：an important support、a vital pillar，冠词不能漏",
+          "survival 不可数，不加 s"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "zh": "改革开放以来，中国在自强不息的征程上，持续加大科研投入，在信息技术、人工智能、航天工程等领域不断取得新突破。",
+    "versions": [
+      {
+        "label": "结构分最高",
+        "tag": "struct",
+        "en": "Since the reform and opening up, China, on its journey of unremitting self-improvement, has continuously increased its investment in scientific research and kept making new breakthroughs in fields such as information technology, artificial intelligence and space engineering.",
+        "analysis": [
+          "时间状语：Since the reform and opening up 放句首，后面用逗号断开",
+          "插入语：on its journey of… 夹在主语 China 后面，两个逗号夹住",
+          "谓语并列：has increased… and kept making…（两个动词共用 has）",
+          "介词短语收尾：in fields such as A, B and C"
+        ]
+      },
+      {
+        "label": "词汇分最高",
+        "tag": "lexis",
+        "en": "Since the reform and opening up, China has stepped up investment in scientific research on its journey of unremitting self-improvement, scoring a series of new breakthroughs in such fields as information technology, artificial intelligence and aerospace engineering.",
+        "analysis": [
+          "stepped up 加大（比 increased 更有力度）",
+          "unremitting 不懈的（对应“自强不息”）",
+          "scoring 取得（分词作结果状语，替代 and made）",
+          "a series of 一系列（量化突破）",
+          "aerospace 航空航天（比 space 更专业）"
+        ]
+      },
+      {
+        "label": "均衡（推荐）",
+        "tag": "balanced",
+        "en": "Since the reform and opening up, China has boosted its investment in scientific research on the journey of unremitting self-improvement and made new breakthroughs in information technology, artificial intelligence and space engineering.",
+        "analysis": [
+          "时态：Since + 时间点 → 主句必须用现在完成时 has boosted",
+          "介词：investment 后固定用 in，不是 on / for",
+          "介词：on the journey，不能用 in the journey",
+          "三项并列：A, B and C，最后一项前才用 and",
+          "breakthrough 可数：new breakthroughs 要加 s"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "zh": "5G 网络覆盖全国，远程医疗发展迅速，电子支付的使用全球领先，嫦娥探月工程展现了航天领域引人注目的发展。",
+    "versions": [
+      {
+        "label": "结构分最高",
+        "tag": "struct",
+        "en": "With 5G networks covering the whole country and telemedicine developing rapidly, China leads the world in the use of electronic payments, while the Chang'e lunar exploration program has showcased the remarkable progress made in the space field.",
+        "analysis": [
+          "开头 With + 名词 + 分词：5G networks covering…、telemedicine developing… 两个独立主格并列，把前两个短句压成状语",
+          "主句：China（主）+ leads（谓）+ the world（宾）+ in the use of…（状）",
+          "while 引出对比，把第四个分句挂到主句后面，主次分明",
+          "made in… 过去分词作后置定语，修饰 the remarkable progress"
+        ]
+      },
+      {
+        "label": "词汇分最高",
+        "tag": "lexis",
+        "en": "5G networks have been rolled out across the country, telemedicine is booming, electronic payments are the most widely used in the world, and the Chang'e lunar exploration program has highlighted China's eye-catching advances in aerospace.",
+        "analysis": [
+          "rolled out 全面铺开（比 cover 更有推进感）",
+          "booming 蓬勃发展（比 developing rapidly 更有力）",
+          "the most widely used 使用最广泛（换一种说法表达“全球领先”）",
+          "highlighted 凸显（替代 showed）",
+          "eye-catching 引人注目的（正对原文“引人注目”）",
+          "advances in aerospace 航天领域的进展（比 progress in space 更专业）"
+        ]
+      },
+      {
+        "label": "均衡（推荐）",
+        "tag": "balanced",
+        "en": "5G networks now cover the whole country, and telemedicine is developing rapidly. The use of electronic payments leads the world, and the Chang'e lunar exploration program has showcased remarkable progress in the country's space industry.",
+        "analysis": [
+          "拆成两句：四个分句硬用逗号连会形成 comma splice，分成两句最安全",
+          "the use of electronic payments 用名词短语，比 people use electronic payments 更书面",
+          "leads the world 用一般现在时表示客观事实，不要用完成时",
+          "the Chang'e lunar exploration program 是专有名词，Chang'e 用拼音，program 小写",
+          "progress 不可数：不加 s，也不加 a"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "zh": "自强自主精神成为推动国家现代化进程的强大动力，激励着中国人民为实现民族复兴的中国梦不断奋进。",
+    "versions": [
+      {
+        "label": "结构分最高",
+        "tag": "struct",
+        "en": "The spirit of self-reliance and self-improvement has become a powerful driving force for the country's modernization, inspiring the Chinese people to press ahead for the Chinese Dream of national rejuvenation.",
+        "analysis": [
+          "主句：The spirit…（主）+ has become（系动词）+ a powerful driving force（表语）",
+          "for the country's modernization 介词短语作后置定语，限定是什么的动力",
+          "inspiring… 现在分词作结果状语，把第二个分句挂到主句后面，不用 and 另起一句",
+          "to press ahead 不定式作宾语补足语，说明激励他们去做什么"
+        ]
+      },
+      {
+        "label": "词汇分最高",
+        "tag": "lexis",
+        "en": "The spirit of self-reliance and self-improvement has grown into a mighty engine of the country's modernization, spurring the Chinese people to strive ceaselessly for the Chinese Dream of national rejuvenation.",
+        "analysis": [
+          "grown into 成长为（比 become 有过程感）",
+          "mighty engine 强大引擎（比 powerful driving force 更形象）",
+          "spurring 激励、鞭策（比 inspiring 更有推力）",
+          "strive ceaselessly 不断奋进（对应“不断奋进”的两个词）",
+          "national rejuvenation 民族复兴（固定译法，rejuvenation 不可数）"
+        ]
+      },
+      {
+        "label": "均衡（推荐）",
+        "tag": "balanced",
+        "en": "The spirit of self-reliance and self-improvement has become a powerful driving force for the country's modernization and inspires the Chinese people to keep working hard for the Chinese Dream of national rejuvenation.",
+        "analysis": [
+          "主谓一致：the spirit 是单数 → has become、inspires 都要加 s",
+          "结构：inspire sb to do sth，to 不能省，不能说 inspire sb do",
+          "冠词：driving force 可数，前面必须有 a，不能光写 driving force",
+          "专有名词：the Chinese Dream 首字母大写；national rejuvenation 是普通名词，小写",
+          "the Chinese people 是复数，若它作主语，谓语要用 are / work"
+        ]
+      }
+    ]
+  }
+]

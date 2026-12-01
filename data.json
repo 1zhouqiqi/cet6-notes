@@ -1,0 +1,3845 @@
+[
+  {
+    "key": "01",
+    "title": "崇尚・尊重・仰慕",
+    "items": [
+      {
+        "id": "B1",
+        "en": "value",
+        "zh": "崇尚、重视",
+        "tag": "稳",
+        "brief": "抽象品质、精神、能力（诚实、和谐、教育、勤劳），强调内心认为重要",
+        "obj": "honesty 诚实 / harmony 和谐 / education 教育 / hard work 勤劳 / the spirit of... ……的精神",
+        "egs": [
+          "The Chinese nation values the spirit of self-reliance and self-improvement.",
+          "Chinese families value education more than anything else.",
+          "We should value honesty in both study and work."
+        ],
+        "detail": "最安全的“崇尚”，及物动词直接接宾语，不需要任何介词。适合写“崇尚某种品质、精神、能力”的客观陈述句，也常用于“我们应该崇尚……”的建议句；接抽象名词最自然，接具体人或物会显得别扭。",
+        "pos": "v."
+      },
+      {
+        "id": "B2",
+        "en": "advocate",
+        "zh": "提倡、崇尚",
+        "tag": "稳",
+        "brief": "主张、做法、政策（节约、环保、改革），公开呼吁，语气比 value 更外向主动",
+        "obj": "diligence and thrift 勤俭节约 / reform 改革 / equality 平等 / a low-carbon lifestyle 低碳生活方式",
+        "egs": [
+          "We should advocate diligence and thrift.",
+          "Many cities now advocate a low-carbon lifestyle.",
+          "The government advocates equal access to education for all children."
+        ],
+        "detail": "侧重“公开倡导、呼吁”，宾语常是某种做法、政策或社会风气，比 value 更主动。适合写“提倡节约、提倡环保、提倡平等”这类号召性内容，主语可以是政府、社会、学校。",
+        "pos": "v."
+      },
+      {
+        "id": "B3",
+        "en": "uphold",
+        "zh": "推崇、坚守",
+        "tag": "加分",
+        "brief": "原则、美德、法律、正义，含“维护住、不让它倒”的力量感，书面正式",
+        "obj": "justice 正义 / the rule of law 法治 / traditional virtues 传统美德 / integrity 诚信",
+        "egs": [
+          "The Chinese people have long upheld the virtue of honesty.",
+          "Every citizen has a duty to uphold the law.",
+          "We should uphold justice and help those in need."
+        ],
+        "detail": "书面正式，含“维护、坚守、不让它垮掉”的力量感，适合写“崇尚美德、维护正义、坚守法治”这类庄重句。宾语多为抽象原则，不接人或具体物品。",
+        "pos": "v."
+      },
+      {
+        "id": "B4",
+        "en": "prize",
+        "zh": "珍视",
+        "tag": "加分",
+        "brief": "抽象价值（和谐、自由、和平），书面语，语气比 value 更重",
+        "obj": "harmony 和谐 / freedom 自由 / honesty 诚实 / peace 和平",
+        "egs": [
+          "We prize harmony above all else.",
+          "The Chinese prize family ties more than personal gain.",
+          "A wise leader prizes the trust of the people."
+        ],
+        "detail": "书面动词，语气比 value 更“看得重”，常见搭配 prize sth above all else（把……看得高于一切）。适合价值观比较、程度强调的句子，考场用来替换 value 显得更有文采。",
+        "pos": "v."
+      },
+      {
+        "id": "B5",
+        "en": "cherish",
+        "zh": "珍爱、珍视",
+        "tag": "加分",
+        "brief": "带感情的对象（遗产、和平、记忆、友谊），有“舍不得失去”的意味",
+        "obj": "cultural heritage 文化遗产 / peace 和平 / memory 记忆 / friendship 友谊",
+        "egs": [
+          "We cherish our cultural heritage.",
+          "The Chinese people cherish peace and oppose war.",
+          "She cherishes the memory of her childhood in the countryside."
+        ],
+        "detail": "带明显情感色彩，侧重“珍惜、舍不得失去”，适合写“珍视和平、珍视传统、珍视记忆”。比 value 更感性，用于文化遗产、和平、友谊这类有情感价值的对象最自然。",
+        "pos": "v."
+      },
+      {
+        "id": "B6",
+        "en": "honor",
+        "zh": "致敬、纪念",
+        "tag": "稳",
+        "brief": "人、群体、事件（英雄、先烈、祖先），偏公开的仪式性行为",
+        "obj": "heroes 英雄 / martyrs 先烈 / veterans 老兵 / ancestors 祖先",
+        "egs": [
+          "Every year we honor the martyrs who died for the country.",
+          "The city built a monument to honor its heroes.",
+          "People honor their ancestors during the Spring Festival."
+        ],
+        "detail": "偏仪式性、公开性，宾语是人或事件，不用于抽象品质。写“崇尚某种精神”用它不如 value；写“纪念先烈、致敬英雄”用它最准。常与 monument、ceremony、every year 同现。",
+        "pos": "v."
+      },
+      {
+        "id": "B7",
+        "en": "respect",
+        "zh": "尊重",
+        "tag": "稳",
+        "brief": "权利、差异、选择、隐私、法律，及物动词，直接接宾语不加介词",
+        "obj": "privacy 隐私 / cultural differences 文化差异 / the law 法律 / others' choices 他人的选择 / intellectual property 知识产权",
+        "egs": [
+          "We should respect cultural differences.",
+          "Everyone's privacy should be respected.",
+          "Students are taught to respect the law from an early age."
+        ],
+        "detail": "及物动词直接接宾语，不加 for；只有名词才配 for（respect for sb）。写“尊重差异、尊重隐私、尊重法律、尊重他人选择”一律用它，是最万能的“尊重”。",
+        "pos": "v."
+      },
+      {
+        "id": "B8",
+        "en": "hold sb in high regard / in high esteem",
+        "zh": "敬重",
+        "tag": "加分",
+        "brief": "人（教师、学者、长者），固定结构，考场多用被动语态",
+        "obj": "teachers 教师 / scholars 学者 / the elderly 长者",
+        "egs": [
+          "Teachers are held in high regard in China.",
+          "The old professor is held in high esteem by all his students.",
+          "Workers who devote themselves to their posts are held in high regard."
+        ],
+        "detail": "固定结构 hold sb in + 名词（regard / esteem），考场更常用被动 be held in high regard。不能写成 hold regard to sb。适合写“某类人受社会敬重”，主语通常是被敬重的人。",
+        "pos": "phr."
+      },
+      {
+        "id": "B9",
+        "en": "esteem",
+        "zh": "敬重、推崇",
+        "tag": "加分",
+        "brief": "人、品格；形容词 highly esteemed 比动词更常见、更自然",
+        "obj": "a scholar 学者 / a teacher 教师",
+        "egs": [
+          "He is a highly esteemed scholar.",
+          "The professor is esteemed for his honesty and devotion.",
+          "Such virtues have long been esteemed by the Chinese people."
+        ],
+        "detail": "动词用法偏文，形容词 highly esteemed 更常见（a highly esteemed scholar）。作文里用形容词形式更自然，适合写“受人敬重的某类人”，是写人物时的高级替换。",
+        "pos": "v./n."
+      },
+      {
+        "id": "B10",
+        "en": "admire sb for sth",
+        "zh": "钦佩",
+        "tag": "稳",
+        "brief": "人 + for + 值得钦佩的品质或行为，介词固定为 for",
+        "obj": "for courage 勇气 / for devotion 奉献 / for honesty 诚实",
+        "egs": [
+          "We admire him for his selfless dedication.",
+          "I admire her for the courage to speak the truth.",
+          "Foreigners admire the Chinese people for their hard work."
+        ],
+        "detail": "介词只能是 for，表钦佩的原因；也可 admire sth（欣赏某物）。适合写“钦佩某人的品质、勇气、奉献”，是六级作文里写“榜样、敬佩”最常用的结构。",
+        "pos": "phr."
+      },
+      {
+        "id": "B11",
+        "en": "look up to",
+        "zh": "仰慕、以…为榜样",
+        "tag": "稳",
+        "brief": "人（父母、师长、英雄），to 是介词，常配 as a role model",
+        "obj": "parents 父母 / teachers 师长 / heroes 英雄",
+        "egs": [
+          "Children look up to their parents as role models.",
+          "Many young people look up to scientists rather than film stars.",
+          "He is a man whom everyone looks up to."
+        ],
+        "detail": "to 是介词，后接名词或动名词，不能接动词原形。侧重“仰视、视为榜样”，比 admire 更有方向感。适合写青少年成长、榜样教育类句子，常与 children、young people 同现。",
+        "pos": "phr."
+      },
+      {
+        "id": "B12",
+        "en": "revere / reverence",
+        "zh": "崇敬",
+        "tag": "加分",
+        "brief": "先贤、传统、生命，书面庄重，含敬畏成分，比 respect 更重",
+        "obj": "the sages 先贤 / tradition 传统 / life 生命",
+        "egs": [
+          "The Chinese revere the sages of ancient times.",
+          "Many cultures revere the elderly for their wisdom.",
+          "Life should be revered, not taken for granted."
+        ],
+        "detail": "书面庄重，含敬畏成分，比 respect 更重。名词形式是 reverence for sth，介词用 for。适合写“崇敬先贤、崇敬传统、崇敬生命”这类有文化厚度的句子。",
+        "pos": "v./n."
+      },
+      {
+        "id": "B13",
+        "en": "venerate",
+        "zh": "崇敬（圣物、先贤）",
+        "tag": "亮点",
+        "brief": "祖先、圣人、圣物，比 revere 更仪式化、宗教感更强",
+        "obj": "ancestors 祖先 / saints 圣人 / relics 圣物",
+        "egs": [
+          "People venerate their ancestors during the festival.",
+          "The temple is a place where believers venerate the Buddha.",
+          "In many villages, old trees are venerated as symbols of life."
+        ],
+        "detail": "比 revere 更仪式化、宗教感更强，用于祖先崇拜、圣物崇敬。适合写民俗、宗教、传统仪式类内容，是六级文化类翻译的提分词。",
+        "pos": "v."
+      },
+      {
+        "id": "B14",
+        "en": "pay tribute to / pay homage to",
+        "zh": "致敬、缅怀",
+        "tag": "亮点",
+        "brief": "人、群体、事件，固定搭配 pay … to，用于纪念缅怀场合",
+        "obj": "heroes 英雄 / martyrs 先烈 / the victims 受害者",
+        "egs": [
+          "People pay tribute to the heroes who gave their lives for the nation.",
+          "On this day, we pay tribute to all medical workers.",
+          "The film pays homage to the classics of Chinese cinema."
+        ],
+        "detail": "六级翻译高分短语，固定搭配 pay … to，用于纪念、缅怀、致敬场合。pay homage to 更书面、更庄重。适合写纪念日、追思、致敬类句子，比 honor 更有仪式感。",
+        "pos": "phr."
+      },
+      {
+        "id": "B15",
+        "en": "worship",
+        "zh": "崇拜（神灵、偶像）",
+        "tag": "慎用",
+        "brief": "神灵、宗教对象；或表“狂热追捧”，对长辈、规则用即错",
+        "obj": "God 上帝 / gods 神 / idols 偶像",
+        "egs": [
+          "They worship at the temple every spring.",
+          "In ancient times, people worshipped the sun and the moon.",
+          "Some fans worship their idols almost blindly."
+        ],
+        "detail": "宗教语境是标准用法；对明星用显夸张，对长辈、规则、精神用直接算错。中文“崇拜”在多数非宗教语境里其实对应 admire / value，不要一律译成 worship。",
+        "pos": "v."
+      },
+      {
+        "id": "B16",
+        "en": "idolize",
+        "zh": "偶像化、盲目崇拜",
+        "tag": "加分",
+        "brief": "明星、名人，中性到贬义，常与 teenager、fan 同现",
+        "obj": "pop stars 流行明星 / celebrities 名人",
+        "egs": [
+          "Some teenagers idolize pop stars.",
+          "It is unhealthy to idolize celebrities you know nothing about.",
+          "Young fans tend to idolize athletes who win glory for the country."
+        ],
+        "detail": "中性到贬义均可，侧重“把某人当偶像、过度美化”。适合写追星现象、青少年教育类话题，常与 teenager、fan、blindly 同现。",
+        "pos": "v."
+      },
+      {
+        "id": "B17",
+        "en": "be in awe of",
+        "zh": "敬畏",
+        "tag": "稳",
+        "brief": "自然、宇宙、生命，因伟大而心生敬畏，不等于害怕",
+        "obj": "nature 自然 / the universe 宇宙 / life 生命",
+        "egs": [
+          "We should be in awe of nature rather than try to conquer it.",
+          "Standing on the top of the mountain, I was in awe of the scenery.",
+          "The ancients were in awe of the forces they could not explain."
+        ],
+        "detail": "“敬畏自然”的标准译法，含“因伟大而心生敬畏”。不是 fear（害怕），也不是单纯的 respect。适合写人与自然、科学探索、面对未知的态度类句子。",
+        "pos": "phr."
+      },
+      {
+        "id": "B18",
+        "en": "personality cult / idol worship",
+        "zh": "个人崇拜 / 偶像崇拜",
+        "tag": "慎用",
+        "brief": "独立名词短语，不接宾语，贬义，用于社会批评",
+        "obj": "不接宾语（本身已是完整名词短语）",
+        "egs": [
+          "Blind idol worship is harmful to young people.",
+          "History has taught us the danger of personality cult.",
+          "The media should not encourage idol worship among teenagers."
+        ],
+        "detail": "贬义政治、社会批评用语，用于批判盲目追捧。若需中性表达，改用 admiration。适合写评论、批判性段落，不适合正面描述。",
+        "pos": "n."
+      },
+      {
+        "id": "B19",
+        "en": "self-respect / self-esteem",
+        "zh": "自尊",
+        "tag": "稳",
+        "brief": "复合名词，不接宾语，不可数",
+        "obj": "不接宾语（self- 已含“自我”义）",
+        "egs": [
+          "Praise helps children build self-esteem.",
+          "Poverty should never cost a person his self-respect.",
+          "She refused the offer out of self-respect."
+        ],
+        "detail": "self-esteem 偏心理学“自我价值感”，self-respect 偏“自尊心、体面”。适合写教育、心理、人格类话题，常与 build、lose、hurt 搭配。",
+        "pos": "n."
+      },
+      {
+        "id": "B20",
+        "en": "win / earn respect",
+        "zh": "赢得尊重",
+        "tag": "稳",
+        "brief": "respect 作宾语，不可数，常配 the respect of sb",
+        "obj": "win the respect of sb 赢得某人的尊重 / earn respect from 从……获得尊重",
+        "egs": [
+          "He won the respect of his colleagues through hard work.",
+          "A teacher earns respect by being fair to every student.",
+          "China has won respect around the world for its development."
+        ],
+        "detail": "respect 不可数，不能加 a；常用 win the respect of 或 earn respect from。适合写人物评价、国家形象类句子，是“赢得尊重”唯一地道说法。",
+        "pos": "phr."
+      }
+    ]
+  },
+  {
+    "key": "02",
+    "title": "根植于・深植于",
+    "items": [
+      {
+        "id": "A1",
+        "en": "be deeply rooted in",
+        "zh": "深植于",
+        "tag": "稳",
+        "brief": "抽象事物（文化、传统、历史、观念），表持续存在的状态，可作后置定语",
+        "obj": "culture 文化 / tradition 传统 / history 历史 / society 社会 / the national character 民族性格",
+        "egs": [
+          "The spirit of self-reliance and self-improvement is deeply rooted in Chinese culture.",
+          "The tradition of respecting the elderly is deeply rooted in Chinese society.",
+          "Their friendship is deeply rooted in shared childhood memories."
+        ],
+        "detail": "最通用的“根植”说法，表状态，可作定语（a spirit deeply rooted in...）。rooted 后只能用 in，不能 into；写成分词短语省掉 which is，是六级提分点。适合文化、传统、观念类阐述句。",
+        "pos": "phr."
+      },
+      {
+        "id": "A2",
+        "en": "be firmly rooted in",
+        "zh": "牢牢扎根于",
+        "tag": "稳",
+        "brief": "抽象事物（民族性格、价值观），firmly 强调牢固、不易动摇",
+        "obj": "the national character 民族性格 / values 价值观 / the soil of... ……的土壤",
+        "egs": [
+          "This value is firmly rooted in the national character.",
+          "Their belief in hard work is firmly rooted in the soil of rural life.",
+          "The custom is firmly rooted in the daily life of the local people."
+        ],
+        "detail": "与 A1 同结构，firmly 侧重“牢固、不易动摇”，适合写“价值观牢牢扎根于民族性格”这类强调稳定性的句子。语气比 deeply 更硬。",
+        "pos": "phr."
+      },
+      {
+        "id": "A3",
+        "en": "be ingrained in",
+        "zh": "深植于（人心）",
+        "tag": "加分",
+        "brief": "人的意识、习惯（人心、思维方式），强调潜移默化、难以改变",
+        "obj": "the minds of the people 人心 / people's thinking 人们的思维 / the national psyche 民族心理 / habit 习惯",
+        "egs": [
+          "The idea of harmony is ingrained in the minds of the Chinese people.",
+          "Thrift is ingrained in people who grew up in hard times.",
+          "Such habits are deeply ingrained in our daily life."
+        ],
+        "detail": "侧重“长期熏染而形成、难以改变”，宾语几乎都是人的意识、习惯。比 rooted 更强调“潜移默化”。适合写观念、习惯、思维方式类句子。",
+        "pos": "phr."
+      },
+      {
+        "id": "A4",
+        "en": "be embedded in",
+        "zh": "内嵌于",
+        "tag": "加分",
+        "brief": "结构、制度、日常生活，作为组成部分嵌在系统里，偏客观学术",
+        "obj": "the social structure 社会结构 / the system 制度 / everyday life 日常生活 / culture 文化",
+        "egs": [
+          "These traditions are embedded in the social structure.",
+          "Gender roles are deeply embedded in traditional culture.",
+          "Technology is now embedded in almost every part of daily life."
+        ],
+        "detail": "侧重“作为组成部分嵌在系统里”，偏客观、学术。写“观念深植于文化”不如 rooted 自然；写“技术融入生活、制度内含某种机制”很贴切。",
+        "pos": "phr."
+      },
+      {
+        "id": "A5",
+        "en": "have its roots in",
+        "zh": "根源在于",
+        "tag": "加分",
+        "brief": "历史渊源（节日、习俗、制度的来源），主动语态，主语是事物",
+        "obj": "history 历史 / tradition 传统 / an ancient society 古代社会 / agriculture 农业",
+        "egs": [
+          "The festival has its roots in an ancient agricultural society.",
+          "This custom has its roots in the Tang Dynasty.",
+          "Many modern problems have their roots in rapid urbanization."
+        ],
+        "detail": "主动语态，讲“来源、起源”，主语通常是事物（节日、习俗、制度、问题）。适合追根溯源式句子，常配 history、ancient times、the past。",
+        "pos": "phr."
+      },
+      {
+        "id": "A6",
+        "en": "be woven into the fabric of",
+        "zh": "编织进……的肌理",
+        "tag": "亮点",
+        "brief": "社会、文化整体，画面感最强，宾语必须是整体性名词",
+        "obj": "society 社会 / culture 文化 / national life 民族生活 / everyday life 日常生活",
+        "egs": [
+          "Filial piety is woven into the fabric of Chinese culture.",
+          "Sports are woven into the fabric of university life.",
+          "These stories have been woven into the fabric of the nation's memory."
+        ],
+        "detail": "画面感最强的表达，fabric 是“织物、肌理”，所以宾语必须是整体性名词。写 be woven into Chinese culture 也对，但加 fabric 更亮。适合文化、社会类高分段落。",
+        "pos": "phr."
+      },
+      {
+        "id": "A7",
+        "en": "be part of the fabric of",
+        "zh": "成为……肌理的一部分",
+        "tag": "亮点",
+        "brief": "社会、文化、民族认同，语气平实，判断句首选",
+        "obj": "society 社会 / culture 文化 / national identity 民族认同",
+        "egs": [
+          "Respecting the elderly is part of the fabric of Chinese society.",
+          "Volunteer work has become part of the fabric of campus life.",
+          "Shared festivals are part of the fabric of national identity."
+        ],
+        "detail": "与 A6 同源，但语气平实，不强调“编织过程”，适合“X 已是社会的一部分”这种判断句。比 A6 更自然、更好驾驭。",
+        "pos": "phr."
+      },
+      {
+        "id": "A8",
+        "en": "be enshrined in",
+        "zh": "庄严载入",
+        "tag": "亮点",
+        "brief": "法律、宪法、条约、规章，只用于成文规定，含神圣不可侵犯意味",
+        "obj": "the Constitution 宪法 / law 法律 / a treaty 条约 / regulations 规章",
+        "egs": [
+          "This right is enshrined in the Constitution.",
+          "The principle of equality is enshrined in law.",
+          "Freedom of speech is enshrined in the country's constitution."
+        ],
+        "detail": "只用于成文规定，含“神圣不可侵犯”意味。写“深植于文化”用它属于搭配错误，是典型扣分点。适合法律、权利、制度类句子。",
+        "pos": "phr."
+      },
+      {
+        "id": "A9",
+        "en": "be inscribed in",
+        "zh": "铭刻于",
+        "tag": "亮点",
+        "brief": "记忆、精神、历史，侧重“被永久记住”，文学性强",
+        "obj": "the national psyche 民族心理 / collective memory 集体记忆 / people's hearts 人心 / history 历史",
+        "egs": [
+          "These values are inscribed in the collective memory of the nation.",
+          "The names of the heroes are inscribed in history.",
+          "That day is inscribed in the hearts of all who were there."
+        ],
+        "detail": "侧重“被永久记住”，常与 memory、hearts、history 搭配，适合“铭记历史、铭刻在民族记忆中”。文学性强，适合结尾升华句。",
+        "pos": "phr."
+      },
+      {
+        "id": "A10",
+        "en": "be steeped in",
+        "zh": "浸润于（底蕴深厚）",
+        "tag": "亮点",
+        "brief": "主语是人、民族、地方（浸润者），不是“精神”，褒义形容底蕴深厚",
+        "obj": "culture 文化 / tradition 传统 / history 历史 / learning 学识",
+        "egs": [
+          "China is a nation steeped in tradition.",
+          "He grew up in a family steeped in classical learning.",
+          "The town is steeped in history and local legends."
+        ],
+        "detail": "主语必须是“浸润者”（a nation / a city / a scholar），不能是“精神”。褒义，形容底蕴深厚。适合写地方、民族、人物的文化背景。",
+        "pos": "phr."
+      },
+      {
+        "id": "A11",
+        "en": "take root in",
+        "zh": "落地生根",
+        "tag": "慎用",
+        "brief": "地点、土壤，强调“从无到有、逐渐扎根”的过程，多用过去时",
+        "obj": "the countryside 农村 / a country 国家 / people's minds 人心",
+        "egs": [
+          "The idea took root in the countryside in the 1980s.",
+          "New customs gradually took root in the immigrant communities.",
+          "Once the habit takes root, it is hard to change."
+        ],
+        "detail": "强调“从无到有、逐渐扎根”的过程，多用过去时。写“这一精神深植于中国文化”会变成“事件”，不贴切。适合描述新事物传播、习惯形成的动态过程。",
+        "pos": "phr."
+      },
+      {
+        "id": "A12",
+        "en": "be entrenched in",
+        "zh": "根深蒂固",
+        "tag": "慎用",
+        "brief": "贬义对象（成见、陋习、不平等），带顽固、难以消除的负面色彩",
+        "obj": "prejudice 偏见 / old habits 旧习惯 / inequality 不平等 / people's minds 人心",
+        "egs": [
+          "Such prejudice remained entrenched in people's minds.",
+          "Old habits are deeply entrenched in the workplace.",
+          "Inequality is entrenched in the existing system."
+        ],
+        "detail": "带“顽固、难以消除”的负面色彩，用于陋习、成见、不平等。写民族精神用它会被判用词不当。适合社会问题、批评类句子。",
+        "pos": "phr."
+      }
+    ]
+  },
+  {
+    "key": "03",
+    "title": "中华民族",
+    "items": [
+      {
+        "id": "C1",
+        "en": "the Chinese nation",
+        "zh": "中华民族",
+        "tag": "稳",
+        "brief": "民族整体（文化、历史、精神、命运共同体），单数，谓语加 s；与 the Chinese people / China 分工明确",
+        "obj": "the rejuvenation of the Chinese nation 中华民族伟大复兴 / the fine traditional culture of the Chinese nation 中华优秀传统文化 / a community for the Chinese nation 中华民族共同体 / the Chinese nation as a whole 整个中华民族",
+        "egs": [
+          "The Chinese nation values the spirit of self-reliance and self-improvement.",
+          "The great rejuvenation of the Chinese nation is the common aspiration of all Chinese people.",
+          "The Chinese nation has a history of more than five thousand years."
+        ],
+        "detail": "“中华民族”的标准译法，指文化、历史、精神层面的民族整体，单数，谓语必须加 s（The Chinese nation values...）。与 the Chinese people（中国人民，复数）、China（国家，写政策与成就）分工明确。不要用 the Chinese race（种族概念，敏感且不准确）或 the Chinese nationality（等于中国国籍）。写精神、文化、复兴、历史一律用它。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "04",
+    "title": "重要的",
+    "items": [
+      {
+        "id": "D1",
+        "en": "important",
+        "zh": "重要的",
+        "tag": "稳",
+        "brief": "最通用，任何名词都能接，但语感平，作文里连用会显贫乏",
+        "obj": "role 作用 / position 地位 / factor 因素 / decision 决定 / information 信息",
+        "egs": [
+          "Education plays an important role in personal development.",
+          "It is important for young people to learn a second language.",
+          "Health is more important than wealth."
+        ],
+        "detail": "万能词，任何名词都能接，但阅卷人看多了会觉得平淡。一篇作文里最多用一次，其余位置换 significant / vital / crucial / key。高频句型是 It is important for sb to do sth。",
+        "pos": "adj."
+      },
+      {
+        "id": "D2",
+        "en": "significant",
+        "zh": "重大的、显著的",
+        "tag": "加分",
+        "brief": "意义重大、程度显著（意义、变化、进步、贡献），偏客观评价",
+        "obj": "significance 意义 / progress 进步 / changes 变化 / contribution 贡献 / impact 影响",
+        "egs": [
+          "The reform has brought significant changes to rural areas.",
+          "This discovery is of great significance to medical science.",
+          "Education makes a significant contribution to economic growth."
+        ],
+        "detail": "侧重“意义重大、效果显著”，比 important 更书面、更有分量；常修饰 progress、change、contribution、impact。它另有“统计上显著”的专业义，日常语境不必担心。",
+        "pos": "adj."
+      },
+      {
+        "id": "D3",
+        "en": "crucial",
+        "zh": "至关重要的、决定性的",
+        "tag": "加分",
+        "brief": "成败所系的关键（因素、环节、时刻），语气比 important 强得多",
+        "obj": "factor 因素 / role 作用 / stage 阶段 / moment 时刻 / decision 决定",
+        "egs": [
+          "Talent is a crucial factor in winning the competition.",
+          "The next few years are crucial to the development of the company.",
+          "Early education plays a crucial role in a child's growth."
+        ],
+        "detail": "强调“成败在此”的决定性，比 important 强得多。常配 factor、role、stage、moment。介词用 to（crucial to sth），不用 for。",
+        "pos": "adj."
+      },
+      {
+        "id": "D4",
+        "en": "vital",
+        "zh": "必不可少的、生命攸关的",
+        "tag": "加分",
+        "brief": "缺了就不行（资源、条件、作用），也可指生死攸关",
+        "obj": "role 作用 / resources 资源 / interests 利益 / health 健康 / to success 对成功",
+        "egs": [
+          "Water is vital to all living things.",
+          "Small businesses play a vital role in creating jobs.",
+          "It is vital that we protect the environment for future generations."
+        ],
+        "detail": "含“缺了就活不下去”的强度，比 important 重。常配 role、resources、interests；介词用 to（vital to sth）。注意 It is vital that 从句用虚拟语气（should + 动词原形，should 可省略）。",
+        "pos": "adj."
+      },
+      {
+        "id": "D5",
+        "en": "essential",
+        "zh": "本质必需的、不可或缺的",
+        "tag": "稳",
+        "brief": "构成事物本质的必需条件（部分、要素、技能），绝对词，不用 very 修饰",
+        "obj": "part 部分 / skills 技能 / condition 条件 / element 要素 / to success 对成功",
+        "egs": [
+          "Reading is an essential part of learning a language.",
+          "Patience is essential to success.",
+          "It is essential that everyone follow the rules."
+        ],
+        "detail": "强调“本质上的必需”，是绝对词，不说 very essential，要说 absolutely essential。常配 part、element、condition、skill；介词用 to。It is essential that 从句同样用虚拟语气。",
+        "pos": "adj."
+      },
+      {
+        "id": "D6",
+        "en": "critical",
+        "zh": "关键的、危急的",
+        "tag": "加分",
+        "brief": "转折关头的“关键”，也可指危急的、批判性的",
+        "obj": "moment 时刻 / issue 问题 / role 作用 / thinking 批判性思维 / condition 病情",
+        "egs": [
+          "We are now at a critical moment in the reform.",
+          "Critical thinking is one of the most important skills for students.",
+          "The patient is still in critical condition."
+        ],
+        "detail": "三重含义：一是“转折关头、成败关键”，二是“危急的”（critical condition 病危），三是“批判性的”（critical thinking 批判性思维）。看上下文取义，别一律当 important 用。",
+        "pos": "adj."
+      },
+      {
+        "id": "D7",
+        "en": "key",
+        "zh": "核心的、关键的",
+        "tag": "稳",
+        "brief": "体系中的核心要素（因素、人物、环节），简洁有力，口语书面皆可",
+        "obj": "factor 因素 / role 作用 / issue 问题 / figure 人物 / to success 成功的关键",
+        "egs": [
+          "Hard work is the key to success.",
+          "He is a key figure in the project.",
+          "The key issue is how to balance development and environment."
+        ],
+        "detail": "简洁有力，可作定语（key factor / key role），也可作名词（the key to success，介词用 to）。比 important 更干脆，适合判断句和小标题式表达。",
+        "pos": "adj."
+      },
+      {
+        "id": "D8",
+        "en": "major",
+        "zh": "重大的、主要的",
+        "tag": "稳",
+        "brief": "规模或程度上的“大”（问题、变化、改革、原因），不强调必要性",
+        "obj": "problem 问题 / changes 变化 / reforms 改革 / role 作用 / cause 原因",
+        "egs": [
+          "Air pollution is a major problem in many cities.",
+          "The country has carried out major reforms in education.",
+          "Traffic is a major cause of air pollution."
+        ],
+        "detail": "侧重“规模大、分量重”，不强调“必需”或“关键”。常配 problem、change、reform、cause、role。反义词 minor（次要的），成对使用很出彩。",
+        "pos": "adj."
+      },
+      {
+        "id": "D9",
+        "en": "fundamental",
+        "zh": "根本性的",
+        "tag": "加分",
+        "brief": "涉及根基与本质（原则、变化、原因），比 important 更深一层",
+        "obj": "principles 原则 / change 变化 / reason 原因 / rights 权利 / to development 对发展",
+        "egs": [
+          "Honesty is a fundamental principle of business.",
+          "The reform brought fundamental changes to the countryside.",
+          "Education is fundamental to the development of a nation."
+        ],
+        "detail": "强调“根源、根基层面”，比 important 更深。常配 principle、change、reason、right；介词用 to。写“根本性变化、根本原因”时几乎是唯一选择。",
+        "pos": "adj."
+      },
+      {
+        "id": "D10",
+        "en": "of great importance",
+        "zh": "极为重要",
+        "tag": "加分",
+        "brief": "书面后置定语，比 important 正式，常用于议论文与演讲",
+        "obj": "be of great importance to sb 对某人极为重要",
+        "egs": [
+          "Education is of great importance to the development of a nation.",
+          "What he said is of great importance to our decision.",
+          "Protecting the environment is of great importance to future generations."
+        ],
+        "detail": "书面色彩浓，等于 very important 但更正式。结构是 be of + 抽象名词（of great importance / of great value / of great help）。importance 不可数，不能说 of a great importance。",
+        "pos": "phr."
+      },
+      {
+        "id": "D11",
+        "en": "attach great importance to",
+        "zh": "高度重视",
+        "tag": "亮点",
+        "brief": "六级超高频短语，“把……看得很重”，to 是介词",
+        "obj": "to education 教育 / to tradition 传统 / to environmental protection 环境保护",
+        "egs": [
+          "The Chinese government attaches great importance to education.",
+          "We should attach great importance to the protection of cultural heritage.",
+          "Chinese families attach great importance to the education of their children."
+        ],
+        "detail": "六级翻译与作文的超高频短语，译“重视、高度重视”。to 是介词，后接名词或动名词（attach importance to doing sth）。可换 much / considerable 表示程度。",
+        "pos": "phr."
+      },
+      {
+        "id": "D12",
+        "en": "play an important role in",
+        "zh": "在……中发挥重要作用",
+        "tag": "稳",
+        "brief": "万能句式，role 前可换 vital / crucial / key / leading / decisive",
+        "obj": "in economic development 经济发展 / in society 社会 / in one's life 人生",
+        "egs": [
+          "Technology plays an important role in modern life.",
+          "Women play an important role in social development.",
+          "Education plays a vital role in shaping a person's character."
+        ],
+        "detail": "最万能的“重要性”句式，把 important 换成 vital / crucial / key / leading / decisive 立刻升级。role 前必须有冠词 an 或 the；介词 in 后接名词或动名词。",
+        "pos": "phr."
+      }
+    ]
+  },
+  {
+    "key": "05",
+    "title": "民族的生存与发展",
+    "items": [
+      {
+        "id": "E1",
+        "en": "survival and development",
+        "zh": "生存与发展",
+        "tag": "稳",
+        "brief": "固定并列结构，用于民族、国家、企业；survival 不可数，顺序不能颠倒",
+        "obj": "national survival and development 民族的生存与发展 / the survival and development of the nation / long-term development 长期发展",
+        "egs": [
+          "The spirit is an important support for the survival and development of the nation.",
+          "Every country must balance survival and development.",
+          "Education is essential to the survival and development of a nation."
+        ],
+        "detail": "六级固定搭配，“生存与发展”几乎总是一起出现，顺序固定（survival 在前）。survival 不可数，不能加 s；development 在此也不用复数。常见变体是 survival and prosperity（生存与繁荣）。",
+        "pos": "n."
+      },
+      {
+        "id": "E2",
+        "en": "the survival and development of the nation",
+        "zh": "民族的生存与发展",
+        "tag": "稳",
+        "brief": "完整名词短语，of 结构比 the nation's 更正式、更书面",
+        "obj": "可直接作主语或介词宾语；也可写成 national survival and development（更简洁）",
+        "egs": [
+          "This spirit has long been an important support for the survival and development of the nation.",
+          "The survival and development of the nation depends on the efforts of every citizen.",
+          "Science and technology are vital to the survival and development of the nation."
+        ],
+        "detail": "“民族的”用 of the nation 比 the nation's 更正式，考试两种都对。注意主谓一致：整个短语作主语时谓语用单数（depends on）。national survival and development 更简洁，但分量稍轻。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "06",
+    "title": "……的支撑",
+    "items": [
+      {
+        "id": "E3",
+        "en": "an important support for",
+        "zh": "……的重要支撑",
+        "tag": "稳",
+        "brief": "support 作“依托、支撑物”时可数，for 引出被支撑的对象",
+        "obj": "for the nation's survival and development 对民族的生存与发展 / for economic growth 对经济增长 / for young people 对年轻人",
+        "egs": [
+          "This spirit is an important support for the nation's survival and development.",
+          "Family is an important support for young people starting their careers.",
+          "Small businesses provide important support for the local economy."
+        ],
+        "detail": "“支撑”最通用的译法。support 作“支撑物、依托”时可数（an important support），作“支持（行为）”时不可数。介词用 for 引出被支撑对象。想更有分量可换 pillar / cornerstone。",
+        "pos": "phr."
+      },
+      {
+        "id": "E4",
+        "en": "a vital pillar for / of",
+        "zh": "……的重要支柱",
+        "tag": "加分",
+        "brief": "形象化的“支柱”，比 support 更有分量，介词 for 或 of 均可",
+        "obj": "of national development 国家发展的支柱 / for the nation's survival 民族生存的支柱 / of the economy 经济的支柱",
+        "egs": [
+          "This spirit is a vital pillar for the nation's survival and development.",
+          "Agriculture remains a pillar of the national economy.",
+          "Small and medium-sized enterprises are a pillar of economic growth."
+        ],
+        "detail": "比 support 形象、有分量，常配 of 或 for。pillar 可数，单数前要有 a/an/the。写“重要支柱”用 a vital pillar / a key pillar 比 an important support 更出彩。",
+        "pos": "phr."
+      },
+      {
+        "id": "E5",
+        "en": "the cornerstone of",
+        "zh": "……的基石",
+        "tag": "亮点",
+        "brief": "奠基性、最根本的那一块，比 pillar 更强调“基础中的基础”",
+        "obj": "of a nation's survival 民族生存的基石 / of social stability 社会稳定的基石 / of education 教育的基石",
+        "egs": [
+          "Education is the cornerstone of a nation's development.",
+          "Trust is the cornerstone of any healthy relationship.",
+          "The rule of law is the cornerstone of social stability."
+        ],
+        "detail": "六级高分词，含“奠基、根本”意味，比 pillar 更重。只配抽象名词（education、trust、law、stability），不接具体物体。定冠词 the 不能省。",
+        "pos": "phr."
+      },
+      {
+        "id": "E6",
+        "en": "the backbone of",
+        "zh": "……的中坚、骨干",
+        "tag": "加分",
+        "brief": "起骨干作用的人或力量，偏“主体支撑”",
+        "obj": "of the national economy 国民经济的中坚 / of society 社会的中坚 / of industry 产业的中坚",
+        "egs": [
+          "Small businesses are the backbone of the national economy.",
+          "Farmers are the backbone of the country.",
+          "Science and technology have become the backbone of modern industry."
+        ],
+        "detail": "强调“骨干、中坚力量”，多用于人、行业、产业，比 pillar 更强调“撑起整体的主体”。定冠词 the 是固定搭配，不能换成 a。",
+        "pos": "phr."
+      },
+      {
+        "id": "E7",
+        "en": "the foundation of",
+        "zh": "……的基础",
+        "tag": "稳",
+        "brief": "最朴素也最稳的“基础”，可虚可实，常配 lay",
+        "obj": "of a nation's development 国家发展的基础 / of success 成功的基础 / of friendship 友谊的基础",
+        "egs": [
+          "Education lays the foundation for a nation's development.",
+          "Hard work is the foundation of success.",
+          "Mutual trust is the foundation of friendship."
+        ],
+        "detail": "最通用、最不容易出错的“基础”。常与 lay 搭配（lay the foundation for 为……奠定基础），是六级高分动词搭配；也可说 form the foundation of。",
+        "pos": "phr."
+      },
+      {
+        "id": "E8",
+        "en": "a driving force for / behind",
+        "zh": "……的推动力",
+        "tag": "加分",
+        "brief": "强调“推动前进”的动态力量，不是静态支撑，别与 support 混用",
+        "obj": "for economic growth 经济增长的推动力 / behind social change 社会变革的推动力 / for development 发展的动力",
+        "egs": [
+          "Innovation is a driving force for economic growth.",
+          "Young people are a driving force behind social change.",
+          "Reform has been a driving force for the country's development."
+        ],
+        "detail": "强调“推动、促进”的动态力量，与 support（静态支撑）不同。写“重要支撑”别用 driving force，写“重要动力、推动力”才用它。介词 for 或 behind 都常见。",
+        "pos": "phr."
+      }
+    ]
+  },
+  {
+    "key": "07",
+    "title": "改革开放",
+    "items": [
+      {
+        "id": "F1",
+        "en": "reform and opening up",
+        "zh": "改革开放",
+        "tag": "稳",
+        "brief": "固定政治术语，opening 必须带 up，一般不加大写",
+        "obj": "since the reform and opening up 改革开放以来 / the policy of reform and opening up 改革开放政策 / deepen reform and opening up 深化改革开放",
+        "egs": [
+          "Since the reform and opening up, China has made remarkable progress.",
+          "The reform and opening up has changed the lives of millions of Chinese people.",
+          "China will continue to promote reform and opening up."
+        ],
+        "detail": "固定术语，opening 后面必须带 up；单说 opening 是“开幕式、缺口”的意思。通常不加大写，除非在标题里。也可写成 reform and opening-up（连字符形式），两种都通用。",
+        "pos": "n."
+      },
+      {
+        "id": "F2",
+        "en": "the policy of reform and opening up",
+        "zh": "改革开放政策",
+        "tag": "稳",
+        "brief": "加 the policy of 强调“作为一项国策”，适合正式陈述",
+        "obj": "carry out / implement the policy of reform and opening up 实施改革开放政策 / adhere to 坚持",
+        "egs": [
+          "The policy of reform and opening up was launched in 1978.",
+          "The policy of reform and opening up has brought great changes to China.",
+          "China has adhered to the policy of reform and opening up for decades."
+        ],
+        "detail": "强调“作为一项政策”，比单说 reform and opening up 更正式、更适合陈述句。动词常配 launch（启动）、carry out（实施）、adhere to（坚持）。",
+        "pos": "n."
+      },
+      {
+        "id": "F3",
+        "en": "deepen reform and opening up",
+        "zh": "深化改革开放",
+        "tag": "加分",
+        "brief": "固定搭配，deepen 不换成 increase / strengthen",
+        "obj": "固定动宾结构，不另加宾语",
+        "egs": [
+          "China will continue to deepen reform and opening up.",
+          "We should deepen reform and opening up in all areas.",
+          "Deepening reform and opening up is essential to high-quality development."
+        ],
+        "detail": "官方固定搭配是 deepen（深化），不用 increase、strengthen；promote 也能用但不地道。写作中遇到“深化改革开放”一律用 deepen。",
+        "pos": "phr."
+      },
+      {
+        "id": "F4",
+        "en": "comprehensively deepen reform",
+        "zh": "全面深化改革",
+        "tag": "加分",
+        "brief": "comprehensively 修饰动词 deepen，不修饰 reform",
+        "obj": "固定动宾结构；也可说 deepen reform in all respects",
+        "egs": [
+          "China is comprehensively deepening reform in all fields.",
+          "The Third Plenary Session called for comprehensively deepening reform.",
+          "Comprehensively deepening reform requires the efforts of the whole society."
+        ],
+        "detail": "“全面”用 comprehensively 修饰动词 deepen，不是 comprehensive reform。这是官方译法，考试照用最稳。",
+        "pos": "phr."
+      }
+    ]
+  },
+  {
+    "key": "08",
+    "title": "……以来",
+    "items": [
+      {
+        "id": "G1",
+        "en": "since the reform and opening up",
+        "zh": "改革开放以来",
+        "tag": "稳",
+        "brief": "since + 时间点（事件），主句必须用现在完成时",
+        "obj": "since + 事件或年份：since 1978 / since then",
+        "egs": [
+          "Since the reform and opening up, China has achieved rapid economic growth.",
+          "China's science and technology have advanced greatly since the reform and opening up.",
+          "Living standards have improved significantly since the reform and opening up."
+        ],
+        "detail": "“以来”最标准的译法是 since + 时间点（事件或年份），主句必须用现在完成时（has achieved / have improved）。since 后面不能接时间段，✗ since 40 years 是典型错误。",
+        "pos": "phr."
+      },
+      {
+        "id": "G2",
+        "en": "over the past four decades",
+        "zh": "过去四十年间",
+        "tag": "稳",
+        "brief": "over / in the past + 时间段，主句常用现在完成时",
+        "obj": "over the past decades 过去几十年 / in the past few years 过去几年",
+        "egs": [
+          "Over the past four decades, China has lifted hundreds of millions out of poverty.",
+          "Over the past decades, great changes have taken place in rural China.",
+          "The city has changed beyond recognition over the past twenty years."
+        ],
+        "detail": "时间段前用 over 或 in，不能用 since。since 只能接时间点，over the past + 时间段 才是正确搭配。主句同样用现在完成时。",
+        "pos": "phr."
+      },
+      {
+        "id": "G3",
+        "en": "since then",
+        "zh": "自那以后",
+        "tag": "稳",
+        "brief": "独立时间状语，后面直接接主句，不加 of",
+        "obj": "不接宾语",
+        "egs": [
+          "Since then, the country has developed rapidly.",
+          "The city has changed a lot since then.",
+          "Since then, more and more young people have returned to their hometowns."
+        ],
+        "detail": "简洁的“自那以后”，不需要再接名词。适合承接上文的年份或事件，避免重复 since 1978。",
+        "pos": "phr."
+      },
+      {
+        "id": "G4",
+        "en": "since the founding of New China",
+        "zh": "新中国成立以来",
+        "tag": "加分",
+        "brief": "固定说法，founding 是“成立”，不用 establishment",
+        "obj": "更正式的完整说法：since the founding of the People's Republic of China",
+        "egs": [
+          "Since the founding of New China, education has been greatly developed.",
+          "Since the founding of New China, the average life expectancy has more than doubled.",
+          "Great progress has been made in medical care since the founding of New China."
+        ],
+        "detail": "“新中国成立以来”的固定译法，founding（成立）比 establishment 更常用。正式场合可用 since the founding of the People's Republic of China。主句仍用现在完成时。",
+        "pos": "phr."
+      },
+      {
+        "id": "G5",
+        "en": "in recent years",
+        "zh": "近年来",
+        "tag": "稳",
+        "brief": "时间状语，主句多用现在完成时或一般现在时",
+        "obj": "不接宾语；对照：in the past few years 过去几年 / in the years to come 未来几年",
+        "egs": [
+          "In recent years, e-commerce has developed rapidly in China.",
+          "In recent years, more and more people have begun to care about the environment.",
+          "In recent years, the number of private cars has increased sharply."
+        ],
+        "detail": "最常用的“近年来”，与现在完成时搭配最自然。注意 in the years to come 指将来（未来几年），意思完全不同，别混用。",
+        "pos": "phr."
+      },
+      {
+        "id": "G6",
+        "en": "since the beginning of the 21st century",
+        "zh": "进入21世纪以来",
+        "tag": "加分",
+        "brief": "since + 时间点，主句用现在完成时",
+        "obj": "也可说 since the 21st century began",
+        "egs": [
+          "Since the beginning of the 21st century, the internet has changed our lives completely.",
+          "Since the beginning of the 21st century, China has made great progress in space exploration.",
+          "The global climate has changed noticeably since the beginning of the 21st century."
+        ],
+        "detail": "世纪、年代等时间点用 since the beginning of，比 since 2000 更书面。主句同样用现在完成时。",
+        "pos": "phr."
+      }
+    ]
+  },
+  {
+    "key": "09",
+    "title": "政策与发展类专有名词",
+    "items": [
+      {
+        "id": "H1",
+        "en": "the Belt and Road Initiative",
+        "zh": "一带一路倡议",
+        "tag": "加分",
+        "brief": "专有名词，Belt / Road / Initiative 首字母大写，缩写 BRI",
+        "obj": "固定译名；缩写 the BRI",
+        "egs": [
+          "The Belt and Road Initiative has promoted trade between countries.",
+          "Many countries have joined the Belt and Road Initiative since 2013.",
+          "The Belt and Road Initiative brings new opportunities to developing countries."
+        ],
+        "detail": "专有名词，三个词首字母大写，Initiative 不能换成 project 或 plan（官方译法固定）。中文“一带一路”不要直译成 one belt one road，那是不规范旧译。",
+        "pos": "n."
+      },
+      {
+        "id": "H2",
+        "en": "poverty alleviation",
+        "zh": "脱贫攻坚",
+        "tag": "加分",
+        "brief": "固定术语，alleviation 是“减轻”，官方用词",
+        "obj": "poverty alleviation efforts 脱贫攻坚工作 / the poverty alleviation campaign 脱贫攻坚战",
+        "egs": [
+          "China has made great achievements in poverty alleviation.",
+          "The poverty alleviation campaign has lifted millions out of poverty.",
+          "Poverty alleviation requires the joint efforts of the whole society."
+        ],
+        "detail": "固定译法，alleviation（减轻）是官方用词，不用 elimination（消除），虽然中文说“脱贫”。另有 eliminate absolute poverty（消除绝对贫困）。“脱贫攻坚战”译 the poverty alleviation campaign。",
+        "pos": "n."
+      },
+      {
+        "id": "H3",
+        "en": "rural revitalization",
+        "zh": "乡村振兴",
+        "tag": "加分",
+        "brief": "官方固定术语，revitalization 不能换成 development",
+        "obj": "the rural revitalization strategy 乡村振兴战略",
+        "egs": [
+          "Rural revitalization has brought new life to the countryside.",
+          "The rural revitalization strategy encourages young people to return home.",
+          "Rural revitalization is essential to balanced development."
+        ],
+        "detail": "官方固定译法，revitalization（振兴）不可替换成 development（那是“发展”，概念不同）。“乡村振兴战略”是 the rural revitalization strategy。",
+        "pos": "n."
+      },
+      {
+        "id": "H4",
+        "en": "high-quality development",
+        "zh": "高质量发展",
+        "tag": "稳",
+        "brief": "作定语时 high-quality 必须带连字符",
+        "obj": "promote high-quality development 推动高质量发展 / shift to 转向",
+        "egs": [
+          "China is shifting from rapid growth to high-quality development.",
+          "High-quality development requires innovation and talent.",
+          "The company is committed to high-quality development."
+        ],
+        "detail": "作定语时 high-quality 必须带连字符，✗ high quality development。动词常配 promote、pursue、shift to。是近年六级翻译的高频词。",
+        "pos": "n."
+      },
+      {
+        "id": "H5",
+        "en": "common prosperity",
+        "zh": "共同富裕",
+        "tag": "加分",
+        "brief": "官方固定术语，common 不用 shared",
+        "obj": "achieve common prosperity 实现共同富裕",
+        "egs": [
+          "Common prosperity is the goal of China's development.",
+          "The government is working to achieve common prosperity.",
+          "Common prosperity does not mean equal wealth for everyone."
+        ],
+        "detail": "官方固定译法。不要用 shared wealth（共享财富），也不要写成一个词 commonwealth（那是“联邦”）。常配 achieve、pursue。",
+        "pos": "n."
+      },
+      {
+        "id": "H6",
+        "en": "a community with a shared future for mankind",
+        "zh": "人类命运共同体",
+        "tag": "亮点",
+        "brief": "官方长译名，介词是 with ... for，不能省",
+        "obj": "build a community with a shared future for mankind 构建人类命运共同体",
+        "egs": [
+          "China proposes to build a community with a shared future for mankind.",
+          "A community with a shared future for mankind is the right way forward.",
+          "The idea of a shared future for mankind has won wide support."
+        ],
+        "detail": "官方译法较长，注意介词 with … for：a community with a shared future for mankind。早期译法是 a community of shared future for mankind，现在标准是 with a shared future。简称 a shared future for mankind。",
+        "pos": "n."
+      },
+      {
+        "id": "H7",
+        "en": "ecological civilization",
+        "zh": "生态文明",
+        "tag": "加分",
+        "brief": "固定术语，civilization 不能换成 environment",
+        "obj": "build an ecological civilization 建设生态文明",
+        "egs": [
+          "China is committed to building an ecological civilization.",
+          "Ecological civilization requires a balance between development and protection.",
+          "The concept of ecological civilization has been widely accepted."
+        ],
+        "detail": "官方固定译法。civilization（文明）不能换成 environment（环境），两者概念不同。“生态文明建设”是 the building of an ecological civilization。",
+        "pos": "n."
+      },
+      {
+        "id": "H8",
+        "en": "the Chinese Dream",
+        "zh": "中国梦",
+        "tag": "稳",
+        "brief": "专有名词，Chinese 与 Dream 首字母大写，前面带 the",
+        "obj": "realize the Chinese Dream 实现中国梦 / the Chinese Dream of national rejuvenation 中华民族伟大复兴的中国梦",
+        "egs": [
+          "The Chinese Dream is the dream of national rejuvenation.",
+          "Young people should work hard to realize the Chinese Dream.",
+          "The Chinese Dream belongs to every Chinese person."
+        ],
+        "detail": "专有名词，Chinese 和 Dream 首字母大写，前面加 the。完整说法是 the Chinese Dream of national rejuvenation。常配 realize、achieve。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "10",
+    "title": "征程",
+    "items": [
+      {
+        "id": "I1",
+        "en": "journey",
+        "zh": "征程、历程",
+        "tag": "稳",
+        "brief": "最通用的“征程”，把抽象历程比喻成一段路，前面常带 a / long / new",
+        "obj": "a long journey 漫长征程 / a new journey 新征程 / the journey of... ……的征程",
+        "egs": [
+          "China has embarked on a new journey of modernization.",
+          "The journey of national development is never easy.",
+          "Every generation has its own journey to complete."
+        ],
+        "detail": "最通用、最自然的“征程”，把抽象历程比喻成一段路。常配 embark on（开启）、start、complete。可数名词，前面要有冠词。",
+        "pos": "n."
+      },
+      {
+        "id": "I2",
+        "en": "course",
+        "zh": "进程",
+        "tag": "稳",
+        "brief": "抽象的“进程、过程”，偏书面，常配 in the course of",
+        "obj": "the course of development 发展进程 / in the course of history 在历史进程中",
+        "egs": [
+          "China has made great progress in the course of modernization.",
+          "In the course of history, many nations have risen and fallen.",
+          "The project changed direction in the course of development."
+        ],
+        "detail": "抽象的“进程”，不带“路”的形象，偏客观叙述。固定搭配 in the course of（在……过程中）。注意与 of course（当然）区分。",
+        "pos": "n."
+      },
+      {
+        "id": "I3",
+        "en": "new journey",
+        "zh": "新征程",
+        "tag": "加分",
+        "brief": "近年官方话语高频，前加 a，常配 embark on",
+        "obj": "a new journey of modernization 现代化建设新征程 / embark on a new journey 开启新征程",
+        "egs": [
+          "China has embarked on a new journey toward modernization.",
+          "On the new journey, science and technology play a key role.",
+          "The country is starting a new journey of high-quality development."
+        ],
+        "detail": "近年官方文本高频词，译“新征程”。常与 embark on（开启）搭配。比单用 journey 更有时代感，写政论类翻译很加分。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "11",
+    "title": "在……的征程上",
+    "items": [
+      {
+        "id": "J1",
+        "en": "on the journey of",
+        "zh": "在……的征程上",
+        "tag": "稳",
+        "brief": "介词固定用 on，of 引出征程的具体内容",
+        "obj": "on the journey of national development 在民族发展的征程上 / on the journey of modernization 在现代化征程上",
+        "egs": [
+          "On the journey of national development, China has overcome many difficulties.",
+          "On the journey of modernization, science and technology are vital.",
+          "We must stay united on the journey of national rejuvenation."
+        ],
+        "detail": "“在……征程上”的标准结构，介词必须用 on（不是 in）。of 后接名词或动名词。这是“在自强不息的征程上”的直接对应结构。",
+        "pos": "phr."
+      },
+      {
+        "id": "J2",
+        "en": "on the path of",
+        "zh": "在……的道路上",
+        "tag": "稳",
+        "brief": "与 journey 同义，更强调“方向、路线”",
+        "obj": "on the path of peaceful development 在和平发展道路上 / on the path of reform 在改革道路上",
+        "egs": [
+          "China remains on the path of peaceful development.",
+          "On the path of reform, we must be brave enough to try new things.",
+          "The country is on the path of sustainable development."
+        ],
+        "detail": "与 on the journey of 意思接近，但更强调“路线、方向”，政治话语中很常见（如“和平发展道路”）。两者可互换，path 更强调选择的方向。",
+        "pos": "phr."
+      },
+      {
+        "id": "J3",
+        "en": "in the course of",
+        "zh": "在……过程中",
+        "tag": "加分",
+        "brief": "抽象进程，不强调“路”的形象，偏客观学术",
+        "obj": "in the course of development 在发展过程中 / in the course of reform 在改革过程中",
+        "egs": [
+          "Many problems appeared in the course of development.",
+          "In the course of reform, new challenges keep emerging.",
+          "The city has changed greatly in the course of twenty years."
+        ],
+        "detail": "强调“过程”而非“征程”，语气更客观、学术。适合描述问题与变化的句子；写“在……征程上”强调奋斗气势时，不如 on the journey of。",
+        "pos": "phr."
+      },
+      {
+        "id": "J4",
+        "en": "on the road to",
+        "zh": "在通向……的路上",
+        "tag": "稳",
+        "brief": "通向某个目标的路上，to 是介词，后接目标名词",
+        "obj": "on the road to modernization 在通往现代化的路上 / on the road to success 在成功之路上",
+        "egs": [
+          "The country is on the road to modernization.",
+          "We are still on the road to success.",
+          "On the road to development, no country can go alone."
+        ],
+        "detail": "强调“朝着目标前进”，to 是介词，后接名词。比 journey 更口语、更有画面感，作文结尾句常用。",
+        "pos": "phr."
+      }
+    ]
+  },
+  {
+    "key": "12",
+    "title": "持续",
+    "items": [
+      {
+        "id": "K1",
+        "en": "continue to do",
+        "zh": "持续做",
+        "tag": "稳",
+        "brief": "最直接的“持续”，后接动词原形",
+        "obj": "continue to increase 持续加大 / continue to grow 持续增长 / continue to improve 持续改善",
+        "egs": [
+          "China continues to increase investment in scientific research.",
+          "The number of users continues to grow.",
+          "The government continues to improve people's living standards."
+        ],
+        "detail": "“持续做某事”最直接的译法，后接动词原形；也可 continue doing，两者意思基本相同。适合陈述持续性的动作。",
+        "pos": "phr."
+      },
+      {
+        "id": "K2",
+        "en": "continuously",
+        "zh": "持续地",
+        "tag": "加分",
+        "brief": "副词修饰动词；continuously 不间断，continually 反复，constantly 频繁",
+        "obj": "increase continuously 持续增长 / improve constantly 不断改善",
+        "egs": [
+          "China has continuously increased its investment in science and technology.",
+          "The environment is constantly changing.",
+          "Prices have risen continuously over the past year."
+        ],
+        "detail": "三词有别：continuously 不间断地，continually 反复地（有间断），constantly 频繁地。写“持续加大”用 continuously 最准确。",
+        "pos": "adv."
+      },
+      {
+        "id": "K3",
+        "en": "sustained",
+        "zh": "持续的（形容词）",
+        "tag": "加分",
+        "brief": "修饰名词，强调“保持住、不中断、有后劲”，书面",
+        "obj": "sustained growth 持续增长 / sustained efforts 持续努力 / sustained investment 持续投入",
+        "egs": [
+          "China has achieved sustained economic growth.",
+          "Sustained efforts are needed to protect the environment.",
+          "The country has made sustained investment in education."
+        ],
+        "detail": "作定语修饰名词，比 continuous 更强调“维持住、有后劲”，是政经文本高频形容词。写“持续增长、持续投入”首选它。",
+        "pos": "adj."
+      },
+      {
+        "id": "K4",
+        "en": "unremitting",
+        "zh": "不懈的",
+        "tag": "亮点",
+        "brief": "书面庄重，强调“不放松、不停止”，常配 efforts",
+        "obj": "unremitting efforts 不懈努力 / unremitting pursuit 不懈追求",
+        "egs": [
+          "China has made unremitting efforts to reduce poverty.",
+          "The scientists' unremitting efforts finally paid off.",
+          "Success comes from unremitting pursuit."
+        ],
+        "detail": "书面庄重，强调“毫不松懈”，多与 efforts 搭配。原句“自强不息”里的“不息”可用 with unremitting efforts 表达，是六级提分词。",
+        "pos": "adj."
+      }
+    ]
+  },
+  {
+    "key": "13",
+    "title": "加大……投入",
+    "items": [
+      {
+        "id": "L1",
+        "en": "increase investment in",
+        "zh": "加大……投入",
+        "tag": "稳",
+        "brief": "最标准的“加大投入”，介词固定用 in",
+        "obj": "in scientific research 科研 / in education 教育 / in technology 技术",
+        "egs": [
+          "China continues to increase investment in scientific research.",
+          "The company has increased its investment in artificial intelligence.",
+          "More investment should be made in rural education."
+        ],
+        "detail": "“加大投入”最标准的译法，介词固定用 in。investment 可数不可数均可。被动形式 More investment should be made in... 也很常用。",
+        "pos": "phr."
+      },
+      {
+        "id": "L2",
+        "en": "step up",
+        "zh": "加大（力度）",
+        "tag": "加分",
+        "brief": "及物动词，强调“提高力度、加快节奏”，比 increase 更有动态感",
+        "obj": "step up efforts 加大力度 / step up investment 加大投入 / step up cooperation 加强合作",
+        "egs": [
+          "China is stepping up investment in space technology.",
+          "The government has stepped up efforts to protect the environment.",
+          "We need to step up cooperation with other countries."
+        ],
+        "detail": "比 increase 更有“加力、提速”的动态感，常配 efforts、investment、cooperation。写“加大力度”用它比 increase 更地道。",
+        "pos": "phr."
+      },
+      {
+        "id": "L3",
+        "en": "devote ... to",
+        "zh": "把……投入到",
+        "tag": "加分",
+        "brief": "结构为 devote A to B，to 是介词，后接名词或动名词",
+        "obj": "devote more resources to research 把更多资源投入研究 / devote oneself to 致力于",
+        "egs": [
+          "China devotes more and more resources to scientific research.",
+          "He devoted his whole life to space science.",
+          "More funds should be devoted to basic research."
+        ],
+        "detail": "结构是 devote A to B（A 是投入的东西，B 是投向的对象），to 是介词。devote oneself to 表示“致力于”。适合强调“投入了什么、投向哪里”。",
+        "pos": "phr."
+      },
+      {
+        "id": "L4",
+        "en": "scale up",
+        "zh": "扩大（投入）规模",
+        "tag": "亮点",
+        "brief": "强调“规模上的扩大、成倍增长”，比 increase 更现代",
+        "obj": "scale up investment 扩大投入规模 / scale up production 扩大生产",
+        "egs": [
+          "The country plans to scale up investment in clean energy.",
+          "The company scaled up production to meet demand.",
+          "We should scale up support for rural schools."
+        ],
+        "detail": "强调“规模扩大、成倍增长”，比 increase 更现代、更有力。科技、产业类文本中很常见。",
+        "pos": "phr."
+      },
+      {
+        "id": "L5",
+        "en": "boost investment in",
+        "zh": "大力提升……投入",
+        "tag": "亮点",
+        "brief": "与 increase 同样通用、不带方向限定，但更有力，是最佳升级词",
+        "obj": "boost investment in scientific research 加大科研投入 / boost funding for education 加大教育投入 / boost spending on R&D 加大研发支出",
+        "egs": [
+          "China has boosted investment in scientific research over the past decade.",
+          "The government plans to boost funding for basic research.",
+          "Many companies are boosting their investment in artificial intelligence."
+        ],
+        "detail": "boost 意为“提升、促进”，本身不含“力度”“规模”等方向限定，因此和 increase 一样通用，但语气更有力、更像新闻与政论语体。及物动词，直接接 investment / funding / spending。这是把 increase investment in 升一级的首选。",
+        "pos": "phr."
+      },
+      {
+        "id": "L6",
+        "en": "ramp up investment in",
+        "zh": "逐步加大……投入",
+        "tag": "亮点",
+        "brief": "现代通用表达，含“稳步提速”意味，比 step up 少一点限定",
+        "obj": "ramp up investment in technology 加大技术投入 / ramp up support for 加大对……的支持",
+        "egs": [
+          "China is ramping up investment in clean energy.",
+          "The company has ramped up spending on research and development.",
+          "The country ramped up support for rural education."
+        ],
+        "detail": "ramp up 原义“沿斜坡上升”，引申为“逐步加大、提速”，语气比 increase 强、比 scale up 少一点“规模”限定。多用于经济、产业类报道，写作中用一次很出彩。",
+        "pos": "phr."
+      },
+      {
+        "id": "L7",
+        "en": "invest more heavily in",
+        "zh": "在……上加大投入",
+        "tag": "加分",
+        "brief": "从动词 invest 角度表达，比名词 investment 更简洁流畅",
+        "obj": "invest heavily in scientific research 在科研上大量投入 / invest more in education 加大教育投入",
+        "egs": [
+          "China has invested more heavily in scientific research than ever before.",
+          "The company invests heavily in talent training.",
+          "We should invest more in rural education."
+        ],
+        "detail": "用动词 invest + 副词 heavily / more 表达“加大投入”，比 increase investment in 更简洁、更像英语母语表达。注意介词仍是 in。",
+        "pos": "phr."
+      },
+      {
+        "id": "L8",
+        "en": "channel resources into",
+        "zh": "把资源导向……",
+        "tag": "亮点",
+        "brief": "书面高级表达，强调“引导资源流向”，常接 fields / key areas",
+        "obj": "channel resources into key fields 把资源导向重点领域 / direct funds to 把资金投向",
+        "egs": [
+          "The government has channeled more resources into scientific research.",
+          "Resources should be channeled into key areas of technology.",
+          "The country is directing more funds to basic research."
+        ],
+        "detail": "channel 原义“开渠引水”，引申为“引导资源流向”，比 increase 更有画面感和政策感。同类还有 direct ... to、steer ... into。适合写“把资源集中投向某领域”的句子。",
+        "pos": "phr."
+      },
+      {
+        "id": "L9",
+        "en": "make greater investment in",
+        "zh": "在……上作出更大投入",
+        "tag": "加分",
+        "brief": "make + 名词结构，比 increase investment in 更正式",
+        "obj": "in scientific research 科研 / in talent training 人才培养",
+        "egs": [
+          "China has made greater investment in scientific research.",
+          "The company has made greater investment in talent training.",
+          "Greater investment should be made in rural education."
+        ],
+        "detail": "make greater / more investment in 是 increase investment in 的正式替换，结构更书面。被动形式 Greater investment should be made in... 也很好用。",
+        "pos": "phr."
+      },
+      {
+        "id": "L10",
+        "en": "focus efforts on",
+        "zh": "把力量集中在……",
+        "tag": "加分",
+        "brief": "强调“集中资源、精力于某处”，适合写“集中投入、重点突破”",
+        "obj": "on key areas 重点领域 / on research 研究 / on poverty alleviation 脱贫攻坚",
+        "egs": [
+          "China is focusing efforts on key areas of technology.",
+          "We should focus our efforts on basic research.",
+          "The country has focused its efforts on poverty alleviation."
+        ],
+        "detail": "意为“把力量、资源集中在某处”，适合写“集中投入、重点突破”。介词用 on。也可说 concentrate efforts on。",
+        "pos": "phr."
+      }
+    ]
+  },
+  {
+    "key": "14",
+    "title": "科研",
+    "items": [
+      {
+        "id": "M1",
+        "en": "scientific research",
+        "zh": "科研",
+        "tag": "稳",
+        "brief": "标准译法，不可数，不加 s",
+        "obj": "carry out scientific research 开展科研 / investment in scientific research 科研投入",
+        "egs": [
+          "China continues to increase investment in scientific research.",
+          "Scientific research requires patience and long-term support.",
+          "The university is strong in scientific research."
+        ],
+        "detail": "“科研”的标准译法，不可数。动词常配 carry out（开展）、conduct、support。写“科研投入”是 investment in scientific research。",
+        "pos": "n."
+      },
+      {
+        "id": "M2",
+        "en": "research and development (R&D)",
+        "zh": "研发",
+        "tag": "加分",
+        "brief": "固定术语，缩写 R&D 必须带 &，中间要有 and",
+        "obj": "R&D spending 研发支出 / investment in R&D 研发投入",
+        "egs": [
+          "China's spending on research and development has grown rapidly.",
+          "The company invests heavily in research and development.",
+          "Research and development is the key to innovation."
+        ],
+        "detail": "“研发”的标准译法，缩写 R&D 必须带 &。比 scientific research 更偏“技术开发、产业化”。写“研发投入”用 R&D spending 或 investment in R&D。",
+        "pos": "n."
+      },
+      {
+        "id": "M3",
+        "en": "basic research",
+        "zh": "基础研究",
+        "tag": "加分",
+        "brief": "与 applied research（应用研究）相对，科技类翻译高频配对",
+        "obj": "basic research 基础研究 / applied research 应用研究",
+        "egs": [
+          "Basic research is the source of major breakthroughs.",
+          "China has increased support for basic research.",
+          "Without basic research, applied technology cannot go far."
+        ],
+        "detail": "与 applied research（应用研究）相对，是科技类翻译的高频配对。写“加强基础研究”用 strengthen support for basic research。",
+        "pos": "n."
+      },
+      {
+        "id": "M4",
+        "en": "investment in scientific research",
+        "zh": "科研投入",
+        "tag": "稳",
+        "brief": "完整名词短语，in 引出投入领域",
+        "obj": "increase / expand investment in scientific research 加大科研投入",
+        "egs": [
+          "China's investment in scientific research has increased year by year.",
+          "Investment in scientific research is an investment in the future.",
+          "The country has doubled its investment in scientific research."
+        ],
+        "detail": "“科研投入”完整的名词短语形式。动词配 increase、expand、double。也可说 spending on scientific research（更偏“支出”）。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "15",
+    "title": "信息技术",
+    "items": [
+      {
+        "id": "N1",
+        "en": "information technology (IT)",
+        "zh": "信息技术",
+        "tag": "稳",
+        "brief": "标准术语，缩写 IT，不可数",
+        "obj": "the IT industry 信息技术产业 / in the field of information technology 在信息技术领域",
+        "egs": [
+          "China has made great progress in information technology.",
+          "Information technology has changed the way people work.",
+          "The IT industry is growing rapidly in China."
+        ],
+        "detail": "标准术语，缩写 IT。作定语时说 IT industry、IT sector。写“信息技术领域”用 in the field of information technology 或直接 in IT。",
+        "pos": "n."
+      },
+      {
+        "id": "N2",
+        "en": "the IT industry",
+        "zh": "信息技术产业",
+        "tag": "加分",
+        "brief": "加 industry 指产业，前面要有 the",
+        "obj": "develop the IT industry 发展信息技术产业",
+        "egs": [
+          "The IT industry has become a pillar of the economy.",
+          "China's IT industry is among the largest in the world.",
+          "The city is building a strong IT industry."
+        ],
+        "detail": "加 industry 指“产业”，前面要有 the。同类：the AI industry、the space industry。“领域”和“产业”要分清，别混用。",
+        "pos": "n."
+      },
+      {
+        "id": "N3",
+        "en": "digital technology",
+        "zh": "数字技术",
+        "tag": "加分",
+        "brief": "比 IT 更现代、更宽泛，涵盖大数据、云计算、5G",
+        "obj": "digital technology 数字技术 / the digital economy 数字经济",
+        "egs": [
+          "Digital technology has changed everyday life in China.",
+          "The digital economy is growing faster than traditional industries.",
+          "Digital technology makes public services more convenient."
+        ],
+        "detail": "比 information technology 更现代、更宽泛，涵盖大数据、云计算、5G 等。写“数字经济”是 the digital economy。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "16",
+    "title": "人工智能",
+    "items": [
+      {
+        "id": "O1",
+        "en": "artificial intelligence (AI)",
+        "zh": "人工智能",
+        "tag": "稳",
+        "brief": "标准术语，缩写 AI，不可数",
+        "obj": "in the field of artificial intelligence 在人工智能领域 / AI technology 人工智能技术",
+        "egs": [
+          "China has made new breakthroughs in artificial intelligence.",
+          "Artificial intelligence is changing the way we live and work.",
+          "The company is a leader in artificial intelligence."
+        ],
+        "detail": "标准术语，缩写 AI。写“人工智能领域”用 in the field of artificial intelligence 或直接 in AI。作定语时用 AI technology、AI industry。",
+        "pos": "n."
+      },
+      {
+        "id": "O2",
+        "en": "AI technology",
+        "zh": "人工智能技术",
+        "tag": "稳",
+        "brief": "具体技术层面，比单说 AI 更明确",
+        "obj": "develop AI technology 发展人工智能技术",
+        "egs": [
+          "AI technology has been widely used in medical care.",
+          "China is developing AI technology rapidly.",
+          "AI technology brings both opportunities and challenges."
+        ],
+        "detail": "具体指技术本身，比单说 AI 更明确。同类搭配：space technology、digital technology。",
+        "pos": "n."
+      },
+      {
+        "id": "O3",
+        "en": "the AI industry",
+        "zh": "人工智能产业",
+        "tag": "加分",
+        "brief": "指产业，前面要有 the",
+        "obj": "develop the AI industry 发展人工智能产业",
+        "egs": [
+          "The AI industry has attracted huge investment.",
+          "China's AI industry is growing at a remarkable speed.",
+          "The government supports the development of the AI industry."
+        ],
+        "detail": "指产业，前面要 the。与 AI technology（技术）区分：industry 是产业，technology 是技术。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "17",
+    "title": "航天",
+    "items": [
+      {
+        "id": "T1",
+        "en": "aerospace",
+        "zh": "航空航天",
+        "tag": "加分",
+        "brief": "兼作形容词与名词，涵盖大气层内（航空）与外（航天），比 space 更宽",
+        "obj": "形容词：aerospace industry 航空航天产业 / aerospace technology 航空航天技术；名词：work in aerospace 从事航空航天",
+        "egs": [
+          "China's aerospace industry has developed rapidly.",
+          "Aerospace technology is a symbol of national strength.",
+          "He works in the aerospace field."
+        ],
+        "detail": "一个词兼作形容词与名词，是“航空航天”整体最标准的说法。单指外层空间用 space，指“航空航天”整体用 aerospace。",
+        "pos": "n./adj."
+      },
+      {
+        "id": "T2",
+        "en": "space",
+        "zh": "太空、空间",
+        "tag": "稳",
+        "brief": "名词，指大气层外的空间；作定语时直接放名词前，不加 of",
+        "obj": "space technology 航天技术 / space exploration 太空探索 / in space 在太空中",
+        "egs": [
+          "China has made great progress in space technology.",
+          "Man first went into space in 1961.",
+          "Space exploration helps us understand the universe."
+        ],
+        "detail": "不可数名词，指外层空间。作定语时直接放名词前（space station、space program），不加 of。注意 in space 用零冠词。",
+        "pos": "n."
+      },
+      {
+        "id": "T3",
+        "en": "spaceflight / space flight",
+        "zh": "航天飞行",
+        "tag": "加分",
+        "brief": "指“飞行”这一行为，比 space 更具体，常与 manned 连用",
+        "obj": "manned spaceflight 载人航天飞行 / spaceflight mission 航天飞行任务",
+        "egs": [
+          "China has carried out many manned spaceflights.",
+          "Spaceflight requires extremely high technology.",
+          "The spaceflight was broadcast live across the country."
+        ],
+        "detail": "指“航天飞行”这个行为。常与 manned 搭配成 manned spaceflight（载人航天飞行）。可写成一个词或两个词。",
+        "pos": "n."
+      },
+      {
+        "id": "T4",
+        "en": "space program",
+        "zh": "航天工程（国家计划）",
+        "tag": "稳",
+        "brief": "指国家层面的系列航天工程，英式拼写 programme 亦可",
+        "obj": "the manned space program 载人航天工程 / the lunar exploration program 探月工程",
+        "egs": [
+          "China's space program has made remarkable achievements.",
+          "The space program has trained a large number of scientists.",
+          "The country invests heavily in its space program."
+        ],
+        "detail": "“航天工程”最常用的译法，指国家层面的系列航天计划。具体工程加定语：manned space program、lunar exploration program。",
+        "pos": "n."
+      },
+      {
+        "id": "T5",
+        "en": "space engineering",
+        "zh": "航天工程（技术学科）",
+        "tag": "加分",
+        "brief": "偏工程技术与学科，不是国家系列计划",
+        "obj": "space engineering 航天工程 / aerospace engineering 航空航天工程",
+        "egs": [
+          "He studied space engineering at university.",
+          "Space engineering requires cooperation across many fields.",
+          "China has built a strong team in space engineering."
+        ],
+        "detail": "偏“工程技术与学科”，指具体工程技术。写“航天工程领域取得突破”用它更准；写“航天工程（计划）”用 space program。",
+        "pos": "n."
+      },
+      {
+        "id": "T6",
+        "en": "the space industry",
+        "zh": "航天产业",
+        "tag": "加分",
+        "brief": "产业层面，前面要 the",
+        "obj": "develop the space industry 发展航天产业",
+        "egs": [
+          "The space industry has become a new growth point.",
+          "China's space industry is growing rapidly.",
+          "Private companies are entering the space industry."
+        ],
+        "detail": "指产业，前面要 the。与 space program（国家计划）、space technology（技术）三个层面要分清。",
+        "pos": "n."
+      },
+      {
+        "id": "T7",
+        "en": "space technology",
+        "zh": "航天技术",
+        "tag": "稳",
+        "brief": "技术层面，比 space program（工程计划）更具体",
+        "obj": "in the field of space technology 在航天技术领域",
+        "egs": [
+          "China has made breakthroughs in space technology.",
+          "Space technology is widely used in daily life.",
+          "The country has invested heavily in space technology."
+        ],
+        "detail": "指技术层面。写“航天技术领域”用 in the field of space technology。",
+        "pos": "n."
+      },
+      {
+        "id": "T8",
+        "en": "space exploration",
+        "zh": "太空探索、航天探索",
+        "tag": "稳",
+        "brief": "固定搭配，比 space research 更常用",
+        "obj": "lunar exploration 探月 / deep space exploration 深空探测",
+        "egs": [
+          "China has made great progress in space exploration.",
+          "Space exploration helps us understand the universe.",
+          "The country is stepping up deep space exploration."
+        ],
+        "detail": "“太空探索”的固定搭配。同类：lunar exploration（探月）、deep space exploration（深空探测）。",
+        "pos": "n."
+      },
+      {
+        "id": "T9",
+        "en": "manned space program",
+        "zh": "载人航天工程",
+        "tag": "亮点",
+        "brief": "manned（载人的）是关键，不能省",
+        "obj": "the manned space program 载人航天工程 / manned spaceflight 载人航天飞行",
+        "egs": [
+          "China's manned space program has achieved great success.",
+          "The manned space program sent astronauts into space.",
+          "The manned space program shows China's scientific strength."
+        ],
+        "detail": "manned（载人的）是关键，不能省。是航天成就报道中的高频短语。",
+        "pos": "n."
+      },
+      {
+        "id": "T10",
+        "en": "the Chang'e lunar exploration program",
+        "zh": "嫦娥探月工程",
+        "tag": "亮点",
+        "brief": "专有名词，Chang'e 用拼音，lunar 是“月球的”",
+        "obj": "lunar exploration 探月 / the lunar probe 月球探测器",
+        "egs": [
+          "The Chang'e lunar exploration program has achieved new breakthroughs.",
+          "The Chang'e lunar exploration program has brought back moon samples.",
+          "China's lunar exploration program is open to international cooperation."
+        ],
+        "detail": "专有名词，Chang'e 用拼音。lunar（月球的）比 moon 更书面专业。同类：lunar probe（月球探测器）、lunar landing（登月）。",
+        "pos": "n."
+      },
+      {
+        "id": "T11",
+        "en": "the Long March rocket",
+        "zh": "长征系列火箭",
+        "tag": "亮点",
+        "brief": "专有名词，Long March 首字母大写；型号写作 Long March-5",
+        "obj": "the Long March-5 rocket 长征五号火箭 / launch vehicle 运载火箭",
+        "egs": [
+          "The Long March rocket carried the satellite into space.",
+          "China has developed a series of Long March rockets.",
+          "The Long March-5 is one of China's most powerful launch vehicles."
+        ],
+        "detail": "专有名词，Long March 首字母大写，型号写作 Long March-5。“运载火箭”也可用 launch vehicle，更书面。",
+        "pos": "n."
+      },
+      {
+        "id": "T12",
+        "en": "astronaut / taikonaut",
+        "zh": "航天员",
+        "tag": "稳",
+        "brief": "通用词 astronaut；中国航天员外媒常称 taikonaut",
+        "obj": "Chinese astronaut 中国航天员 / send astronauts into space 送航天员上太空",
+        "egs": [
+          "Chinese astronauts have carried out spacewalks.",
+          "The astronauts spent six months on the space station.",
+          "Foreign media often call Chinese astronauts taikonauts."
+        ],
+        "detail": "astronaut 是通用词；taikonaut 是外媒仿 cosmonaut 造的词，专指中国航天员，考试用 astronaut 即可。",
+        "pos": "n."
+      },
+      {
+        "id": "T13",
+        "en": "space station",
+        "zh": "空间站",
+        "tag": "稳",
+        "brief": "固定搭配，直接连写，不加 of；中国空间站叫 Tiangong",
+        "obj": "the Tiangong space station 天宫空间站 / on the space station 在空间站上",
+        "egs": [
+          "China has built its own space station.",
+          "The astronauts live and work on the space station.",
+          "The Tiangong space station welcomes international cooperation."
+        ],
+        "detail": "固定搭配，直接连写，不加 of。中国空间站叫 Tiangong（天宫），首字母大写。",
+        "pos": "n."
+      },
+      {
+        "id": "T14",
+        "en": "lunar probe",
+        "zh": "月球探测器",
+        "tag": "加分",
+        "brief": "probe 是“探测器”，lunar 是“月球的”",
+        "obj": "the lunar probe 月球探测器 / the Mars probe 火星探测器",
+        "egs": [
+          "China has sent several lunar probes to the moon.",
+          "The lunar probe landed on the far side of the moon.",
+          "The data sent back by the probe is of great value."
+        ],
+        "detail": "probe（探测器）是航天高频词，同类：Mars probe（火星探测器）。与 lunar lander（月球着陆器）区分。",
+        "pos": "n."
+      },
+      {
+        "id": "T15",
+        "en": "space cause",
+        "zh": "航天事业",
+        "tag": "加分",
+        "brief": "cause 意为“事业”，中国语境常用；也可用 space endeavor",
+        "obj": "the space cause 航天事业 / devote oneself to the space cause 献身航天事业",
+        "egs": [
+          "Generations of scientists have devoted themselves to China's space cause.",
+          "The space cause needs the support of the whole society.",
+          "China's space cause has entered a new stage."
+        ],
+        "detail": "“事业”用 cause（事业、追求），是中国语境常见译法，也可用 space endeavor。注意 cause 还有“原因”义，别混。",
+        "pos": "n."
+      },
+      {
+        "id": "T16",
+        "en": "satellite",
+        "zh": "卫星",
+        "tag": "稳",
+        "brief": "可数名词，常配 launch / send into orbit",
+        "obj": "launch a satellite 发射卫星 / communications satellite 通信卫星 / weather satellite 气象卫星",
+        "egs": [
+          "China has launched many satellites into space.",
+          "Communications satellites make global communication possible.",
+          "The weather satellite helps predict natural disasters."
+        ],
+        "detail": "可数名词，常配 launch（发射）、send into orbit（送入轨道）。定语形式：communications satellite、weather satellite。",
+        "pos": "n."
+      },
+      {
+        "id": "T17",
+        "en": "spacecraft",
+        "zh": "航天器、飞船",
+        "tag": "加分",
+        "brief": "单复数同形，不加 s",
+        "obj": "the Shenzhou spacecraft 神舟飞船 / unmanned spacecraft 无人航天器",
+        "egs": [
+          "The spacecraft docked with the space station.",
+          "China has developed a new generation of spacecraft.",
+          "The unmanned spacecraft sent back clear images."
+        ],
+        "detail": "单复数同形（one spacecraft, two spacecraft），不加 s。中国的“神舟飞船”是 the Shenzhou spacecraft。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "18",
+    "title": "取得突破",
+    "items": [
+      {
+        "id": "Q1",
+        "en": "make breakthroughs in",
+        "zh": "在……取得突破",
+        "tag": "稳",
+        "brief": "固定搭配，breakthrough 可数，介词固定 in",
+        "obj": "in information technology 在信息技术领域 / in AI 在人工智能领域 / in space technology 在航天技术领域",
+        "egs": [
+          "China has made new breakthroughs in artificial intelligence.",
+          "Scientists have made a breakthrough in cancer treatment.",
+          "The country continues to make breakthroughs in space technology."
+        ],
+        "detail": "“取得突破”最标准的译法，介词固定用 in。breakthrough 是可数名词，单数要加 a（make a breakthrough），复数加 s。",
+        "pos": "phr."
+      },
+      {
+        "id": "Q2",
+        "en": "achieve a breakthrough",
+        "zh": "实现突破",
+        "tag": "加分",
+        "brief": "比 make 更正式，成就意味更强",
+        "obj": "achieve a major breakthrough 实现重大突破",
+        "egs": [
+          "The team achieved a major breakthrough in the research.",
+          "China has achieved breakthroughs in many fields.",
+          "Without long-term effort, no one can achieve a real breakthrough."
+        ],
+        "detail": "比 make a breakthrough 更正式、更有“成就”意味，适合总结性句子。新闻体中也可用 score a breakthrough。",
+        "pos": "phr."
+      },
+      {
+        "id": "Q3",
+        "en": "a major breakthrough",
+        "zh": "重大突破",
+        "tag": "加分",
+        "brief": "名词短语，修饰词按程度选：major / new / significant / historic",
+        "obj": "a major / new / significant breakthrough 重大 / 新 / 显著突破",
+        "egs": [
+          "The discovery is a major breakthrough in medical science.",
+          "China has made a series of new breakthroughs in space technology.",
+          "This is a significant breakthrough for the whole industry."
+        ],
+        "detail": "名词短语作表语或宾语，修饰词按程度选：major（重大）、new（新）、significant（显著）、historic（历史性）。也可说 a series of breakthroughs（一系列突破）。",
+        "pos": "n."
+      },
+      {
+        "id": "Q4",
+        "en": "an unprecedented breakthrough",
+        "zh": "前所未有的突破",
+        "tag": "亮点",
+        "brief": "unprecedented（前所未有的）是六级高分限定词，用来强调突破的量级",
+        "obj": "an unprecedented breakthrough in... 在……上取得前所未有的突破",
+        "egs": [
+          "China has made an unprecedented breakthrough in space technology.",
+          "The discovery is an unprecedented breakthrough in medical science.",
+          "The company achieved an unprecedented breakthrough in chip design."
+        ],
+        "detail": "unprecedented 意为“前所未有的、空前的”，是六级高分限定词。常搭配 in + 领域。近义还有 record-breaking（破纪录的），但 unprecedented 更书面。",
+        "pos": "n."
+      },
+      {
+        "id": "Q5",
+        "en": "a brand-new breakthrough",
+        "zh": "全新的突破",
+        "tag": "加分",
+        "brief": "brand-new 强调“崭新”，比 new 更有力，带连字符，只作定语",
+        "obj": "make a brand-new breakthrough in... 在……取得全新突破",
+        "egs": [
+          "Scientists have made a brand-new breakthrough in artificial intelligence.",
+          "The team achieved a brand-new breakthrough in materials science.",
+          "This is a brand-new breakthrough in the treatment of the disease."
+        ],
+        "detail": "brand-new（全新的、崭新的）比 new 更有力，必须带连字符。只作定语、不作表语；也可说 an entirely new breakthrough。",
+        "pos": "n."
+      },
+      {
+        "id": "Q6",
+        "en": "a landmark breakthrough",
+        "zh": "里程碑式突破",
+        "tag": "亮点",
+        "brief": "landmark 指“里程碑式”，强调历史节点意义，比 major 更有分量",
+        "obj": "a landmark breakthrough in... 在……上的里程碑式突破",
+        "egs": [
+          "The mission marks a landmark breakthrough in China's space program.",
+          "The agreement is a landmark breakthrough in international cooperation.",
+          "Scientists called it a landmark breakthrough in cancer research."
+        ],
+        "detail": "landmark 原义“地标”，引申为“里程碑式的、划时代的”，比 major 更有历史分量。同类表达：a milestone（里程碑）、a turning point（转折点）。",
+        "pos": "n."
+      },
+      {
+        "id": "Q7",
+        "en": "a historic breakthrough",
+        "zh": "历史性突破",
+        "tag": "加分",
+        "brief": "historic = 有历史意义的；historical = 与历史有关的，别混",
+        "obj": "a historic breakthrough in... 在……上的历史性突破",
+        "egs": [
+          "China has made a historic breakthrough in lunar exploration.",
+          "The two countries reached a historic breakthrough in trade talks.",
+          "It is a historic breakthrough for the whole industry."
+        ],
+        "detail": "historic 意为“有历史意义的、重大的”；historical 意为“与历史有关的、历史上的”。写“历史性突破”必须用 historic，用 historical 就变成“历史上的突破”。",
+        "pos": "n."
+      },
+      {
+        "id": "Q8",
+        "en": "a decisive breakthrough",
+        "zh": "决定性突破",
+        "tag": "加分",
+        "brief": "强调“起决定作用、扭转局面”，比 major 更强调结果",
+        "obj": "a decisive breakthrough in... 在……上的决定性突破",
+        "egs": [
+          "Scientists made a decisive breakthrough in the final stage of the research.",
+          "The new technology is a decisive breakthrough for the industry.",
+          "The battle marked a decisive breakthrough in the war."
+        ],
+        "detail": "强调“起决定作用、扭转局面”，比 major 更强调结果。常与 in the final stage、for the industry 等搭配。",
+        "pos": "n."
+      },
+      {
+        "id": "Q9",
+        "en": "a series of breakthroughs",
+        "zh": "一系列突破",
+        "tag": "加分",
+        "brief": "series 单复数同形，of 后接复数名词",
+        "obj": "a series of breakthroughs in... 在……的一系列突破",
+        "egs": [
+          "China has made a series of breakthroughs in space technology.",
+          "The team has achieved a series of breakthroughs in recent years.",
+          "A series of breakthroughs have changed the whole industry."
+        ],
+        "detail": "series 单复数同形（a series / two series），of 后接复数名词。谓语用单数或复数都不算错，考试用单数更稳。",
+        "pos": "n."
+      },
+      {
+        "id": "Q10",
+        "en": "break new ground",
+        "zh": "开辟新领域、取得突破",
+        "tag": "亮点",
+        "brief": "地道习语，意为“破土开新地”，替换 make a breakthrough 更显水平",
+        "obj": "break new ground in... 在……领域开辟新天地",
+        "egs": [
+          "Chinese scientists have broken new ground in quantum computing.",
+          "The research breaks new ground in the study of the brain.",
+          "The company is breaking new ground in clean energy."
+        ],
+        "detail": "地道习语，意为“开辟新领域、做出开创性成果”。介词用 in。不规则变化：break - broke - broken。写作中用它替换 make a breakthrough，立刻显得不套路。",
+        "pos": "phr."
+      },
+      {
+        "id": "Q11",
+        "en": "keep making new breakthroughs",
+        "zh": "不断取得新突破",
+        "tag": "稳",
+        "brief": "keep + doing 对应“不断、持续”，也可用 continue to make",
+        "obj": "in the fields of... 在……等领域",
+        "egs": [
+          "China keeps making new breakthroughs in artificial intelligence.",
+          "The team has kept making new breakthroughs over the past decade.",
+          "Only by continuous effort can we keep making new breakthroughs."
+        ],
+        "detail": "keep doing 表示“不断、持续”，正好对应原文“不断取得新突破”。也可说 continue to make new breakthroughs。这是六级翻译里处理“不断”的常用方式。",
+        "pos": "phr."
+      },
+      {
+        "id": "Q12",
+        "en": "a substantial breakthrough",
+        "zh": "实质性突破",
+        "tag": "加分",
+        "brief": "substantial 意为“实质性的、有实际分量的”，与“表面上的”相对",
+        "obj": "a substantial breakthrough in... 在……上的实质性突破",
+        "egs": [
+          "The two sides have made a substantial breakthrough in the negotiations.",
+          "China has achieved a substantial breakthrough in chip technology.",
+          "We need a substantial breakthrough, not a small improvement."
+        ],
+        "detail": "substantial 强调“实质性的、有实际分量的”，与表面、形式相对。常与 in negotiations、in technology 搭配。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "19",
+    "title": "重视",
+    "items": [
+      {
+        "id": "S1",
+        "en": "attach great importance to",
+        "zh": "高度重视",
+        "tag": "亮点",
+        "brief": "最常用的“重视”框架，to 是介词，后接名词或动名词",
+        "obj": "to education 教育 / to scientific research 科研 / to environmental protection 环保",
+        "egs": [
+          "The Chinese government attaches great importance to scientific research.",
+          "We should attach great importance to the development of basic education.",
+          "Chinese families attach great importance to their children's education."
+        ],
+        "detail": "用“重视”代替“投入”，避免与 investment 重复，是句式升级最省力的一招。to 是介词，后接名词或动名词（attach importance to doing）。",
+        "pos": "phr."
+      },
+      {
+        "id": "S2",
+        "en": "give priority to",
+        "zh": "优先考虑、优先做",
+        "tag": "亮点",
+        "brief": "把某件事排在前面先办，是“重视”落实到行动的版本，to 是介词",
+        "obj": "to education 教育 / to scientific research 科研 / to environmental protection 环保",
+        "egs": [
+          "The government gives priority to the development of education.",
+          "China gives priority to scientific research in its national strategy.",
+          "We should give priority to the protection of the environment."
+        ],
+        "detail": "priority 意为“优先权、优先处理的事”。give priority to = 把……排在前面先做，因此它既是“重视”的行动化表达，也常用在政策文本里。to 是介词，后接名词。",
+        "pos": "phr."
+      },
+      {
+        "id": "S3",
+        "en": "set great store by",
+        "zh": "非常看重",
+        "tag": "亮点",
+        "brief": "地道习语，比 attach importance to 更口语、更地道，介词固定 by",
+        "obj": "by education 教育 / by tradition 传统 / by honesty 诚信",
+        "egs": [
+          "Chinese people set great store by education.",
+          "The company sets great store by innovation.",
+          "We should set great store by honesty and trust."
+        ],
+        "detail": "地道习语，意为“把……看得很重”，比 attach great importance to 更地道。介词固定 by。写作中用一次很出彩。",
+        "pos": "phr."
+      },
+      {
+        "id": "S4",
+        "en": "place a high value on",
+        "zh": "看重、重视",
+        "tag": "加分",
+        "brief": "与 attach importance to 同义，结构更简洁，介词固定 on",
+        "obj": "on education 教育 / on health 健康 / on cooperation 合作",
+        "egs": [
+          "Chinese society places a high value on family ties.",
+          "The government places a high value on scientific research.",
+          "We should place a high value on personal integrity."
+        ],
+        "detail": "与 attach great importance to 同义，结构更简洁。介词固定 on（不是 to）。也可说 put a high value on。",
+        "pos": "phr."
+      },
+      {
+        "id": "S5",
+        "en": "think highly of",
+        "zh": "高度评价、看重",
+        "tag": "加分",
+        "brief": "口语与书面皆可，宾语可以是人或事物，反义为 think little of",
+        "obj": "think highly of sb 高度评价某人 / think highly of education 重视教育",
+        "egs": [
+          "The Chinese think highly of education.",
+          "His colleagues think highly of his work.",
+          "We should think highly of those who serve the public."
+        ],
+        "detail": "意为“对……评价很高、看重”，宾语可以是人或事物。反义是 think little of（看不起）。比 attach importance to 更口语。",
+        "pos": "phr."
+      },
+      {
+        "id": "S6",
+        "en": "take ... seriously",
+        "zh": "认真对待、重视",
+        "tag": "加分",
+        "brief": "结构是 take + 宾语 + seriously，副词放在宾语之后",
+        "obj": "take education seriously 重视教育 / take the problem seriously 认真对待问题",
+        "egs": [
+          "Chinese parents take education very seriously.",
+          "We should take environmental problems seriously.",
+          "The government takes public opinions seriously."
+        ],
+        "detail": "结构是 take + 宾语 + seriously，副词放在宾语后。意为“认真对待”，是“重视”的口语化表达，作文中很实用。",
+        "pos": "phr."
+      },
+      {
+        "id": "S7",
+        "en": "attach growing importance to",
+        "zh": "日益重视",
+        "tag": "亮点",
+        "brief": "在 attach importance to 中插入 growing，表“越来越重视”的趋势",
+        "obj": "to education 教育 / to environmental protection 环保 / to mental health 心理健康",
+        "egs": [
+          "China attaches growing importance to environmental protection.",
+          "The world is attaching growing importance to clean energy.",
+          "Society attaches growing importance to mental health."
+        ],
+        "detail": "在固定结构里插入 growing（日益、越来越）表达趋势，比 increasing importance 更简洁。写“随着……人们日益重视”非常合适。",
+        "pos": "phr."
+      },
+      {
+        "id": "S8",
+        "en": "prioritize",
+        "zh": "优先处理、把……放在首位",
+        "tag": "加分",
+        "brief": "动词，直接接宾语，比 give priority to 更简洁有力",
+        "obj": "prioritize education 优先发展教育 / prioritize safety 把安全放在首位 / prioritize A over B 把 A 排在 B 之前",
+        "egs": [
+          "The government prioritizes education in its budget.",
+          "We should prioritize safety over speed.",
+          "The company prioritizes customer needs."
+        ],
+        "detail": "动词，直接接宾语，比 give priority to 更简洁。可配 over 表比较：prioritize A over B（把 A 排在 B 之前）。",
+        "pos": "v."
+      }
+    ]
+  },
+  {
+    "key": "20",
+    "title": "强调・着重",
+    "items": [
+      {
+        "id": "U1",
+        "en": "put greater emphasis on",
+        "zh": "把重点更多地放在、更加强调",
+        "tag": "加分",
+        "brief": "强调“重点落在哪里”，介词固定 on",
+        "obj": "on research 研究 / on quality 质量 / on innovation 创新",
+        "egs": [
+          "China is putting greater emphasis on scientific research.",
+          "Schools should put greater emphasis on students' creativity.",
+          "The government has put greater emphasis on environmental protection."
+        ],
+        "detail": "意为“把重点更多地放在……上”。与 attach importance to 接近，但 emphasis 更强调“重点在哪里”。介词用 on。",
+        "pos": "phr."
+      },
+      {
+        "id": "U2",
+        "en": "lay stress on",
+        "zh": "着重于、侧重",
+        "tag": "加分",
+        "brief": "表示把着力点放在某事上，书面语，介词固定 on",
+        "obj": "on education 教育 / on practice 实践 / on innovation 创新",
+        "egs": [
+          "The policy lays stress on scientific innovation.",
+          "Teachers should lay stress on students' practical ability.",
+          "The report lays stress on the importance of education."
+        ],
+        "detail": "意为“着重于、把着力点放在”，比 emphasize 更书面。介词固定 on。适合议论文中突出某个方面。",
+        "pos": "phr."
+      },
+      {
+        "id": "U3",
+        "en": "lay emphasis on",
+        "zh": "着重强调、重点说明",
+        "tag": "加分",
+        "brief": "与 lay stress on 完全同义，可互换",
+        "obj": "on the importance of... 重点说明……的重要性 / on practical skills 实践技能",
+        "egs": [
+          "The report lays emphasis on the importance of education.",
+          "We should lay emphasis on practical skills.",
+          "The school lays great emphasis on students' health."
+        ],
+        "detail": "与 lay stress on 完全同义，可互换。也可写 place emphasis on。介词固定 on。",
+        "pos": "phr."
+      },
+      {
+        "id": "U4",
+        "en": "stress the importance of",
+        "zh": "强调……的重要性",
+        "tag": "稳",
+        "brief": "stress 作动词直接接宾语，不加介词，最省事的“强调”",
+        "obj": "the importance of education 教育的重要性 / of cooperation 合作的重要性",
+        "egs": [
+          "The report stresses the importance of environmental protection.",
+          "Teachers often stress the importance of hard work.",
+          "The president stressed the importance of international cooperation."
+        ],
+        "detail": "stress 作动词直接接宾语，不加介词，最简洁。常用于“强调……的重要性”这一固定结构，作文中很实用。",
+        "pos": "phr."
+      },
+      {
+        "id": "U5",
+        "en": "highlight",
+        "zh": "突出强调、着重指出",
+        "tag": "亮点",
+        "brief": "动词，意为“使某点更醒目”，直接接宾语，比 emphasize 简明",
+        "obj": "highlight the importance of... 突出……的重要性 / highlight the need for... 突出……的必要性",
+        "egs": [
+          "The report highlights the importance of education.",
+          "Recent events have highlighted the need for reform.",
+          "The exhibition highlights China's scientific achievements."
+        ],
+        "detail": "意为“使突出、使更醒目”，比 emphasize 更简洁有力，常用于报告、新闻。直接接宾语，不加介词。",
+        "pos": "v."
+      },
+      {
+        "id": "U6",
+        "en": "emphasize",
+        "zh": "强调、着重说明",
+        "tag": "稳",
+        "brief": "最基础的“强调”动词，直接接宾语，不带介词",
+        "obj": "emphasize the importance of... 强调……的重要性 / emphasize the need for... 强调……的必要性",
+        "egs": [
+          "The teacher emphasized the importance of reading.",
+          "The report emphasizes the need for reform.",
+          "We should emphasize practical skills in education."
+        ],
+        "detail": "最基础的“强调”动词，直接接宾语，不加介词。名词形式是 emphasis（put emphasis on）。拼写：美式 emphasize，英式 emphasise。",
+        "pos": "v."
+      },
+      {
+        "id": "U7",
+        "en": "underline",
+        "zh": "凸显、使更明显",
+        "tag": "加分",
+        "brief": "原义“在下面画线”，引申为“凸显”，比 emphasize 更形象",
+        "obj": "underline the importance of... 凸显……的重要性 / underline the need for... 凸显……的必要性",
+        "egs": [
+          "The crisis underlines the importance of preparedness.",
+          "These figures underline the need for action.",
+          "The event underlined the value of teamwork."
+        ],
+        "detail": "原义“画下划线”，引申为“凸显、使更明显”，比 emphasize 更形象。常用于“某事件凸显了某问题”的句子。",
+        "pos": "v."
+      },
+      {
+        "id": "U8",
+        "en": "give prominence to",
+        "zh": "突出、给予显著地位",
+        "tag": "加分",
+        "brief": "意为“给予显著地位、使它显眼”，书面正式，介词固定 to",
+        "obj": "to education 教育 / to innovation 创新 / to the needs of the people 人民的需要",
+        "egs": [
+          "The report gives prominence to the role of education.",
+          "The policy gives prominence to scientific innovation.",
+          "We should give prominence to the needs of the people."
+        ],
+        "detail": "意为“使突出、给予显著地位”，书面正式，比 emphasize 多一层“抬高地位”的意味。介词固定 to。",
+        "pos": "phr."
+      },
+      {
+        "id": "U9",
+        "en": "draw attention to",
+        "zh": "引起对……的注意",
+        "tag": "加分",
+        "brief": "把注意力引向某事，是“强调”的委婉说法，介词固定 to",
+        "obj": "draw attention to the problem 引起对问题的关注 / to mental health 心理健康",
+        "egs": [
+          "The report draws attention to the problem of air pollution.",
+          "He drew attention to the risks of the plan.",
+          "The campaign draws attention to mental health."
+        ],
+        "detail": "意为“把注意力引向”，是“强调、提示”的委婉说法。介词固定 to。适合写“唤起关注”类句子。",
+        "pos": "phr."
+      }
+    ]
+  },
+  {
+    "key": "21",
+    "title": "网络（5G 等）",
+    "items": [
+      {
+        "id": "V1",
+        "en": "5G network",
+        "zh": "5G 网络",
+        "tag": "稳",
+        "brief": "可数名词，泛指全国范围的网时用复数 5G networks",
+        "obj": "5G networks cover... 5G 网络覆盖 / build 5G networks 建设 5G 网络 / 5G network coverage 5G 网络覆盖",
+        "egs": [
+          "5G networks now cover the whole country.",
+          "China has built the largest 5G network in the world.",
+          "5G networks make remote medical care possible."
+        ],
+        "detail": "可数名词。泛指全国范围的网络时用复数 5G networks；指“一张网”用单数。写法是 5G + 空格 + network，不加连字符。",
+        "pos": "n."
+      },
+      {
+        "id": "V2",
+        "en": "network coverage",
+        "zh": "网络覆盖",
+        "tag": "加分",
+        "brief": "不可数名词，配 expand / extend / improve",
+        "obj": "expand network coverage 扩大网络覆盖 / nationwide coverage 全国覆盖",
+        "egs": [
+          "China has expanded its network coverage to remote areas.",
+          "5G network coverage has reached most cities in the country.",
+          "Better network coverage makes online education possible in villages."
+        ],
+        "detail": "不可数名词，配 expand、extend、improve。写“覆盖全国”也可说 nationwide coverage（全国覆盖）。",
+        "pos": "n."
+      },
+      {
+        "id": "V3",
+        "en": "digital infrastructure",
+        "zh": "数字基础设施",
+        "tag": "亮点",
+        "brief": "近年政策高频词，常用复数，与 traditional infrastructure 对照",
+        "obj": "build digital infrastructure 建设数字基础设施 / improve digital infrastructure 改善数字基础设施",
+        "egs": [
+          "China has invested heavily in digital infrastructure.",
+          "Digital infrastructure is essential to the digital economy.",
+          "Rural areas need better digital infrastructure."
+        ],
+        "detail": "近年高频政策词，常用复数或泛指单数。与 traditional infrastructure（传统基础设施）对照使用，写新基建类话题很贴。",
+        "pos": "n."
+      },
+      {
+        "id": "V4",
+        "en": "broadband",
+        "zh": "宽带",
+        "tag": "加分",
+        "brief": "不可数名词，不说 a broadband；常配 access to",
+        "obj": "broadband access 宽带接入 / high-speed broadband 高速宽带",
+        "egs": [
+          "High-speed broadband is available in most rural villages.",
+          "Broadband makes online shopping possible in remote areas.",
+          "The country is expanding broadband access to mountain villages."
+        ],
+        "detail": "不可数名词，不能说 a broadband。常配 access to broadband（宽带接入）、high-speed broadband（高速宽带）。",
+        "pos": "n."
+      },
+      {
+        "id": "V5",
+        "en": "mobile internet",
+        "zh": "移动互联网",
+        "tag": "稳",
+        "brief": "不可数名词，配 users of mobile internet",
+        "obj": "mobile internet users 移动互联网用户 / mobile internet access 移动互联网接入",
+        "egs": [
+          "Mobile internet has changed the way people shop.",
+          "China has more mobile internet users than any other country.",
+          "Mobile internet makes daily life more convenient."
+        ],
+        "detail": "不可数名词。“移动互联网用户”是 mobile internet users。同类：mobile payment（移动支付）、mobile phone（手机）。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "22",
+    "title": "覆盖",
+    "items": [
+      {
+        "id": "W1",
+        "en": "cover",
+        "zh": "覆盖",
+        "tag": "稳",
+        "brief": "及物动词，直接接宾语，不加介词；另有“报道、涵盖”义",
+        "obj": "cover an area 覆盖一个地区 / cover the whole country 覆盖全国",
+        "egs": [
+          "5G networks now cover the whole country.",
+          "The forest covers a large area of the province.",
+          "The report covers the main developments of the year."
+        ],
+        "detail": "及物动词，直接接宾语，不加介词。它还有“报道”“涵盖（内容）”的意思，看上下文判断。",
+        "pos": "v."
+      },
+      {
+        "id": "W2",
+        "en": "coverage",
+        "zh": "覆盖（名词）",
+        "tag": "加分",
+        "brief": "不可数名词，含义随搭配变化",
+        "obj": "network coverage 网络覆盖 / media coverage 媒体报道 / insurance coverage 保险范围",
+        "egs": [
+          "The coverage of 5G networks has expanded rapidly.",
+          "The event received wide media coverage.",
+          "Insurance coverage is limited in rural areas."
+        ],
+        "detail": "不可数名词。含义随搭配变化：network coverage 网络覆盖、media coverage 媒体报道、insurance coverage 保险范围。",
+        "pos": "n."
+      },
+      {
+        "id": "W3",
+        "en": "be available across",
+        "zh": "覆盖到、遍及",
+        "tag": "加分",
+        "brief": "用 available（可获得的）表达“覆盖到”，比 cover 更贴近“用得上”",
+        "obj": "be available across the country 全国可用 / be available in most villages 大部分村庄可用",
+        "egs": [
+          "5G services are now available across the country.",
+          "High-speed internet is available in most villages.",
+          "The service is available across the whole province."
+        ],
+        "detail": "用 available（可获得的）表达“覆盖到”，比 cover 更贴近“人们能用上”的意思。介词用 across 或 in。",
+        "pos": "phr."
+      },
+      {
+        "id": "W4",
+        "en": "extend to",
+        "zh": "延伸到、覆盖到",
+        "tag": "加分",
+        "brief": "强调覆盖范围从一处扩展到另一处",
+        "obj": "extend to remote areas 延伸到偏远地区 / extend to all villages 覆盖所有村庄",
+        "egs": [
+          "Network coverage has extended to remote mountain areas.",
+          "The service will extend to all rural schools.",
+          "The railway extends to the border."
+        ],
+        "detail": "强调“从一处扩展到另一处”，配 remote areas、rural villages 等。介词固定 to。",
+        "pos": "phr."
+      }
+    ]
+  },
+  {
+    "key": "23",
+    "title": "远程",
+    "items": [
+      {
+        "id": "X1",
+        "en": "remote",
+        "zh": "远程的、偏远的",
+        "tag": "稳",
+        "brief": "形容词；remote medical care 是“远程医疗”，remote areas 是“偏远地区”",
+        "obj": "remote medical care 远程医疗 / remote areas 偏远地区 / remote control 遥控",
+        "egs": [
+          "Remote medical care has developed rapidly in China.",
+          "Many people in remote areas now have access to online education.",
+          "Remote work has become common in big cities."
+        ],
+        "detail": "一词两义：remote medical care 是“远程医疗”，remote areas 是“偏远地区”。看后面接什么词判断，别混。",
+        "pos": "adj."
+      },
+      {
+        "id": "X2",
+        "en": "remotely",
+        "zh": "远程地",
+        "tag": "加分",
+        "brief": "副词，修饰动词，放在动词后",
+        "obj": "work remotely 远程工作 / monitor remotely 远程监控",
+        "egs": [
+          "Doctors can remotely monitor patients' health.",
+          "More people are working remotely than before.",
+          "The equipment can be controlled remotely."
+        ],
+        "detail": "副词，修饰动词，通常放动词后。“远程做某事”用它最简洁。",
+        "pos": "adv."
+      },
+      {
+        "id": "X3",
+        "en": "distance learning",
+        "zh": "远程教育",
+        "tag": "加分",
+        "brief": "distance 表“远程”只用于 distance learning / education 等固定搭配",
+        "obj": "distance learning 远程教育 / distance education 远程教育",
+        "egs": [
+          "Distance learning has become popular in rural areas.",
+          "Millions of students took part in distance education.",
+          "Distance learning breaks the limit of space."
+        ],
+        "detail": "表示“远程”时只用于 distance learning / distance education 这类固定搭配；医疗要用 remote medical care，不能说 distance medical care。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "24",
+    "title": "远程医疗",
+    "items": [
+      {
+        "id": "Y1",
+        "en": "telemedicine",
+        "zh": "远程医疗",
+        "tag": "亮点",
+        "brief": "一个词概括“远程医疗”，专业术语，不可数",
+        "obj": "telemedicine services 远程医疗服务 / develop telemedicine 发展远程医疗",
+        "egs": [
+          "Telemedicine has developed rapidly in China.",
+          "Telemedicine allows patients in villages to see doctors in cities.",
+          "The hospital has set up a telemedicine platform."
+        ],
+        "detail": "一个词就能表达“远程医疗”，是专业说法，不可数。比 remote medical care 更简洁，作文里用一次很出彩。",
+        "pos": "n."
+      },
+      {
+        "id": "Y2",
+        "en": "remote medical care",
+        "zh": "远程医疗",
+        "tag": "稳",
+        "brief": "remote + medical care 的描述性说法，比 telemedicine 更直白",
+        "obj": "develop remote medical care 发展远程医疗",
+        "egs": [
+          "Remote medical care has developed rapidly in China.",
+          "Remote medical care brings quality services to rural patients.",
+          "The government supports the development of remote medical care."
+        ],
+        "detail": "由 remote（远程）+ medical care（医疗服务）组成，比 telemedicine 更直白易懂。考试中两种都算对。",
+        "pos": "n."
+      },
+      {
+        "id": "Y3",
+        "en": "online diagnosis",
+        "zh": "在线问诊",
+        "tag": "加分",
+        "brief": "远程医疗的具体形式，也可说 online medical consultation",
+        "obj": "offer online diagnosis 提供在线问诊",
+        "egs": [
+          "Many hospitals now offer online diagnosis.",
+          "Online diagnosis saves patients both time and money.",
+          "Online diagnosis became popular during the epidemic."
+        ],
+        "detail": "远程医疗的一种具体形式，指“在线问诊、线上看病”。也可说 online medical consultation。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "25",
+    "title": "迅速",
+    "items": [
+      {
+        "id": "Z1",
+        "en": "develop rapidly",
+        "zh": "迅速发展",
+        "tag": "稳",
+        "brief": "最标准的表达，副词 rapidly 放动词后",
+        "obj": "develop rapidly 迅速发展 / grow rapidly 迅速增长 / expand rapidly 迅速扩张",
+        "egs": [
+          "Remote medical care has developed rapidly in China.",
+          "The city's economy has grown rapidly over the past decade.",
+          "Online education developed rapidly during that period."
+        ],
+        "detail": "最标准的表达，副词放动词后。也可用 swiftly（更文学）、quickly（更口语）。",
+        "pos": "phr."
+      },
+      {
+        "id": "Z2",
+        "en": "rapid",
+        "zh": "迅速的（形容词）",
+        "tag": "稳",
+        "brief": "形容词修饰名词，比 fast 书面、比 quick 正式",
+        "obj": "rapid growth 迅速增长 / rapid development 迅速发展 / rapid change 迅速变化",
+        "egs": [
+          "China has seen rapid development in information technology.",
+          "The rapid growth of the digital economy has created many jobs.",
+          "Rapid changes have taken place in rural areas."
+        ],
+        "detail": "形容词，修饰名词。比 fast 更书面、比 quick 更正式。常见搭配：rapid growth、rapid development、rapid change。",
+        "pos": "adj."
+      },
+      {
+        "id": "Z3",
+        "en": "surge",
+        "zh": "激增、迅速上升",
+        "tag": "加分",
+        "brief": "动词或名词，强调“突然大幅上升”，比 increase 有力",
+        "obj": "prices surge 价格激增 / a surge in demand 需求激增",
+        "egs": [
+          "Demand for online education surged during the epidemic.",
+          "There has been a surge in the number of mobile users.",
+          "Sales surged after the new product was launched."
+        ],
+        "detail": "强调“突然、大幅上升”，比 increase 有力。可作动词（prices surged）或名词（a surge in demand）。",
+        "pos": "v./n."
+      },
+      {
+        "id": "Z4",
+        "en": "shrink",
+        "zh": "迅速萎缩、缩小",
+        "tag": "加分",
+        "brief": "与 surge 相反，表“迅速减弱、缩小”",
+        "obj": "the market shrank 市场萎缩 / shrink rapidly 迅速缩小",
+        "egs": [
+          "The rural population has shrunk rapidly in recent years.",
+          "The market for traditional products is shrinking.",
+          "The forest area has shrunk over the past decades."
+        ],
+        "detail": "表“迅速缩小、萎缩”，是 surge 的反面。同类：decline（下降）、diminish（减少）。",
+        "pos": "v."
+      },
+      {
+        "id": "Z5",
+        "en": "strengthen",
+        "zh": "增强、加强",
+        "tag": "加分",
+        "brief": "及物动词，配 cooperation / ties / position",
+        "obj": "strengthen cooperation 加强合作 / strengthen the economy 增强经济 / strengthen ties 加强联系",
+        "egs": [
+          "The two countries have strengthened cooperation in technology.",
+          "Exercise strengthens the body and the mind.",
+          "China has strengthened its position in the global market."
+        ],
+        "detail": "“迅速增强”可说 strengthen rapidly。常配 cooperation、ties、position、economy。",
+        "pos": "v."
+      }
+    ]
+  },
+  {
+    "key": "26",
+    "title": "电子支付与电子类",
+    "items": [
+      {
+        "id": "AA1",
+        "en": "electronic payment",
+        "zh": "电子支付",
+        "tag": "稳",
+        "brief": "标准说法，可数，泛指时常用复数 electronic payments",
+        "obj": "the use of electronic payments 电子支付的使用 / electronic payment systems 电子支付系统",
+        "egs": [
+          "The use of electronic payments leads the world.",
+          "Electronic payments have replaced cash in most cities.",
+          "Electronic payments make shopping more convenient."
+        ],
+        "detail": "标准说法，可数。泛指这一支付方式时常用复数 the use of electronic payments；简写 e-payment 也可以。同类：mobile payment 移动支付。",
+        "pos": "n."
+      },
+      {
+        "id": "AA2",
+        "en": "mobile payment",
+        "zh": "移动支付",
+        "tag": "稳",
+        "brief": "比 electronic payment 更具体，指手机端支付",
+        "obj": "mobile payment users 移动支付用户 / mobile payment services 移动支付服务",
+        "egs": [
+          "Mobile payment is widely used in China.",
+          "Most young people prefer mobile payment to cash.",
+          "Mobile payment has changed the way people shop."
+        ],
+        "detail": "更具体，指手机端支付。与 electronic payment（电子支付，范围更大）是包含关系。",
+        "pos": "n."
+      },
+      {
+        "id": "AA3",
+        "en": "e-commerce",
+        "zh": "电子商务",
+        "tag": "加分",
+        "brief": "固定术语，e- 后必须带连字符，不可数",
+        "obj": "develop e-commerce 发展电子商务 / rural e-commerce 农村电商",
+        "egs": [
+          "E-commerce has developed rapidly in rural China.",
+          "E-commerce brings new chances to small businesses.",
+          "China is the largest e-commerce market in the world."
+        ],
+        "detail": "固定术语，e- 后必须带连字符，不可数。同类：e-government（电子政务）、e-learning（在线学习）。",
+        "pos": "n."
+      },
+      {
+        "id": "AA4",
+        "en": "e-government",
+        "zh": "电子政务",
+        "tag": "亮点",
+        "brief": "固定术语，指政府通过互联网提供服务",
+        "obj": "develop e-government 发展电子政务 / e-government services 电子政务服务",
+        "egs": [
+          "E-government makes public services more convenient.",
+          "Many cities have improved their e-government systems.",
+          "E-government saves citizens a lot of time."
+        ],
+        "detail": "固定术语，指政府在线服务。也可说 online public services（在线公共服务）。",
+        "pos": "n."
+      },
+      {
+        "id": "AA5",
+        "en": "electronic records",
+        "zh": "电子档案",
+        "tag": "加分",
+        "brief": "record 可数，常用复数",
+        "obj": "keep electronic records 保存电子档案 / medical records 病历档案",
+        "egs": [
+          "Hospitals now keep electronic records of their patients.",
+          "Electronic records make it easier to share information.",
+          "The company stores all documents as electronic records."
+        ],
+        "detail": "record 是可数名词，常用复数。同类：electronic files（电子文件）、a digital archive（数字档案）。",
+        "pos": "n."
+      },
+      {
+        "id": "AA6",
+        "en": "information system",
+        "zh": "信息系统",
+        "tag": "稳",
+        "brief": "固定说法，配 build / develop / improve",
+        "obj": "build an information system 建设信息系统 / management system 管理系统",
+        "egs": [
+          "The hospital has built a new information system.",
+          "Information systems improve the efficiency of management.",
+          "A national information system has been set up."
+        ],
+        "detail": "往年翻译常出现的“系统”类表达。同类：management system（管理系统）、public service system（公共服务体系）。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "27",
+    "title": "领先",
+    "items": [
+      {
+        "id": "AB1",
+        "en": "lead the world in",
+        "zh": "在……方面世界领先",
+        "tag": "稳",
+        "brief": "动词 lead（led, led），后接 in + 领域",
+        "obj": "lead the world in 5G technology 在 5G 技术上世界领先",
+        "egs": [
+          "The use of electronic payments leads the world.",
+          "China leads the world in 5G technology.",
+          "The company leads the world in chip design."
+        ],
+        "detail": "动词 lead（led, led），后接 in + 领域。名词版可说 be the world leader in。",
+        "pos": "phr."
+      },
+      {
+        "id": "AB2",
+        "en": "lead",
+        "zh": "领先、引领",
+        "tag": "稳",
+        "brief": "基本动词，也可用 lead the way（引领、带头）",
+        "obj": "lead in technology 在技术上领先 / lead the way 引领",
+        "egs": [
+          "China leads in high-speed railway technology.",
+          "The country is leading the way in clean energy.",
+          "Our team leads the market in mobile payment."
+        ],
+        "detail": "基本动词，过去式 led。lead the way 意为“引领、带头”，很适合写中国成就。",
+        "pos": "v."
+      },
+      {
+        "id": "AB3",
+        "en": "leading",
+        "zh": "领先的（形容词）",
+        "tag": "加分",
+        "brief": "形容词放名词前，表“领先的、一流的”",
+        "obj": "leading position 领先地位 / leading role 主导作用 / leading producer 主要生产国",
+        "egs": [
+          "China has taken a leading position in 5G technology.",
+          "The company plays a leading role in the industry.",
+          "It is one of the world's leading producers of electric cars."
+        ],
+        "detail": "形容词，放名词前。常配 position（地位）、role（作用）、producer（生产国、厂商）。",
+        "pos": "adj."
+      },
+      {
+        "id": "AB4",
+        "en": "a leading position in",
+        "zh": "在……的领先地位",
+        "tag": "加分",
+        "brief": "名词短语，动词配 take / hold / maintain",
+        "obj": "take a leading position 取得领先地位 / maintain a leading position 保持领先地位",
+        "egs": [
+          "China has taken a leading position in information technology.",
+          "The country maintains a leading position in space technology.",
+          "The company holds a leading position in the market."
+        ],
+        "detail": "名词短语，动词配 take（取得）、hold / maintain（保持）。这是“领先”的名词版，作文里比动词更好接。",
+        "pos": "n."
+      },
+      {
+        "id": "AB5",
+        "en": "take the lead in",
+        "zh": "在……中领先、带头",
+        "tag": "亮点",
+        "brief": "习语，意为“带头、率先行动”，比 lead the world 更强调主动性",
+        "obj": "take the lead in innovation 在创新上带头 / take the lead in reform 在改革中带头",
+        "egs": [
+          "China has taken the lead in 5G development.",
+          "The company took the lead in developing clean energy.",
+          "Several cities have taken the lead in banning plastic bags."
+        ],
+        "detail": "习语，意为“带头、领先”。介词 in 后接名词或动名词。比 lead the world 更强调“率先行动”。",
+        "pos": "phr."
+      }
+    ]
+  },
+  {
+    "key": "28",
+    "title": "展现",
+    "items": [
+      {
+        "id": "AC1",
+        "en": "show",
+        "zh": "展现、显示",
+        "tag": "稳",
+        "brief": "最基础的说法，直接接宾语，但语感平",
+        "obj": "show the development 展现发展 / show the importance 显示重要性",
+        "egs": [
+          "The program shows the remarkable development of space technology.",
+          "The data show a clear upward trend.",
+          "The exhibition shows the achievements of Chinese scientists."
+        ],
+        "detail": "最基础、最安全，直接接宾语。缺点是太平，作文里最好只出现一次，其余换 showcase / demonstrate。",
+        "pos": "v."
+      },
+      {
+        "id": "AC2",
+        "en": "showcase",
+        "zh": "展现、集中展示",
+        "tag": "亮点",
+        "brief": "及物动词，强调“突出呈现”，比 show 高级得多",
+        "obj": "showcase achievements 展现成就 / showcase progress 展现进展",
+        "egs": [
+          "The Chang'e lunar exploration program has showcased the remarkable progress in space technology.",
+          "The exhibition showcases China's cultural heritage.",
+          "The event showcases the city's development."
+        ],
+        "detail": "及物动词，强调“集中、突出地展示”，是 show 的高分替换。过去式 showcased。",
+        "pos": "v."
+      },
+      {
+        "id": "AC3",
+        "en": "demonstrate",
+        "zh": "展现、证明",
+        "tag": "加分",
+        "brief": "既表“展示呈现”，也表“证明说明”，书面正式",
+        "obj": "demonstrate the progress 展现进展 / demonstrate ability 展示能力",
+        "egs": [
+          "The program demonstrates the rapid development of space technology.",
+          "The results demonstrate the value of hard work.",
+          "The project demonstrates China's ability to innovate."
+        ],
+        "detail": "既表“展示呈现”，也表“证明说明”，书面正式。写“展现了中国的能力、成就”很合适。",
+        "pos": "v."
+      },
+      {
+        "id": "AC4",
+        "en": "reflect",
+        "zh": "体现、反映",
+        "tag": "加分",
+        "brief": "从“反映”角度表达，主观色彩更强",
+        "obj": "reflect the development 体现发展 / reflect the changes 反映变化",
+        "egs": [
+          "The program reflects the remarkable development of space technology.",
+          "These changes reflect the improvement of people's lives.",
+          "The data reflect the rapid growth of the digital economy."
+        ],
+        "detail": "从“反映、体现”的角度说，主观色彩更强。适合“某现象体现了某发展”这类句子。",
+        "pos": "v."
+      },
+      {
+        "id": "AC5",
+        "en": "present",
+        "zh": "呈现、展现",
+        "tag": "加分",
+        "brief": "常配 a picture of（呈现……的景象），画面感强",
+        "obj": "present a picture of... 呈现……的景象 / present the history 展现历史",
+        "egs": [
+          "The program presents a picture of China's rapid development.",
+          "The report presents a clear picture of rural life.",
+          "The exhibition presents the history of the city."
+        ],
+        "detail": "常配 a picture of（呈现……的景象），画面感强。也可用 display（陈列、展示）。",
+        "pos": "v."
+      }
+    ]
+  },
+  {
+    "key": "29",
+    "title": "引人注目",
+    "items": [
+      {
+        "id": "AD1",
+        "en": "eye-catching",
+        "zh": "引人注目的",
+        "tag": "亮点",
+        "brief": "带连字符的形容词，字面“抓眼球”，生动",
+        "obj": "eye-catching development 引人注目的发展 / eye-catching results 引人注目的成果",
+        "egs": [
+          "The program has shown eye-catching development in space technology.",
+          "The city has made eye-catching progress in recent years.",
+          "The design is simple but eye-catching."
+        ],
+        "detail": "带连字符，字面“抓眼球的”，活泼生动，适合写成就、成果。比 remarkable 更有画面感。",
+        "pos": "adj."
+      },
+      {
+        "id": "AD2",
+        "en": "remarkable",
+        "zh": "显著的、引人注目的",
+        "tag": "加分",
+        "brief": "书面形容词，强调“值得注意、不寻常”，最安全",
+        "obj": "remarkable progress 显著进展 / remarkable achievements 显著成就",
+        "egs": [
+          "The program has shown remarkable development in space technology.",
+          "China has made remarkable achievements in poverty alleviation.",
+          "The city has changed in remarkable ways."
+        ],
+        "detail": "书面形容词，强调“值得注意、不寻常”，是“引人注目”最安全的译法之一。常配 progress、achievement、development。",
+        "pos": "adj."
+      },
+      {
+        "id": "AD3",
+        "en": "striking",
+        "zh": "引人注目的、显著的",
+        "tag": "加分",
+        "brief": "比 remarkable 更有冲击感，含“一眼就看出”的意味",
+        "obj": "striking progress 引人注目的进展 / a striking contrast 鲜明对比",
+        "egs": [
+          "The program has made striking progress in space technology.",
+          "There is a striking contrast between the city and the countryside.",
+          "The results are striking."
+        ],
+        "detail": "比 remarkable 更有冲击感，含“一眼就能看出”的意味。常配 contrast（对比）、progress、difference。",
+        "pos": "adj."
+      },
+      {
+        "id": "AD4",
+        "en": "impressive",
+        "zh": "令人印象深刻的",
+        "tag": "加分",
+        "brief": "从“给人留下深刻印象”角度表达，语气积极",
+        "obj": "impressive achievements 令人印象深刻的成就 / impressive progress 令人瞩目的进展",
+        "egs": [
+          "China has made impressive achievements in space technology.",
+          "The progress of the program is impressive.",
+          "The city has built an impressive transport network."
+        ],
+        "detail": "从“给人深刻印象”角度说，语气积极。常配 achievements、progress、results。",
+        "pos": "adj."
+      },
+      {
+        "id": "AD5",
+        "en": "catch one's eye",
+        "zh": "引起某人注意",
+        "tag": "加分",
+        "brief": "习语，主语是被注意的事物",
+        "obj": "catch the world's eye 引起世界关注 / catch one's attention 引起注意",
+        "egs": [
+          "The achievements of the program have caught the world's eye.",
+          "The design caught my eye at once.",
+          "Her performance caught the attention of the judges."
+        ],
+        "detail": "习语，意为“引起某人注意”，主语是被注意的事物。catch the world's eye（引起世界关注）很适合写中国成就。",
+        "pos": "phr."
+      },
+      {
+        "id": "AD6",
+        "en": "conspicuous",
+        "zh": "明显的、惹眼的",
+        "tag": "加分",
+        "brief": "书面词，含“一眼就看出、不容忽视”，比 obvious 正式",
+        "obj": "conspicuous progress 显著的进展 / conspicuous success 显著的成功 / conspicuous consumption 炫耀性消费（贬义）",
+        "egs": [
+          "China has made conspicuous progress in space technology.",
+          "The difference between the two cities is conspicuous.",
+          "His absence was conspicuous."
+        ],
+        "detail": "意为“明显的、惹眼的”，含“不容忽视”意味，比 obvious 正式，是“引人注目”最贴切的书面词之一。注意 conspicuous consumption 是固定说法，指“炫耀性消费”，属贬义，别混用。",
+        "pos": "adj."
+      }
+    ]
+  },
+  {
+    "key": "30",
+    "title": "发展",
+    "items": [
+      {
+        "id": "AE1",
+        "en": "development",
+        "zh": "发展（名词）",
+        "tag": "稳",
+        "brief": "不可数名词，最标准的“发展”，不加 s、一般不加 a",
+        "obj": "economic development 经济发展 / rapid development 迅速发展 / national development 国家发展",
+        "egs": [
+          "The program has shown the remarkable development of space technology.",
+          "China has made great progress in economic development.",
+          "Education is essential to national development."
+        ],
+        "detail": "不可数名词，最标准的“发展”。配 rapid、remarkable、sustainable 等形容词。",
+        "pos": "n."
+      },
+      {
+        "id": "AE2",
+        "en": "develop",
+        "zh": "发展（动词）",
+        "tag": "稳",
+        "brief": "及物或不及物；另有“开发、研制”义",
+        "obj": "develop technology 发展技术 / develop rapidly 迅速发展 / develop a new product 研发新产品",
+        "egs": [
+          "China has developed space technology rapidly.",
+          "The city has developed into a modern metropolis.",
+          "We should develop the economy and protect the environment at the same time."
+        ],
+        "detail": "及物（develop technology）或不及物（technology develops）。也可表“开发、研制”，如 develop a new product。",
+        "pos": "v."
+      },
+      {
+        "id": "AE3",
+        "en": "advance",
+        "zh": "进展、进步（名/动）",
+        "tag": "加分",
+        "brief": "可数名词（进展）或动词（推进），比 development 更强调“向前”",
+        "obj": "make advances in... 在……取得进展 / advances in technology 技术进展",
+        "egs": [
+          "China has made great advances in space technology.",
+          "Recent advances in medicine have saved many lives.",
+          "The country is advancing rapidly in artificial intelligence."
+        ],
+        "detail": "作名词指“进展、进步”，可数，常用复数 advances；作动词指“推进、前进”。比 development 更强调“往前走”。",
+        "pos": "n./v."
+      },
+      {
+        "id": "AE4",
+        "en": "progress",
+        "zh": "进步、进展",
+        "tag": "稳",
+        "brief": "不可数名词，固定搭配 make progress，六级必考",
+        "obj": "make progress in... 在……取得进展 / remarkable progress 显著进展",
+        "egs": [
+          "China has made remarkable progress in space technology.",
+          "The students have made great progress this term.",
+          "Progress in medicine has improved people's health."
+        ],
+        "detail": "不可数名词，不能加 s、不能加 a。固定搭配 make progress（取得进展），是六级必考搭配。",
+        "pos": "n."
+      },
+      {
+        "id": "AE5",
+        "en": "growth",
+        "zh": "增长、成长",
+        "tag": "稳",
+        "brief": "偏“数量上的增长”，与 development（整体发展）分工",
+        "obj": "economic growth 经济增长 / rapid growth 迅速增长 / population growth 人口增长",
+        "egs": [
+          "China has maintained steady economic growth.",
+          "The rapid growth of the digital economy has created jobs.",
+          "Population growth has slowed down in recent years."
+        ],
+        "detail": "偏“数量上的增长”，与 development（整体发展）分工。常配 rapid、steady、economic。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "31",
+    "title": "推动",
+    "items": [
+      {
+        "id": "AF1",
+        "en": "promote",
+        "zh": "推动、促进",
+        "tag": "稳",
+        "brief": "最通用的“推动”，宾语多为发展、合作、改革等抽象名词",
+        "obj": "promote development 推动发展 / promote cooperation 推动合作 / promote reform 推动改革",
+        "egs": [
+          "Science and technology promote economic development.",
+          "The policy aims to promote cooperation between cities.",
+          "Education promotes social progress."
+        ],
+        "detail": "最通用的“推动”，宾语多为发展、合作、交流、改革。语气中性、不强调力度，考场最安全。",
+        "pos": "v."
+      },
+      {
+        "id": "AF2",
+        "en": "drive",
+        "zh": "驱动、推动",
+        "tag": "加分",
+        "brief": "含“从后面驱动”的力量感；名词形式也是“动力”",
+        "obj": "drive development 推动发展 / drive growth 推动增长 / be driven by 由……驱动",
+        "egs": [
+          "Innovation drives economic growth.",
+          "The reform has driven the country's development.",
+          "The industry is driven by new technology."
+        ],
+        "detail": "含“从后面驱动”的力量感，比 promote 有力。名词 drive 就是“动力、干劲”，be driven by 表“由……驱动”，很地道。",
+        "pos": "v."
+      },
+      {
+        "id": "AF3",
+        "en": "push forward",
+        "zh": "推进",
+        "tag": "加分",
+        "brief": "短语动词，强调“往前推、不让它停”",
+        "obj": "push forward reform 推进改革 / push forward the process 推进进程",
+        "egs": [
+          "China is pushing forward the modernization process.",
+          "The government has pushed forward reforms in education.",
+          "We should push forward the project without delay."
+        ],
+        "detail": "短语动词，强调“往前推、不让它停”，常配 reform、process、project，比 promote 更有推进感。",
+        "pos": "phr."
+      },
+      {
+        "id": "AF4",
+        "en": "propel",
+        "zh": "推动、驱使",
+        "tag": "亮点",
+        "brief": "书面词，源自“推进器”，力道强",
+        "obj": "propel development 推动发展 / propel sb to do 促使某人做",
+        "egs": [
+          "Technology has propelled the country's modernization.",
+          "Curiosity propelled him to explore the unknown.",
+          "The reform propelled the economy forward."
+        ],
+        "detail": "书面词，源自“推进器”，含强力推动之意，比 drive 更书面。propel sb to do sth 表“促使某人做某事”。",
+        "pos": "v."
+      },
+      {
+        "id": "AF5",
+        "en": "fuel",
+        "zh": "助推、刺激",
+        "tag": "亮点",
+        "brief": "原义“加燃料”，引申为“助推、使更旺”，比喻感强",
+        "obj": "fuel growth 助推增长 / fuel demand 刺激需求",
+        "egs": [
+          "The digital economy has fueled the country's growth.",
+          "Cheap energy fueled the expansion of industry.",
+          "The news fueled public interest in space exploration."
+        ],
+        "detail": "原义“给……加燃料”，引申为“助推、使更旺”，比喻感强。写“推动了增长、需求、兴趣”很生动。",
+        "pos": "v."
+      }
+    ]
+  },
+  {
+    "key": "32",
+    "title": "现代化",
+    "items": [
+      {
+        "id": "AG1",
+        "en": "modernization",
+        "zh": "现代化",
+        "tag": "稳",
+        "brief": "不可数名词，标准译法",
+        "obj": "the modernization of the country 国家现代化 / the modernization process 现代化进程",
+        "egs": [
+          "The spirit is a powerful driving force for the country's modernization.",
+          "China has made great progress in its modernization.",
+          "Modernization does not mean copying the West."
+        ],
+        "detail": "不可数名词，标准译法。写“国家现代化”用 the modernization of the country 或 the country's modernization。",
+        "pos": "n."
+      },
+      {
+        "id": "AG2",
+        "en": "modernize",
+        "zh": "实现现代化、使现代化",
+        "tag": "加分",
+        "brief": "动词，主动语态更有力",
+        "obj": "modernize the economy 使经济现代化 / modernize agriculture 农业现代化",
+        "egs": [
+          "China is working to modernize its agriculture.",
+          "The country has modernized rapidly over the past decades.",
+          "New technology has modernized the way we live."
+        ],
+        "detail": "动词，主动语态更有力。翻译里更常见的是名词形式 modernization。",
+        "pos": "v."
+      },
+      {
+        "id": "AG3",
+        "en": "the modernization drive",
+        "zh": "现代化进程",
+        "tag": "亮点",
+        "brief": "drive 在此表“运动、进程”，是政策文本高频搭配",
+        "obj": "the modernization drive 现代化进程 / the reform drive 改革进程",
+        "egs": [
+          "The spirit has become a driving force for the modernization drive.",
+          "China's modernization drive has entered a new stage.",
+          "The modernization drive depends on science and technology."
+        ],
+        "detail": "drive 在此是“运动、进程”的意思，政策文本高频。比 the modernization process 更有推进感。同类：the reform drive（改革进程）。",
+        "pos": "n."
+      },
+      {
+        "id": "AG4",
+        "en": "a modern socialist country",
+        "zh": "社会主义现代化国家",
+        "tag": "亮点",
+        "brief": "专有表述，形容词顺序固定：modern + socialist",
+        "obj": "build a modern socialist country 建设社会主义现代化国家",
+        "egs": [
+          "China aims to build a modern socialist country in all respects.",
+          "The goal is to turn China into a modern socialist country.",
+          "A modern socialist country needs modern governance."
+        ],
+        "detail": "专有表述，形容词顺序固定：modern socialist，不是 socialist modern。完整说法常加 in all respects（全面）。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "33",
+    "title": "动力",
+    "items": [
+      {
+        "id": "AH1",
+        "en": "driving force",
+        "zh": "动力、推动力",
+        "tag": "稳",
+        "brief": "最标准的“动力”，可数；介词 for 或 behind 均可",
+        "obj": "a powerful driving force for... ……的强大动力 / a driving force behind... ……背后的推动力",
+        "egs": [
+          "The spirit is a powerful driving force for the country's modernization.",
+          "Innovation is the driving force behind economic growth.",
+          "Young people are a driving force of social change."
+        ],
+        "detail": "最标准的“动力”，可数。for 指“为了什么”，behind 指“在背后推动”。这是第四句的核心词。",
+        "pos": "n."
+      },
+      {
+        "id": "AH2",
+        "en": "engine",
+        "zh": "引擎、动力源",
+        "tag": "加分",
+        "brief": "比喻“发动机”，比 driving force 更形象",
+        "obj": "an engine of growth 增长引擎 / the engine of development 发展的引擎",
+        "egs": [
+          "Innovation has become the engine of economic growth.",
+          "Small businesses are the engine of job creation.",
+          "Technology is the engine that drives modernization."
+        ],
+        "detail": "比喻“发动机、动力源”，比 driving force 更形象。常配 of growth / of development。",
+        "pos": "n."
+      },
+      {
+        "id": "AH3",
+        "en": "driver",
+        "zh": "驱动力、驱动因素",
+        "tag": "加分",
+        "brief": "经济与政策文本高频，指“驱动因素”",
+        "obj": "a key driver of growth 增长的关键驱动力 / the main driver of change 变化的主要驱动因素",
+        "egs": [
+          "Consumption is a key driver of economic growth.",
+          "Technology is the main driver of change.",
+          "Policy support has been a major driver of the industry."
+        ],
+        "detail": "经济与政策文本高频，指“驱动因素”。常配 key / main / major driver of。",
+        "pos": "n."
+      },
+      {
+        "id": "AH4",
+        "en": "impetus",
+        "zh": "推动力、促进因素",
+        "tag": "亮点",
+        "brief": "书面词，含“加一把推力”的意味",
+        "obj": "give impetus to... 给……以推动 / an impetus for reform 改革的推动力",
+        "egs": [
+          "The reform gave fresh impetus to the economy.",
+          "The discovery provided an impetus for further research.",
+          "Competition is an impetus to innovation."
+        ],
+        "detail": "书面词，含“加一把推力”的意味。固定搭配 give impetus to（给……以推动），写作中用一次很亮。",
+        "pos": "n."
+      },
+      {
+        "id": "AH5",
+        "en": "momentum",
+        "zh": "势头、动能",
+        "tag": "加分",
+        "brief": "指“发展的势头”，不是“动力”，别混",
+        "obj": "gain momentum 势头增强 / lose momentum 势头减弱 / build momentum 积蓄势头",
+        "egs": [
+          "The reform has gained momentum in recent years.",
+          "The economy is losing momentum.",
+          "The campaign is building momentum."
+        ],
+        "detail": "指“势头、动能”，强调正在往前滚的状态，不是“动力”。常配 gain / build / lose momentum，与 driving force 分工要清楚。",
+        "pos": "n."
+      }
+    ]
+  },
+  {
+    "key": "34",
+    "title": "强大",
+    "items": [
+      {
+        "id": "AN1",
+        "en": "powerful",
+        "zh": "强大的、有力的",
+        "tag": "稳",
+        "brief": "最通用的“强大”，配 force / economy / country",
+        "obj": "a powerful driving force 强大动力 / a powerful country 强国 / powerful support 有力支持",
+        "egs": [
+          "The spirit is a powerful driving force for modernization.",
+          "China has built a powerful economy.",
+          "The speech made a powerful impression on the audience."
+        ],
+        "detail": "最通用，配 force、economy、country、impression。本句 a powerful driving force 就是标准搭配。",
+        "pos": "adj."
+      },
+      {
+        "id": "AN2",
+        "en": "mighty",
+        "zh": "强大的、雄伟的",
+        "tag": "加分",
+        "brief": "书面、文学色彩强，比 powerful 更有气势",
+        "obj": "a mighty river 大江 / a mighty nation 强大的民族",
+        "egs": [
+          "The country has grown into a mighty economy.",
+          "A mighty river runs through the city.",
+          "The mighty force of nature cannot be controlled."
+        ],
+        "detail": "书面、文学色彩强，比 powerful 更有气势，但日常政论少用。写“大江、雄伟”类形象最适合。",
+        "pos": "adj."
+      },
+      {
+        "id": "AN3",
+        "en": "strong",
+        "zh": "强的、强大的",
+        "tag": "稳",
+        "brief": "最口语的“强”，配 economy / support / team",
+        "obj": "a strong economy 强劲的经济 / strong support 强大支持",
+        "egs": [
+          "China has a strong economy.",
+          "The plan received strong support from the public.",
+          "He is a strong candidate for the position."
+        ],
+        "detail": "最口语的“强”，配 economy、support、team、candidate。比 powerful 弱，但更自然。",
+        "pos": "adj."
+      },
+      {
+        "id": "AN4",
+        "en": "robust",
+        "zh": "强劲的、稳健的",
+        "tag": "亮点",
+        "brief": "经济文本高频，含“健康、有韧性”的意味",
+        "obj": "robust growth 强劲增长 / a robust economy 稳健的经济",
+        "egs": [
+          "China has maintained robust economic growth.",
+          "The system is robust enough to handle the load.",
+          "The company reported robust sales this year."
+        ],
+        "detail": "经济文本高频，含“健康、有韧性”的意味，比 strong 更专业。常配 growth、economy、demand。",
+        "pos": "adj."
+      },
+      {
+        "id": "AN5",
+        "en": "tremendous",
+        "zh": "巨大的（力量、影响）",
+        "tag": "加分",
+        "brief": "强调“量级大、影响大”，比 great 有力得多",
+        "obj": "tremendous force 巨大力量 / tremendous progress 巨大进步 / tremendous impact 巨大影响",
+        "egs": [
+          "The spirit has become a tremendous force for modernization.",
+          "China has made tremendous progress in space technology.",
+          "The internet has had a tremendous impact on daily life."
+        ],
+        "detail": "强调“量级大、影响大”，比 great 有力。常配 force、progress、impact、change。口语里也表示“极好的”，看语境。",
+        "pos": "adj."
+      },
+      {
+        "id": "AN6",
+        "en": "vigorous",
+        "zh": "有力的、蓬勃的",
+        "tag": "加分",
+        "brief": "强调“有劲、有活力”，配 development / efforts / action",
+        "obj": "vigorous development 蓬勃发展 / vigorous efforts 有力举措 / a vigorous economy 有活力的经济",
+        "egs": [
+          "China has seen vigorous development in the digital economy.",
+          "The government took vigorous action against pollution.",
+          "Vigorous efforts are needed to protect the environment."
+        ],
+        "detail": "强调“有劲、精力充沛”，常配 development、efforts、action、growth。写“蓬勃发展”用它很贴。",
+        "pos": "adj."
+      },
+      {
+        "id": "AN7",
+        "en": "formidable",
+        "zh": "令人敬畏的强大",
+        "tag": "亮点",
+        "brief": "强大到“让人心里发怵”，配对手、困难、力量",
+        "obj": "a formidable rival 劲敌 / formidable challenges 艰巨挑战 / a formidable force 强大力量",
+        "egs": [
+          "China has built a formidable space industry.",
+          "The team faced formidable challenges.",
+          "The country has become a formidable competitor in technology."
+        ],
+        "detail": "强大到“令人敬畏”，带一点压迫感。配 rival（对手）、challenge（挑战）、force（力量）最自然。",
+        "pos": "adj."
+      },
+      {
+        "id": "AN8",
+        "en": "solid",
+        "zh": "坚实的、扎实的",
+        "tag": "稳",
+        "brief": "强调“基础牢靠、证据扎实”，不强调力量大小",
+        "obj": "a solid foundation 坚实基础 / solid progress 扎实进展 / solid evidence 确凿证据",
+        "egs": [
+          "Education lays a solid foundation for national development.",
+          "China has made solid progress in poverty alleviation.",
+          "There is solid evidence that the plan works."
+        ],
+        "detail": "强调“牢靠、扎实”，不强调力量大小。常配 foundation、progress、evidence。写“坚实基础”必须是 solid foundation。",
+        "pos": "adj."
+      },
+      {
+        "id": "AN9",
+        "en": "resilient",
+        "zh": "有韧性的、能恢复的",
+        "tag": "亮点",
+        "brief": "强调“受冲击后能恢复”，近年经济文本高频",
+        "obj": "a resilient economy 有韧性的经济 / resilient growth 有韧性的增长",
+        "egs": [
+          "China's economy has proved highly resilient.",
+          "A resilient system can recover quickly from shocks.",
+          "Small businesses are often more resilient than big ones."
+        ],
+        "detail": "强调“能扛住冲击并恢复”，是近年经济文本高频词，比 strong 更强调抗压性。名词形式 resilience（韧性）。",
+        "pos": "adj."
+      },
+      {
+        "id": "AN10",
+        "en": "thriving",
+        "zh": "繁荣的、蓬勃发展的",
+        "tag": "加分",
+        "brief": "原义“长得旺”，形容经济、产业、城市兴旺",
+        "obj": "a thriving economy 繁荣的经济 / a thriving industry 兴旺的产业",
+        "egs": [
+          "China has a thriving digital economy.",
+          "The city has become a thriving center of technology.",
+          "Small businesses are thriving in rural areas."
+        ],
+        "detail": "原义“长得旺”，形容经济、产业、城市繁荣兴旺。同类：booming（迅猛发展）、flourishing（繁荣）。",
+        "pos": "adj."
+      },
+      {
+        "id": "AN11",
+        "en": "unshakable",
+        "zh": "不可动摇的",
+        "tag": "亮点",
+        "brief": "强调“坚定、动摇不了”，配决心、信念、意志",
+        "obj": "unshakable determination 不可动摇的决心 / unshakable belief 坚定信念",
+        "egs": [
+          "The Chinese people have an unshakable belief in national rejuvenation.",
+          "Her determination was unshakable.",
+          "The two countries have unshakable trust in each other."
+        ],
+        "detail": "强调“坚定到动摇不了”，配 determination、belief、will、trust。写“坚定的决心、信念”很出彩。",
+        "pos": "adj."
+      },
+      {
+        "id": "AN12",
+        "en": "dynamic",
+        "zh": "有活力的、动态的",
+        "tag": "加分",
+        "brief": "强调“有生气、不断变化”，配 economy / market / city",
+        "obj": "a dynamic economy 有活力的经济 / a dynamic market 活跃的市场",
+        "egs": [
+          "China has built a dynamic and open economy.",
+          "The city is young and dynamic.",
+          "A dynamic market creates new opportunities."
+        ],
+        "detail": "强调“有生气、不断变化”，配 economy、market、city、culture。与 strong（结实有力）方向不同，dynamic 讲的是活力。",
+        "pos": "adj."
+      }
+    ]
+  },
+  {
+    "key": "35",
+    "title": "激励",
+    "items": [
+      {
+        "id": "AJ1",
+        "en": "inspire",
+        "zh": "激励、鼓舞",
+        "tag": "稳",
+        "brief": "最常用的“激励”，含“给灵感、给精神力量”",
+        "obj": "inspire sb to do sth 激励某人做某事 / inspire the people 鼓舞人民",
+        "egs": [
+          "The spirit inspires the Chinese people to keep striving.",
+          "His story inspired many young people to study science.",
+          "The achievement inspired the whole nation."
+        ],
+        "detail": "最常用的“激励”，含“给灵感、给精神力量”。结构 inspire sb to do sth 正是本句“激励着……奋进”的对应。",
+        "pos": "v."
+      },
+      {
+        "id": "AJ2",
+        "en": "encourage",
+        "zh": "鼓励",
+        "tag": "稳",
+        "brief": "最平实的“鼓励”，力度弱于 inspire 但最安全",
+        "obj": "encourage sb to do sth 鼓励某人做某事 / encourage innovation 鼓励创新",
+        "egs": [
+          "The government encourages young people to start businesses.",
+          "Teachers should encourage students to ask questions.",
+          "The policy encourages innovation in technology."
+        ],
+        "detail": "最平实的“鼓励”，力度比 inspire 弱，但最安全。结构 encourage sb to do sth。",
+        "pos": "v."
+      },
+      {
+        "id": "AJ3",
+        "en": "spur",
+        "zh": "激励、刺激",
+        "tag": "加分",
+        "brief": "原义“马刺”，含“催着往前跑”的意味",
+        "obj": "spur sb to do sth 激励某人做 / spur growth 刺激增长",
+        "egs": [
+          "The spirit spurs the Chinese people to strive forward.",
+          "Competition spurs companies to innovate.",
+          "The policy spurred economic growth."
+        ],
+        "detail": "原义“马刺”，含“催着往前跑”的意味，比 inspire 更有推力感。可配 sb to do，也可配 growth / demand。",
+        "pos": "v."
+      },
+      {
+        "id": "AJ4",
+        "en": "motivate",
+        "zh": "激发动机、促使",
+        "tag": "加分",
+        "brief": "强调“给人内在动机”，偏心理与管理语境",
+        "obj": "motivate sb to do sth 促使某人做某事 / motivate employees 激励员工",
+        "egs": [
+          "The goal motivates the people to work harder.",
+          "What motivated you to choose this career?",
+          "Good leaders know how to motivate their teams."
+        ],
+        "detail": "强调“给人动机、内在驱动”，偏心理与管理语境。结构 motivate sb to do sth。",
+        "pos": "v."
+      },
+      {
+        "id": "AJ5",
+        "en": "drive sb to do",
+        "zh": "驱使某人做",
+        "tag": "加分",
+        "brief": "用 drive 表“驱使”，力度强于 encourage",
+        "obj": "drive sb to do sth 驱使某人做某事",
+        "egs": [
+          "The spirit drives the Chinese people to press ahead.",
+          "Poverty drove him to leave his hometown.",
+          "Ambition drove her to work day and night."
+        ],
+        "detail": "用 drive 表“驱使”，力度强于 encourage。注意它也可表“迫使”，看语境取义。",
+        "pos": "phr."
+      }
+    ]
+  },
+  {
+    "key": "36",
+    "title": "实现",
+    "items": [
+      {
+        "id": "AK1",
+        "en": "realize",
+        "zh": "实现",
+        "tag": "稳",
+        "brief": "标准译法，配 dream / goal / plan；另有“意识到”义",
+        "obj": "realize the Chinese Dream 实现中国梦 / realize one's dream 实现梦想",
+        "egs": [
+          "The Chinese people are working hard to realize the Chinese Dream.",
+          "She finally realized her dream of becoming a doctor.",
+          "The plan was realized ahead of schedule."
+        ],
+        "detail": "“实现”最标准的译法，常配 dream、goal、plan。注意它还有“意识到”的意思（realize that…），看语境。",
+        "pos": "v."
+      },
+      {
+        "id": "AK2",
+        "en": "achieve",
+        "zh": "实现、达到",
+        "tag": "稳",
+        "brief": "强调“经过努力达到”，配 goal / success / progress",
+        "obj": "achieve one's goal 实现目标 / achieve success 取得成功",
+        "egs": [
+          "China has achieved remarkable success in poverty alleviation.",
+          "The team achieved its goal ahead of time.",
+          "He achieved everything he had hoped for."
+        ],
+        "detail": "强调“经过努力达到”，配 goal、success、progress。与 realize 基本可换，但 achieve 更强调努力过程。",
+        "pos": "v."
+      },
+      {
+        "id": "AK3",
+        "en": "fulfill",
+        "zh": "实现（梦想、承诺）",
+        "tag": "加分",
+        "brief": "含“履行、兑现”的意味，配 dream / promise / duty",
+        "obj": "fulfill one's dream 实现梦想 / fulfill a promise 履行承诺",
+        "egs": [
+          "They worked hard to fulfill their dreams.",
+          "The government fulfilled its promise to improve education.",
+          "He fulfilled his duty as a doctor."
+        ],
+        "detail": "配 dream、promise、duty，含“履行、兑现”的色彩。比 realize 多一层“责任完成”的意味。",
+        "pos": "v."
+      },
+      {
+        "id": "AK4",
+        "en": "turn ... into reality",
+        "zh": "把……变为现实",
+        "tag": "亮点",
+        "brief": "短语，画面感强，作文结尾很好用",
+        "obj": "turn the dream into reality 把梦想变为现实",
+        "egs": [
+          "The Chinese people are turning the dream into reality.",
+          "Technology has turned these ideas into reality.",
+          "It takes years to turn a plan into reality."
+        ],
+        "detail": "短语，画面感强，特别适合作文结尾。同类：make ... come true（更口语）。",
+        "pos": "phr."
+      },
+      {
+        "id": "AK5",
+        "en": "accomplish",
+        "zh": "完成、实现",
+        "tag": "加分",
+        "brief": "强调“完成某项任务或事业”，书面正式",
+        "obj": "accomplish a task 完成任务 / accomplish one's goal 实现目标",
+        "egs": [
+          "The country has accomplished great things in space technology.",
+          "She accomplished the task within a week.",
+          "Nothing great can be accomplished without effort."
+        ],
+        "detail": "强调“完成某项任务、事业”，书面正式。常配 task、mission、goal，比 achieve 更强调“做完”。",
+        "pos": "v."
+      }
+    ]
+  },
+  {
+    "key": "37",
+    "title": "奋进",
+    "items": [
+      {
+        "id": "AL1",
+        "en": "strive",
+        "zh": "奋斗、努力",
+        "tag": "稳",
+        "brief": "书面，配 strive for + 名词 或 strive to do",
+        "obj": "strive for the dream 为梦想奋斗 / strive to improve 努力改善",
+        "egs": [
+          "The Chinese people keep striving for the Chinese Dream.",
+          "We should strive to improve our English.",
+          "The company strives for excellence in service."
+        ],
+        "detail": "书面“奋斗、努力”，配 strive for + 名词 或 strive to do。是本句“奋进”的核心词。过去式 strove / strived。",
+        "pos": "v."
+      },
+      {
+        "id": "AL2",
+        "en": "forge ahead",
+        "zh": "奋进、砥砺前行",
+        "tag": "亮点",
+        "brief": "书面有力，含“劈开障碍向前”的意象",
+        "obj": "forge ahead with reform 推进改革 / forge ahead toward the goal 向目标奋进",
+        "egs": [
+          "The Chinese people are forging ahead toward the Chinese Dream.",
+          "The country has forged ahead with its reforms.",
+          "We must forge ahead despite the difficulties."
+        ],
+        "detail": "书面有力，含“劈开障碍向前”的意象，特别适合写“奋进、砥砺前行”。介词用 with 或 toward。",
+        "pos": "phr."
+      },
+      {
+        "id": "AL3",
+        "en": "press ahead",
+        "zh": "奋进、推进",
+        "tag": "加分",
+        "brief": "强调“顶着压力继续前进”",
+        "obj": "press ahead with the plan 推进计划 / press ahead toward 向……推进",
+        "egs": [
+          "The Chinese people press ahead with confidence.",
+          "The government pressed ahead with the reform.",
+          "They pressed ahead despite strong opposition."
+        ],
+        "detail": "强调“顶着压力继续前进”，比 move forward 更有韧性。介词 with 或 toward。",
+        "pos": "phr."
+      },
+      {
+        "id": "AL4",
+        "en": "work hard",
+        "zh": "努力奋斗",
+        "tag": "稳",
+        "brief": "最平实的说法，安全但普通",
+        "obj": "work hard for the dream 为梦想奋斗",
+        "egs": [
+          "The Chinese people are working hard for a better future.",
+          "Young people should work hard to realize their dreams.",
+          "She worked hard and finally succeeded."
+        ],
+        "detail": "最平实，安全但平淡。作文中用一次可以，强调“奋进”时换 strive / forge ahead。",
+        "pos": "phr."
+      },
+      {
+        "id": "AL5",
+        "en": "march toward",
+        "zh": "向……奋进、迈进",
+        "tag": "加分",
+        "brief": "用“行进”作比喻，气势足",
+        "obj": "march toward modernization 向现代化迈进",
+        "egs": [
+          "The country is marching toward modernization.",
+          "The people are marching toward a better life.",
+          "They marched toward the goal without hesitation."
+        ],
+        "detail": "用“行进”作比喻，气势足，适合写国家、民族向前迈进。介词 toward。",
+        "pos": "phr."
+      }
+    ]
+  },
+  {
+    "key": "38",
+    "title": "不断地",
+    "items": [
+      {
+        "id": "AM1",
+        "en": "continuously",
+        "zh": "不断地",
+        "tag": "加分",
+        "brief": "副词，强调不间断；与 continually（反复）有别",
+        "obj": "improve continuously 不断改善 / grow continuously 不断增长",
+        "egs": [
+          "The Chinese people are continuously striving for the dream.",
+          "The technology is continuously being improved.",
+          "Prices have risen continuously over the year."
+        ],
+        "detail": "强调“不间断”。辨析：continuously 不间断、continually 反复（有间断）、constantly 频繁。写“不断奋进”用 continuously 最准。",
+        "pos": "adv."
+      },
+      {
+        "id": "AM2",
+        "en": "keep doing",
+        "zh": "不断做",
+        "tag": "稳",
+        "brief": "结构最简单，最安全，后接动名词",
+        "obj": "keep striving 不断奋斗 / keep improving 不断改进",
+        "egs": [
+          "The Chinese people keep striving for national rejuvenation.",
+          "She keeps improving her English.",
+          "The company keeps developing new products."
+        ],
+        "detail": "最安全的结构，后接动名词。写“不断 + 动词”时首选，比 continuously 更自然。",
+        "pos": "phr."
+      },
+      {
+        "id": "AM3",
+        "en": "ceaselessly",
+        "zh": "不停地",
+        "tag": "亮点",
+        "brief": "书面词，含“永不停歇”，气势强",
+        "obj": "strive ceaselessly 不断奋进 / work ceaselessly 不停工作",
+        "egs": [
+          "The Chinese people strive ceaselessly for a better life.",
+          "The river flows ceaselessly to the sea.",
+          "Scientists work ceaselessly to solve the problem."
+        ],
+        "detail": "书面词，含“永不停歇”的意味，气势强。适合写奋斗、追求类句子，作文中用一次很出彩。",
+        "pos": "adv."
+      },
+      {
+        "id": "AM4",
+        "en": "relentlessly",
+        "zh": "不懈地、毫不放松地",
+        "tag": "加分",
+        "brief": "含“不放松、不罢休”的强度",
+        "obj": "pursue relentlessly 不懈追求 / work relentlessly 不懈努力",
+        "egs": [
+          "The country pursues modernization relentlessly.",
+          "He worked relentlessly to finish the project.",
+          "The team relentlessly improved the design."
+        ],
+        "detail": "含“不放松、不罢休”的强度，比 continuously 更有劲。注意它有时带“无情地”意味，看语境。",
+        "pos": "adv."
+      },
+      {
+        "id": "AM5",
+        "en": "increasingly",
+        "zh": "日益、越来越",
+        "tag": "稳",
+        "brief": "表程度递增，与“不断”略有不同，别混",
+        "obj": "increasingly important 日益重要 / increasingly popular 越来越受欢迎",
+        "egs": [
+          "Education is increasingly important in modern society.",
+          "Online shopping is increasingly popular among young people.",
+          "The problem is becoming increasingly serious."
+        ],
+        "detail": "表“程度越来越深”，不是“动作不停”。写“日益重要、越来越受欢迎”用它；写“不断奋斗”要用 keep doing。",
+        "pos": "adv."
+      }
+    ]
+  }
+]
