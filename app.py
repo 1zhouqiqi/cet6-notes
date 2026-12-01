@@ -10,7 +10,7 @@ from urllib.parse import urlparse
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 DATA_FILE = os.path.join(BASE, "data.json")
-NOTE_FILE = os.path.join(BASE, "六级翻译笔记.md")
+NOTE_FILE = os.path.join(BASE, "notes.md")
 INDEX_FILE = os.path.join(BASE, "index.html")
 SENT_FILE = os.path.join(BASE, "sentences.json")
 

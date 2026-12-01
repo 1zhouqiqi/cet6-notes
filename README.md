@@ -8,7 +8,7 @@
 
 ### ① 本地服务模式（默认）
 
-需要 Python，笔记会**实时写入 `六级翻译笔记.md`**。
+需要 Python，笔记会**实时写入 `notes.md`**。
 
 ```bash
 python app.py
@@ -33,7 +33,7 @@ Windows 下双击 `start.bat` 也可以。
 | `app.py` | 本地服务，提供页面与读写接口 |
 | `data.json` | 词条库（按分类组织） |
 | `sentences.json` | 句子笔记（每条三个翻译版本 + 解析） |
-| `六级翻译笔记.md` | 勾选收录后自动生成的笔记 |
+| `notes.md` | 勾选收录后自动生成的笔记 |
 | `start.bat` | Windows 一键启动 |
 
 ## 数据结构
