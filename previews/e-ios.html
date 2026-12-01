@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>设计稿 E · iOS 浅色玻璃</title>
+<style>
+  /* ── Apple 实测 token（浅色底） ── */
+  :root{
+    --bg:#F5F5F7;             /* Apple 官网底色，实测 rgb(245,245,247) */
+    --ink:#1D1D1F;            /* 主文字，实测 rgb(29,29,31) */
+    --ink2:#6E6E73;           /* 次要文字 */
+    --ink3:#86868B;           /* 更浅，实测 rgb(134,134,139) */
+    --blue:#0071E3;           /* Apple 强调蓝，实测 rgb(0,113,227) */
+    --blue-soft:rgba(0,113,227,.10);
+    --card:rgba(255,255,255,.62);   /* 半透明，背景能透过来 */
+    --stroke:rgba(0,0,0,.07);
+    --stroke-hi:rgba(255,255,255,.9);
+    --divider:#D2D2D7;
+    --r-card:20px;
+    --r-pill:980px;
+    --ease:cubic-bezier(.32,.72,0,1);
+    --blur:blur(28px) saturate(180%);
+    --sh:0 1px 2px rgba(0,0,0,.04), 0 6px 20px rgba(0,0,0,.055);
+    --sh-h:0 2px 6px rgba(0,0,0,.06), 0 16px 40px rgba(0,0,0,.10);
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html{-webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility}
+  body{
+    margin:0; min-height:100vh; color:var(--ink);
+    background-color:var(--bg);
+    background-image:
+      radial-gradient(760px 560px at 18% 4%,  #FFFFFF 0%, rgba(255,255,255,0) 62%),
+      radial-gradient(840px 640px at 88% 42%, #E2E2EA 0%, rgba(226,226,234,0) 64%),
+      radial-gradient(700px 520px at 26% 96%, #DBDBE4 0%, rgba(219,219,228,0) 62%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.14'/%3E%3C/svg%3E");
+    background-attachment:fixed, fixed, fixed, repeat;
+    font-family:-apple-system,"SF Pro Text","SF Pro Display","Segoe UI","PingFang SC",
+                "Helvetica Neue",Arial,"Microsoft YaHei",sans-serif;
+    letter-spacing:-.374px;
+    line-height:1.47;
+    padding-bottom:120px;
+  }
+  .page{max-width:760px; margin:0 auto; padding:0 22px}
+
+  /* ── 顶部玻璃条 ── */
+  .nav{
+    position:sticky; top:0; z-index:40;
+    margin:0 -22px; padding:0 22px;
+    background:rgba(245,245,247,.76);
+    -webkit-backdrop-filter:var(--blur); backdrop-filter:var(--blur);
+    border-bottom:.5px solid rgba(0,0,0,.08);
+  }
+  .navin{
+    display:flex; align-items:center; gap:14px; height:56px;
+    max-width:760px; margin:0 auto;
+  }
+  .logo{
+    width:28px;height:28px;border-radius:9px; display:grid; place-items:center;
+    font-size:13px; font-weight:700; color:#fff;
+    background:linear-gradient(160deg,#3FA0FF,#0071E3);
+    box-shadow:0 2px 8px rgba(0,113,227,.28), inset 0 .5px 0 rgba(255,255,255,.55);
+  }
+  .nav .t{font-size:17px; font-weight:600; letter-spacing:-.374px}
+  .seg{
+    margin-left:auto; display:grid; grid-template-columns:1fr 1fr; position:relative;
+    background:rgba(120,120,128,.14); border-radius:9px; padding:2px;
+  }
+  .seg::before{
+    content:""; position:absolute; inset:2px auto 2px 2px; width:calc(50% - 2px);
+    background:#fff; border-radius:7px;
+    box-shadow:0 1px 3px rgba(0,0,0,.12), 0 .5px 0 rgba(0,0,0,.04);
+    transition:transform .34s var(--ease);
+  }
+  .seg[data-i="1"]::before{transform:translateX(100%)}
+  .seg span{
+    position:relative; z-index:1; font-size:13px; font-weight:590;
+    padding:6px 14px; color:var(--ink2); cursor:pointer; text-align:center;
+  }
+  .seg span.on{color:var(--ink)}
+
+  /* ── 大标题 34/600 ── */
+  .hero{padding:36px 0 4px}
+  .hero .eyebrow{
+    font-size:17px; font-weight:600; color:var(--blue);
+    letter-spacing:-.374px; margin-bottom:6px;
+  }
+  .hero h1{
+    margin:0; font-size:34px; font-weight:600; line-height:1.18;
+    letter-spacing:-.374px;
+  }
+  .hero .sub{
+    margin-top:10px; font-size:17px; font-weight:400; color:var(--ink2);
+    letter-spacing:-.374px; line-height:1.53;
+  }
+  .statrow{display:flex; gap:9px; margin-top:18px; flex-wrap:wrap}
+  .chip2{
+    font-size:13px; font-weight:600; padding:7px 15px; border-radius:var(--r-pill);
+    background:#fff; color:var(--ink);
+    border:.5px solid rgba(0,0,0,.07);
+    box-shadow:0 1px 2px rgba(0,0,0,.03);
+  }
+  .chip2 b{color:var(--blue); font-weight:700}
+
+  /* ── 分区标题 28/600 ── */
+  .sec{
+    display:flex; align-items:baseline; gap:11px;
+    margin:40px 0 14px; padding:0 4px;
+  }
+  .sec h2{
+    margin:0; font-size:28px; font-weight:600; letter-spacing:.196px; line-height:1.14;
+  }
+  .sec .num{
+    font-size:13px; font-weight:600; color:var(--ink3); letter-spacing:0;
+    font-variant-numeric:tabular-nums;
+  }
+  .sec .cnt{
+    margin-left:auto; font-size:13px; font-weight:600; color:var(--ink3);
+    font-variant-numeric:tabular-nums;
+  }
+  .sec .cnt b{color:var(--blue)}
+
+  /* ── 白色卡片 ── */
+  .card{
+    position:relative; margin-bottom:9px; padding:18px 20px;
+    border-radius:var(--r-card);
+    background:var(--card);
+    -webkit-backdrop-filter:blur(30px) saturate(180%) brightness(1.06);
+    backdrop-filter:blur(30px) saturate(180%) brightness(1.06);
+    border:.5px solid rgba(255,255,255,.85);
+    box-shadow:
+      0 1px 2px rgba(0,0,0,.05),
+      0 8px 24px rgba(0,0,0,.07),
+      inset 0 1px 0 rgba(255,255,255,.95),      /* 顶边玻璃高光 */
+      inset 0 -1px 0 rgba(0,0,0,.03);           /* 底边暗线，出来"厚度" */
+    transition:transform .22s var(--ease), box-shadow .22s var(--ease), border-color .22s;
+    cursor:pointer; overflow:hidden;
+  }
+  .card:hover{
+    transform:translateY(-1px);
+    border-color:rgba(0,0,0,.1);
+    box-shadow:var(--sh-h);
+  }
+  .card:active{transform:scale(.99); transition-duration:.1s}
+
+  .r1{display:flex; align-items:center; gap:9px; flex-wrap:wrap}
+  .en{
+    font-size:21px; font-weight:600; letter-spacing:.231px;
+    line-height:1.38; color:var(--ink);
+  }
+  .pos{
+    font-size:12px; font-weight:600; color:var(--ink2);
+    background:rgba(120,120,128,.13); padding:2px 8px; border-radius:6px;
+    letter-spacing:0;
+  }
+  .tag{
+    margin-left:auto; display:inline-flex; align-items:center; gap:5px;
+    font-size:12px; font-weight:700; padding:3px 10px; border-radius:var(--r-pill);
+    letter-spacing:0;
+  }
+  .tag::before{content:""; width:6px; height:6px; border-radius:50%; background:currentColor}
+  .tag.稳{color:#248A3D; background:rgba(52,199,89,.13)}
+  .tag.plus{color:#0071E3; background:rgba(0,113,227,.10)}
+  .tag.star{color:#8944AB; background:rgba(175,82,222,.12)}
+
+  .zh{font-size:15px; color:var(--ink2); margin-top:5px; letter-spacing:-.224px}
+  .obj{
+    margin-top:12px; padding:12px 14px;
+    border-radius:12px; background:rgba(0,0,0,.028);
+    border:.5px solid rgba(0,0,0,.045);
+    font-size:13px; line-height:1.72; color:var(--ink2); letter-spacing:-.08px;
+  }
+  .obj .k{
+    display:inline-block; font-size:11px; font-weight:700; color:var(--blue);
+    background:var(--blue-soft); padding:2px 7px; border-radius:5px;
+    margin-right:8px; letter-spacing:0;
+  }
+  .eg{
+    margin-top:11px; font-size:13px; line-height:1.62;
+    color:var(--ink3); padding-left:12px;
+    border-left:2px solid rgba(0,0,0,.10); letter-spacing:-.08px;
+  }
+
+  /* ── 句子卡 ── */
+  .sent{
+    margin-top:20px; padding:26px 22px; border-radius:22px;
+    background:rgba(255,255,255,.66);
+    -webkit-backdrop-filter:blur(30px) saturate(180%) brightness(1.06);
+    backdrop-filter:blur(30px) saturate(180%) brightness(1.06);
+    border:.5px solid rgba(255,255,255,.85);
+    box-shadow:
+      0 1px 2px rgba(0,0,0,.05),
+      0 10px 30px rgba(0,0,0,.08),
+      inset 0 1px 0 rgba(255,255,255,.95),
+      inset 0 -1px 0 rgba(0,0,0,.03);
+  }
+  .sent .kick{
+    display:inline-block; font-size:11px; font-weight:700; letter-spacing:1.4px;
+    color:var(--blue); background:var(--blue-soft); padding:4px 11px; border-radius:var(--r-pill);
+  }
+  .sent .q{
+    font-size:21px; font-weight:600; line-height:1.5; letter-spacing:.231px;
+    margin:16px 0 22px; color:var(--ink);
+  }
+  .ver{
+    margin-bottom:12px; padding:15px 16px 16px;
+    border-radius:15px; background:rgba(0,0,0,.022);
+    border:.5px solid rgba(0,0,0,.045);
+  }
+  .ver .lab{
+    display:flex; align-items:center; gap:7px; font-size:12px; font-weight:700;
+    color:var(--blue); margin-bottom:9px; letter-spacing:0;
+  }
+  .ver .lab i{
+    font-style:normal; width:18px;height:18px;border-radius:6px; display:grid; place-items:center;
+    background:var(--blue); color:#fff; font-size:10px; font-weight:800;
+  }
+  .ver.bal .lab{color:#248A3D}
+  .ver.bal .lab i{background:#248A3D}
+  .ver .t{
+    font-size:14.5px; line-height:1.72; color:var(--ink); letter-spacing:-.224px;
+  }
+  .ver ul{margin:11px 0 0; padding:0; list-style:none}
+  .ver li{
+    font-size:12.5px; line-height:1.72; color:var(--ink2); padding-left:15px;
+    position:relative; letter-spacing:-.08px;
+  }
+  .ver li::before{
+    content:""; position:absolute; left:3px; top:8px; width:4px;height:4px;border-radius:50%;
+    background:rgba(0,113,227,.65);
+  }
+  .ver.bal li::before{background:rgba(36,138,61,.7)}
+
+  .foot{
+    text-align:center; margin-top:44px; font-size:12px; color:var(--ink3); letter-spacing:0;
+  }
+
+  /* ══════ 手机适配 ══════ */
+  @media (max-width: 520px){
+    body{letter-spacing:-.2px; padding-bottom:56px}
+    .page{padding:0 16px}
+    .nav{margin:0 -16px; padding:0 16px}
+    .navin{height:50px; gap:10px}
+    .logo{width:26px;height:26px;border-radius:8px;font-size:12px}
+    .nav .t{font-size:15px}
+    .seg span{font-size:12px; padding:5px 10px}
+
+    .hero{padding:24px 0 2px}
+    .hero .eyebrow{font-size:13px}
+    .hero h1{font-size:28px; line-height:1.16}
+    .hero .sub{font-size:14px; line-height:1.6; margin-top:8px}
+
+    .statrow{
+      gap:8px; margin-top:14px; flex-wrap:nowrap;
+      overflow-x:auto; scrollbar-width:none; -webkit-overflow-scrolling:touch;
+    }
+    .statrow::-webkit-scrollbar{display:none}
+    .chip2{flex:0 0 auto; font-size:12px; padding:6px 12px}
+
+    .sec{margin:30px 0 12px; gap:8px}
+    .sec h2{font-size:24px}
+    .sec .num{font-size:12px}
+    .sec .cnt{font-size:12px}
+
+    .card{padding:15px 16px; border-radius:18px; margin-bottom:8px}
+    .en{font-size:19px}
+    .pos{font-size:11px; padding:1.5px 7px}
+    .tag{font-size:11px; padding:2.5px 9px}
+    .zh{font-size:14px; margin-top:4px}
+    .obj{font-size:12px; padding:10px 12px; border-radius:10px; margin-top:10px; line-height:1.68}
+    .obj .k{font-size:10px; padding:1.5px 6px; margin-right:6px}
+    .eg{font-size:12px; margin-top:9px; line-height:1.6}
+
+    .sent{padding:20px 16px; border-radius:20px; margin-top:16px}
+    .sent .q{font-size:17px; line-height:1.55; margin:12px 0 16px}
+    .ver{padding:13px 13px 14px; border-radius:13px}
+    .ver .t{font-size:13.5px; line-height:1.7}
+    .ver li{font-size:12px}
+  }
+  @media (max-width: 380px){
+    .hero h1{font-size:25px}
+    .sec h2{font-size:21px}
+    .en{font-size:18px}
+    .card{padding:14px 14px}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="nav">
+    <div class="navin">
+      <div class="logo">翻</div>
+      <div class="t">六级翻译</div>
+      <div class="seg" data-i="0"><span class="on">词组</span><span>句子</span></div>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="eyebrow">CET-6 Translation</div>
+    <h1>崇尚・尊重・仰慕</h1>
+    <div class="sub">20 条表达，7 条已收入笔记。按用法与分量分层，先记稳的，再用亮点。</div>
+    <div class="statrow">
+      <div class="chip2">已收录 <b>162</b> / 241</div>
+      <div class="chip2">38 个分类</div>
+      <div class="chip2">4 个句子</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <span class="num">01</span>
+    <h2>全部表达</h2>
+    <span class="cnt">已收录 <b>7</b> / 20</span>
+  </div>
+
+  <div class="card">
+    <div class="r1">
+      <span class="en">value</span><span class="pos">v.</span>
+      <span class="tag 稳">稳</span>
+    </div>
+    <div class="zh">崇尚、重视</div>
+    <div class="obj"><span class="k">宾语</span>honesty 诚实　harmony 和谐　education 教育　hard work 勤劳</div>
+    <div class="eg">The Chinese nation values the spirit of self-reliance and self-improvement.</div>
+  </div>
+
+  <div class="card">
+    <div class="r1">
+      <span class="en">advocate</span><span class="pos">v.</span>
+      <span class="tag 稳">稳</span>
+    </div>
+    <div class="zh">提倡、崇尚</div>
+    <div class="obj"><span class="k">宾语</span>diligence and thrift 勤俭节约　reform 改革　equality 平等</div>
+    <div class="eg">We should advocate diligence and thrift.</div>
+  </div>
+
+  <div class="card">
+    <div class="r1">
+      <span class="en">uphold</span><span class="pos">v.</span>
+      <span class="tag plus">加分</span>
+    </div>
+    <div class="zh">推崇、坚守</div>
+    <div class="obj"><span class="k">宾语</span>justice 正义　the rule of law 法治　integrity 诚信</div>
+    <div class="eg">The Chinese people have long upheld the virtue of honesty.</div>
+  </div>
+
+  <div class="card">
+    <div class="r1">
+      <span class="en">pay tribute to</span><span class="pos">phr.</span>
+      <span class="tag star">亮点</span>
+    </div>
+    <div class="zh">致敬、缅怀</div>
+    <div class="obj"><span class="k">宾语</span>heroes 英雄　martyrs 先烈　the victims 受害者</div>
+    <div class="eg">People pay tribute to the heroes who gave their lives for the nation.</div>
+  </div>
+
+  <div class="sent">
+    <span class="kick">SENTENCE 01</span>
+    <div class="q">中华民族崇尚自强自立的精神，这一精神深植于中国文化之中，是民族生存与发展的重要支撑。</div>
+
+    <div class="ver">
+      <div class="lab"><i>A</i>结构分最高</div>
+      <div class="t">The Chinese nation advocates the spirit of self-reliance and self-improvement, a spirit deeply rooted in Chinese culture and serving as an important support for the nation's survival and development.</div>
+      <ul>
+        <li>主干：The Chinese nation + advocates + the spirit…</li>
+        <li>同位语 a spirit… 顶替“这一精神”，省掉另起一句</li>
+        <li>两个分词并列修饰：deeply rooted + serving as</li>
+      </ul>
+    </div>
+
+    <div class="ver bal">
+      <div class="lab"><i>B</i>均衡（推荐）</div>
+      <div class="t">The Chinese nation values the spirit of self-reliance and self-improvement, which is deeply rooted in Chinese culture and serves as a vital pillar for the nation's survival and development.</div>
+      <ul>
+        <li>主谓一致：the Chinese nation 单数 → serves 加 s</li>
+        <li>介词：rooted 后只能 in，不能 into</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="foot">设计稿 E · iOS 浅色玻璃 · 参数取自 apple.com/apple-vision-pro</div>
+</div>
+</body>
+</html>

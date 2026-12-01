@@ -10,3 +10,10 @@ Thumbs.db
 
 # 旧的实验版本
 glass.html.off
+
+# 含令牌的同步脚本，绝不提交
+sync.py
+
+# 设计稿与截图，仅本地参考
+previews/*.png
+newstyle.css

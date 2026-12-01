@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>设计稿 A · 极简留白</title>
+<style>
+  :root{
+    --bg:#FFFFFF; --bg2:#FBFBFA; --line:#EBEBEA; --line2:#F4F4F3;
+    --t1:#191919; --t2:#4A4A4A; --t3:#9B9B9B;
+    --dot:#2F9E6A;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--t1);
+    font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased; line-height:1.7;
+  }
+  .page{max-width:720px; margin:0 auto; padding:0 32px 120px}
+
+  /* 顶栏 */
+  .top{
+    position:sticky; top:0; background:rgba(255,255,255,.92);
+    backdrop-filter:blur(14px); z-index:10;
+    display:flex; align-items:center; gap:20px;
+    padding:22px 0 18px; border-bottom:1px solid var(--line);
+  }
+  .top h1{font-size:15px; font-weight:600; margin:0; letter-spacing:-.2px}
+  .top .num{font-size:12px; color:var(--t3); font-variant-numeric:tabular-nums; margin-left:auto}
+  .top nav{display:flex; gap:22px; font-size:13px}
+  .top nav span{color:var(--t3); cursor:pointer; padding-bottom:2px; transition:.2s}
+  .top nav span.on{color:var(--t1); border-bottom:1.5px solid var(--t1)}
+
+  /* 分类标题 */
+  .sec{
+    margin:56px 0 4px; display:flex; align-items:baseline; gap:12px;
+    font-size:13px; color:var(--t3); font-weight:500; letter-spacing:.2px;
+  }
+  .sec b{color:var(--t1); font-size:22px; font-weight:650; letter-spacing:-.5px}
+  .sec .count{margin-left:auto; font-size:12px; font-variant-numeric:tabular-nums}
+
+  /* 条目 */
+  .row{
+    padding:22px 0; border-bottom:1px solid var(--line2);
+    cursor:pointer; transition:background .2s;
+  }
+  .row:hover{background:var(--bg2); margin:0 -16px; padding-left:16px; padding-right:16px; border-radius:8px}
+  .r1{display:flex; align-items:baseline; gap:11px; flex-wrap:wrap}
+  .en{font-size:18px; font-weight:600; letter-spacing:-.3px}
+  .pos{font-size:11px; color:var(--t3); font-family:ui-monospace,monospace}
+  .tag{
+    display:inline-flex; align-items:center; gap:4px;
+    font-size:11px; color:var(--t3); margin-left:auto;
+  }
+  .tag::before{content:""; width:5px; height:5px; border-radius:50%; background:var(--dot)}
+  .tag.plus::before{background:#3B7DE0}
+  .tag.star::before{background:#8656D6}
+  .zh{font-size:14px; color:var(--t2); margin-top:5px}
+  .obj{font-size:12.5px; color:var(--t3); margin-top:9px; line-height:1.9}
+  .obj em{font-style:normal; color:var(--t2)}
+  .eg{
+    font-size:13px; color:var(--t3); margin-top:9px; line-height:1.85;
+    padding-left:14px; border-left:1.5px solid var(--line);
+  }
+
+  /* 句子卡 */
+  .sent{margin-top:64px; padding-top:40px; border-top:1px solid var(--line)}
+  .sent .lab{font-size:11px; color:var(--t3); letter-spacing:2px; text-transform:uppercase}
+  .sent .zhq{font-size:17px; line-height:1.85; margin:14px 0 26px; font-weight:500; letter-spacing:-.2px}
+  .ver{margin-bottom:22px}
+  .ver .k{font-size:11.5px; color:var(--t3); margin-bottom:6px}
+  .ver .t{font-size:14px; line-height:1.95; color:var(--t2)}
+  .ver .an{margin:10px 0 0; padding:0; list-style:none}
+  .ver .an li{font-size:12.5px; color:var(--t3); line-height:1.9; padding-left:14px; position:relative}
+  .ver .an li::before{content:"—"; position:absolute; left:0; color:var(--line)}
+
+  .foot{margin-top:70px; font-size:11.5px; color:var(--t3); text-align:center; letter-spacing:.3px}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="top">
+    <h1>六级翻译</h1>
+    <nav><span class="on">词组</span><span>句子</span></nav>
+    <div class="num">162 / 241</div>
+  </div>
+
+  <div class="sec">
+    <b>崇尚・尊重・仰慕</b>
+    <span>20 条</span>
+    <span class="count">已收录 7</span>
+  </div>
+
+  <div class="row">
+    <div class="r1">
+      <span class="en">value</span><span class="pos">v.</span>
+      <span class="tag">稳</span>
+    </div>
+    <div class="zh">崇尚、重视</div>
+    <div class="obj"><em>宾语</em>　honesty 诚实 / harmony 和谐 / education 教育 / hard work 勤劳</div>
+    <div class="eg">The Chinese nation values the spirit of self-reliance and self-improvement.</div>
+  </div>
+
+  <div class="row">
+    <div class="r1">
+      <span class="en">advocate</span><span class="pos">v.</span>
+      <span class="tag">稳</span>
+    </div>
+    <div class="zh">提倡、崇尚</div>
+    <div class="obj"><em>宾语</em>　diligence and thrift 勤俭节约 / reform 改革 / equality 平等</div>
+    <div class="eg">We should advocate diligence and thrift.</div>
+  </div>
+
+  <div class="row">
+    <div class="r1">
+      <span class="en">uphold</span><span class="pos">v.</span>
+      <span class="tag plus">加分</span>
+    </div>
+    <div class="zh">推崇、坚守</div>
+    <div class="obj"><em>宾语</em>　justice 正义 / the rule of law 法治 / integrity 诚信</div>
+    <div class="eg">The Chinese people have long upheld the virtue of honesty.</div>
+  </div>
+
+  <div class="row">
+    <div class="r1">
+      <span class="en">pay tribute to</span><span class="pos">phr.</span>
+      <span class="tag star">亮点</span>
+    </div>
+    <div class="zh">致敬、缅怀</div>
+    <div class="obj"><em>宾语</em>　heroes 英雄 / martyrs 先烈 / the victims 受害者</div>
+    <div class="eg">People pay tribute to the heroes who gave their lives for the nation.</div>
+  </div>
+
+  <div class="sent">
+    <div class="lab">Sentence 01</div>
+    <div class="zhq">中华民族崇尚自强自立的精神，这一精神深植于中国文化之中，是民族生存与发展的重要支撑。</div>
+
+    <div class="ver">
+      <div class="k">结构分最高</div>
+      <div class="t">The Chinese nation advocates the spirit of self-reliance and self-improvement, a spirit deeply rooted in Chinese culture and serving as an important support for the nation's survival and development.</div>
+      <ul class="an">
+        <li>主干：The Chinese nation + advocates + the spirit…</li>
+        <li>同位语 a spirit… 顶替“这一精神”，省掉另起一句</li>
+        <li>两个分词并列修饰：deeply rooted + serving as</li>
+      </ul>
+    </div>
+
+    <div class="ver">
+      <div class="k">均衡（推荐）</div>
+      <div class="t">The Chinese nation values the spirit of self-reliance and self-improvement, which is deeply rooted in Chinese culture and serves as a vital pillar for the nation's survival and development.</div>
+      <ul class="an">
+        <li>主谓一致：the Chinese nation 单数 → serves 加 s</li>
+        <li>介词：rooted 后只能 in，不能 into</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="foot">设计稿 A · 极简留白</div>
+</div>
+</body>
+</html>

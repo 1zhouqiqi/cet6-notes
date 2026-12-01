@@ -158,6 +158,17 @@ class Handler(BaseHTTPRequestHandler):
                     self._send(200, f.read(), "text/plain; charset=utf-8")
             else:
                 self._send(404, "还没有笔记")
+        elif path.startswith("/previews/"):
+            rel = path[len("/previews/"):]
+            if ".." in rel or rel.startswith("/"):
+                self._send(404, "nope")
+                return
+            fp = os.path.join(BASE, "previews", rel) if rel else os.path.join(BASE, "previews", "index.html")
+            if os.path.isfile(fp):
+                with open(fp, "rb") as f:
+                    self._send(200, f.read(), "text/html; charset=utf-8")
+            else:
+                self._send(404, "not found")
         else:
             self._send(404, json.dumps({"error": "not found"}))
 

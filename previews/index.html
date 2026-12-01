@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>设计稿对比 · 4 种风格</title>
+<style>
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:#EDEEF2; color:#1B1C22;
+    font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    padding:40px 24px 80px;
+  }
+  h1{font-size:19px; margin:0 0 6px; letter-spacing:-.3px}
+  .sub{font-size:13px; color:#71737F; margin-bottom:30px}
+  .grid{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:26px; max-width:1180px;
+  }
+  .item{
+    text-decoration:none; color:inherit; display:block;
+    background:#fff; border-radius:16px; padding:14px;
+    box-shadow:0 1px 2px rgba(20,22,40,.05), 0 10px 30px rgba(20,22,40,.07);
+    transition:transform .18s cubic-bezier(.32,.72,0,1), box-shadow .18s;
+  }
+  .item:hover{transform:translateY(-4px); box-shadow:0 2px 6px rgba(20,22,40,.08), 0 20px 44px rgba(20,22,40,.13)}
+  .thumb{
+    width:100%; aspect-ratio:375/560; overflow:hidden;
+    border-radius:11px; border:1px solid #E5E6EC; background:#fff; position:relative;
+  }
+  .thumb iframe{
+    width:375px; height:560px; border:0; position:absolute; top:0; left:0;
+    transform-origin:0 0;
+  }
+  .meta{padding:13px 4px 3px}
+  .meta b{font-size:14.5px; display:block; margin-bottom:3px; letter-spacing:-.2px}
+  .meta span{font-size:12.5px; color:#71737F; line-height:1.6}
+  .meta em{
+    display:inline-block; font-style:normal; font-size:10.5px; font-weight:700;
+    padding:2px 8px; border-radius:20px; margin-top:8px;
+    background:#EEF0FF; color:#4F51C8;
+  }
+</style>
+</head>
+<body>
+<h1>四种设计方向</h1>
+<div class="sub">同一个内容，四种不同的视觉语言。点任意一个看完整效果。</div>
+
+<div class="grid">
+  <a class="item" href="a-minimal.html" target="_blank">
+    <div class="thumb"><iframe src="a-minimal.html" scrolling="no" tabindex="-1"></iframe></div>
+    <div class="meta">
+      <b>A · 极简留白</b>
+      <span>纯白底、无边框、只用细线分隔。Notion 感，最耐看，信息密度最高。</span>
+      <em>克制</em>
+    </div>
+  </a>
+
+  <a class="item" href="b-editorial.html" target="_blank">
+    <div class="thumb"><iframe src="b-editorial.html" scrolling="no" tabindex="-1"></iframe></div>
+    <div class="meta">
+      <b>B · 杂志编辑</b>
+      <span>米色纸底、衬线大字、超大章节编号。像一本英文词典或文化杂志。</span>
+      <em>有格调</em>
+    </div>
+  </a>
+
+  <a class="item" href="c-terminal.html" target="_blank">
+    <div class="thumb"><iframe src="c-terminal.html" scrolling="no" tabindex="-1"></iframe></div>
+    <div class="meta">
+      <b>C · 深色终端</b>
+      <span>纯黑底、等宽字体、荧光绿点缀。开发工具的气质，夜间最舒服。</span>
+      <em>硬核</em>
+    </div>
+  </a>
+
+  <a class="item" href="d-soft.html" target="_blank">
+    <div class="thumb"><iframe src="d-soft.html" scrolling="no" tabindex="-1"></iframe></div>
+    <div class="meta">
+      <b>D · 柔和糖果</b>
+      <span>渐变柔光、大圆角、彩色胶囊。现代 App 感，最讨喜，手机上看舒服。</span>
+      <em>活泼</em>
+    </div>
+  </a>
+</div>
+
+<script>
+  // 按容器宽度等比缩放 iframe
+  function fit(){
+    document.querySelectorAll('.thumb').forEach(t => {
+      const f = t.querySelector('iframe');
+      const k = t.clientWidth / 375;
+      f.style.transform = 'scale(' + k + ')';
+    });
+  }
+  window.addEventListener('resize', fit);
+  fit();
+</script>
+</body>
+</html>

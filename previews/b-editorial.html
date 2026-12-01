@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>设计稿 B · 杂志编辑</title>
+<style>
+  :root{
+    --paper:#F6F3EC; --ink:#16100C; --ink2:#4A3F36; --ink3:#8C7E70;
+    --line:#D8D0C2; --accent:#A63A2B;
+    --serif:"Georgia","Times New Roman","Songti SC",serif;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:var(--serif); -webkit-font-smoothing:antialiased;
+    background-image:
+      radial-gradient(circle at 20% 10%, rgba(166,58,43,.035), transparent 45%),
+      radial-gradient(circle at 85% 80%, rgba(120,90,40,.04), transparent 50%);
+  }
+  .page{max-width:780px; margin:0 auto; padding:0 40px 140px}
+
+  /* 报头 */
+  .masthead{
+    border-bottom:3px double var(--ink); padding:32px 0 14px;
+    display:flex; align-items:flex-end; gap:16px;
+  }
+  .masthead h1{
+    margin:0; font-size:40px; font-weight:400; letter-spacing:-1.5px;
+    line-height:1; font-family:var(--serif);
+  }
+  .masthead .sub{
+    font-size:10.5px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--ink3); padding-bottom:6px;
+  }
+  .masthead .meta{
+    margin-left:auto; font-size:10.5px; letter-spacing:1.5px;
+    color:var(--ink3); text-align:right; padding-bottom:4px; line-height:1.8;
+  }
+
+  .navline{
+    display:flex; gap:28px; padding:11px 0; border-bottom:1px solid var(--line);
+    font-size:11.5px; letter-spacing:2px; text-transform:uppercase; color:var(--ink3);
+  }
+  .navline span{cursor:pointer}
+  .navline span.on{color:var(--accent); border-bottom:1.5px solid var(--accent); padding-bottom:1px}
+
+  /* 章节：大号数字 + 标题 */
+  .chapter{margin-top:64px; display:flex; align-items:flex-start; gap:20px}
+  .chapter .no{
+    font-size:76px; line-height:.78; font-weight:400; color:var(--line);
+    letter-spacing:-4px; flex:0 0 auto; user-select:none;
+  }
+  .chapter .txt{padding-top:2px}
+  .chapter h2{
+    margin:0; font-size:27px; font-weight:400; letter-spacing:-.6px; line-height:1.2;
+  }
+  .chapter .cn{
+    font-size:11px; letter-spacing:2.5px; text-transform:uppercase;
+    color:var(--accent); margin-bottom:6px;
+  }
+  .chapter .stat{font-size:11.5px; color:var(--ink3); margin-top:8px; letter-spacing:.5px}
+
+  /* 条目：编号 + 悬挂 */
+  .entry{
+    display:grid; grid-template-columns:34px 1fr; gap:0 14px;
+    padding:26px 0; border-bottom:1px solid var(--line);
+    transition:.2s;
+  }
+  .entry:hover{background:rgba(255,255,255,.45)}
+  .entry .idx{
+    font-size:12px; color:var(--ink3); letter-spacing:1px; padding-top:6px;
+    font-variant-numeric:tabular-nums;
+  }
+  .en{
+    font-size:24px; font-weight:400; letter-spacing:-.5px; line-height:1.25;
+    font-style:italic;
+  }
+  .en .pos{
+    font-style:normal; font-size:10.5px; letter-spacing:1.5px;
+    color:var(--ink3); margin-left:9px; vertical-align:2px;
+  }
+  .tag{
+    display:inline-block; font-style:normal; font-size:10px; letter-spacing:2px;
+    text-transform:uppercase; padding:1px 7px; margin-left:10px; vertical-align:3px;
+    border:1px solid var(--line); color:var(--ink3);
+  }
+  .tag.plus{border-color:#8FA8C8; color:#54708F}
+  .tag.star{border-color:#B08AC0; color:#7A5490}
+  .zh{font-size:15px; color:var(--ink2); margin-top:7px}
+  .obj{
+    font-size:13px; color:var(--ink3); margin-top:10px; line-height:1.95;
+    letter-spacing:.2px;
+  }
+  .obj b{color:var(--ink2); font-weight:400; font-style:italic; margin-right:8px}
+  .eg{
+    font-size:13.5px; color:var(--ink2); margin-top:11px; line-height:1.8;
+    font-style:italic; padding-left:13px; border-left:2px solid var(--line);
+  }
+
+  /* 句子 */
+  .sentence{margin-top:74px}
+  .sentence .kicker{
+    font-size:10.5px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--accent); border-top:3px double var(--ink); padding-top:16px;
+  }
+  .sentence .q{
+    font-size:22px; line-height:1.75; margin:20px 0 34px; letter-spacing:-.3px;
+    padding-bottom:26px; border-bottom:1px solid var(--line);
+  }
+  .version{margin-bottom:30px}
+  .version .lab{
+    font-size:10.5px; letter-spacing:2px; text-transform:uppercase;
+    color:var(--ink3); margin-bottom:9px;
+  }
+  .version .enfull{
+    font-size:15px; line-height:2; color:var(--ink); font-style:italic;
+  }
+  .version ul{margin:12px 0 0; padding:0; list-style:none}
+  .version li{
+    font-size:12.5px; color:var(--ink3); line-height:1.95; padding-left:16px;
+    position:relative; font-style:normal;
+  }
+  .version li::before{content:"§"; position:absolute; left:0; color:var(--line); font-size:11px}
+
+  .colophon{
+    margin-top:80px; padding-top:16px; border-top:1px solid var(--line);
+    font-size:10.5px; letter-spacing:2px; color:var(--ink3);
+    text-align:center; text-transform:uppercase;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="masthead">
+    <h1>六级翻译</h1>
+    <div class="sub">CET-6 Translation Notes</div>
+    <div class="meta">已收录 162 / 241<br>38 Collections</div>
+  </div>
+
+  <div class="navline">
+    <span class="on">词组</span>
+    <span>句子</span>
+    <span>笔记</span>
+  </div>
+
+  <div class="chapter">
+    <div class="no">01</div>
+    <div class="txt">
+      <div class="cn">Collection</div>
+      <h2>崇尚・尊重・仰慕</h2>
+      <div class="stat">20 条　·　已收录 7</div>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="idx">01</div>
+    <div>
+      <div class="en">value<span class="pos">v.</span><span class="tag">稳</span></div>
+      <div class="zh">崇尚、重视</div>
+      <div class="obj"><b>宾语</b>honesty 诚实　/　harmony 和谐　/　education 教育　/　hard work 勤劳</div>
+      <div class="eg">The Chinese nation values the spirit of self-reliance and self-improvement.</div>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="idx">02</div>
+    <div>
+      <div class="en">advocate<span class="pos">v.</span><span class="tag">稳</span></div>
+      <div class="zh">提倡、崇尚</div>
+      <div class="obj"><b>宾语</b>diligence and thrift 勤俭节约　/　reform 改革　/　equality 平等</div>
+      <div class="eg">We should advocate diligence and thrift.</div>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="idx">03</div>
+    <div>
+      <div class="en">uphold<span class="pos">v.</span><span class="tag plus">加分</span></div>
+      <div class="zh">推崇、坚守</div>
+      <div class="obj"><b>宾语</b>justice 正义　/　the rule of law 法治　/　integrity 诚信</div>
+      <div class="eg">The Chinese people have long upheld the virtue of honesty.</div>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="idx">04</div>
+    <div>
+      <div class="en">pay tribute to<span class="pos">phr.</span><span class="tag star">亮点</span></div>
+      <div class="zh">致敬、缅怀</div>
+      <div class="obj"><b>宾语</b>heroes 英雄　/　martyrs 先烈　/　the victims 受害者</div>
+      <div class="eg">People pay tribute to the heroes who gave their lives for the nation.</div>
+    </div>
+  </div>
+
+  <div class="sentence">
+    <div class="kicker">Sentence No.01</div>
+    <div class="q">中华民族崇尚自强自立的精神，这一精神深植于中国文化之中，是民族生存与发展的重要支撑。</div>
+
+    <div class="version">
+      <div class="lab">Structure · 结构分最高</div>
+      <div class="enfull">The Chinese nation advocates the spirit of self-reliance and self-improvement, a spirit deeply rooted in Chinese culture and serving as an important support for the nation's survival and development.</div>
+      <ul>
+        <li>同位语 a spirit… 顶替“这一精神”，省掉另起一句</li>
+        <li>两个分词并列修饰：deeply rooted + serving as</li>
+      </ul>
+    </div>
+
+    <div class="version">
+      <div class="lab">Balanced · 均衡推荐</div>
+      <div class="enfull">The Chinese nation values the spirit of self-reliance and self-improvement, which is deeply rooted in Chinese culture and serves as a vital pillar for the nation's survival and development.</div>
+      <ul>
+        <li>主谓一致：the Chinese nation 单数 → serves 加 s</li>
+        <li>介词：rooted 后只能 in，不能 into</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="colophon">Design B — Editorial</div>
+</div>
+</body>
+</html>
