@@ -14,6 +14,7 @@ NOTE_FILE = os.path.join(BASE, "notes.md")
 INDEX_FILE = os.path.join(BASE, "index.html")
 SENT_FILE = os.path.join(BASE, "sentences.json")
 WORD_FILE = os.path.join(BASE, "words.json")
+ESSAY_FILE = os.path.join(BASE, "essays.json")
 
 START = "<!-- AUTO:START -->"
 END = "<!-- AUTO:END -->"
@@ -159,6 +160,12 @@ class Handler(BaseHTTPRequestHandler):
                 with open(WORD_FILE, "r", encoding="utf-8") as f:
                     words = json.load(f)
             self._send(200, json.dumps({"words": words}, ensure_ascii=False))
+        elif path == "/api/essays":
+            essays = []
+            if os.path.exists(ESSAY_FILE):
+                with open(ESSAY_FILE, "r", encoding="utf-8") as f:
+                    essays = json.load(f)
+            self._send(200, json.dumps({"essays": essays}, ensure_ascii=False))
         elif path == "/note":
             if os.path.exists(NOTE_FILE):
                 with open(NOTE_FILE, "r", encoding="utf-8") as f:
