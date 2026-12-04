@@ -133,6 +133,11 @@
     color:var(--ink2); transition:color .2s; white-space:nowrap;
   }
   .tab.on, .sectab.on{color:var(--ink)}
+  /* 三段的 sectabs 单独处理滑块 */
+  .sectabs{grid-template-columns:repeat(3, 1fr)}
+  .sectabs::before{width:calc((100% - 4px)/3)}
+  .sectabs[data-i="1"]::before{transform:translateX(100%)}
+  .sectabs[data-i="2"]::before{transform:translateX(200%)}
   .short{display:none}
   .only-mobile{display:none}
 
@@ -451,6 +456,66 @@
     border-left:2px solid var(--line); padding-left:12px; white-space:pre-line;
   }
 
+  /* ── 单词归纳 ── */
+  .wsec{
+    background:var(--card); -webkit-backdrop-filter:var(--glass); backdrop-filter:var(--glass);
+    border:.5px solid rgba(255,255,255,.85); border-radius:var(--r-card);
+    margin-bottom:11px; overflow:hidden; transition:.18s var(--ease);
+    box-shadow:0 1px 2px rgba(0,0,0,.05), 0 8px 24px rgba(0,0,0,.07), var(--hi);
+  }
+  body.dark .wsec{border-color:var(--line)}
+  .whead{
+    display:flex; align-items:center; gap:10px; padding:16px 19px;
+    cursor:pointer; user-select:none; flex-wrap:wrap;
+  }
+  .whead:hover{background:rgba(0,0,0,.02)}
+  body.dark .whead:hover{background:rgba(255,255,255,.03)}
+  .wtype{
+    font-size:10.5px; font-weight:700; padding:3px 9px; border-radius:var(--r-pill);
+    letter-spacing:.2px; flex:0 0 auto;
+  }
+  .wtype.root{color:var(--blue); background:var(--blue-bg)}
+  .wtype.similar{color:var(--purple); background:var(--purple-bg)}
+  .wtype.hyphen{color:var(--orange); background:var(--orange-bg)}
+  .wtitle{font-size:19px; font-weight:600; letter-spacing:.2px}
+  .wsub{font-size:13px; color:var(--ink2)}
+  .wcount{
+    font-size:12px; color:var(--ink3); margin-left:auto; font-weight:600;
+    background:rgba(120,120,128,.12); padding:3px 10px; border-radius:var(--r-pill);
+    font-variant-numeric:tabular-nums; flex:0 0 auto;
+  }
+  .warrow{color:var(--ink3); font-size:11px; transition:transform .22s var(--ease); flex:0 0 auto}
+  .wsec.open .warrow{transform:rotate(90deg); color:var(--accent)}
+  .wnote{
+    font-size:12.5px; color:var(--ink3); line-height:1.7; padding:0 19px 13px;
+    margin-top:-4px;
+  }
+  .wbody{display:none; padding:0 16px 16px}
+  .wsec.open .wbody{display:block}
+
+  .witem{
+    border:.5px solid var(--line); border-radius:13px; background:var(--panel);
+    padding:13px 15px; margin-bottom:8px; transition:.16s;
+  }
+  .witem:hover{border-color:rgba(0,113,227,.3)}
+  .wline{display:flex; align-items:baseline; gap:9px; flex-wrap:wrap}
+  .wword{font-size:18px; font-weight:600; letter-spacing:.2px; color:var(--ink)}
+  .wpos{
+    font-size:11px; font-weight:600; color:var(--ink2);
+    background:rgba(120,120,128,.13); padding:2px 7px; border-radius:6px;
+  }
+  .wzh{font-size:14px; color:var(--ink2)}
+  .wbreak{
+    font-size:12.5px; color:var(--ink2); margin-top:9px; line-height:1.7;
+    background:rgba(0,0,0,.028); border-radius:9px; padding:9px 11px;
+  }
+  body.dark .wbreak{background:rgba(255,255,255,.06)}
+  .weg{
+    font-size:12.5px; color:var(--ink3); margin-top:9px; line-height:1.65;
+    font-style:italic; padding-left:11px; border-left:2px solid rgba(0,0,0,.1);
+  }
+  body.dark .weg{border-left-color:rgba(255,255,255,.16)}
+
   /* ── 底部悬浮胶囊 ── */
   footer{
     position:fixed; left:50%; bottom:22px; transform:translateX(-50%); z-index:30;
@@ -570,6 +635,7 @@
       <nav class="sectabs" id="sectabs">
         <button class="sectab on" data-sec="words"><span class="full">词组表达</span><span class="short">词组</span></button>
         <button class="sectab" data-sec="sents">句子</button>
+        <button class="sectab" data-sec="vocab"><span class="full">单词归纳</span><span class="short">单词</span></button>
       </nav>
       <span class="grow"></span>
       <nav class="tabs" id="viewtabs">
@@ -602,6 +668,7 @@
   <section id="viewPick"></section>
   <section id="viewNote" style="display:none"></section>
   <section id="viewSents" style="display:none"></section>
+  <section id="viewWords" style="display:none"></section>
 </main>
 
 <footer>
@@ -623,6 +690,7 @@ let DATA = null, SAVED = {}, selected = new Set();
 let view = 'pick', activeTag = 'all', query = '';
 let openFolders = new Set(), openItems = new Set(), openGroups = new Set();
 let SEC = 'words', SENTS = [], openSents = new Set();
+let WORDS = [], openWords = new Set();
 let MODE = 'server';   // server：本地 Python 服务；static：纯静态托管
 
 /* ── 静态模式：勾选存浏览器 ── */
@@ -881,13 +949,21 @@ async function load() {
   if (MODE === 'server') {
     const r = await fetch('api/items', {cache:'no-store'});
     j = await r.json();
+    try {
+      const s = await (await fetch('api/sentences', {cache:'no-store'})).json();
+      SENTS = s.sentences || [];
+      const w = await (await fetch('api/words', {cache:'no-store'})).json();
+      WORDS = w.words || [];
+    } catch (e) { SENTS = SENTS || []; WORDS = WORDS || []; }
   } else {
-    const [groups, sents, seed] = await Promise.all([
+    const [groups, sents, words, seed] = await Promise.all([
       fetch('data.json', {cache:'no-store'}).then(r => r.json()),
       fetch('sentences.json', {cache:'no-store'}).then(r => r.json()).catch(() => []),
+      fetch('words.json', {cache:'no-store'}).then(r => r.json()).catch(() => []),
       fetch('seed.json', {cache:'no-store'}).then(r => r.json()).catch(() => null)
     ]);
     SENTS = sents || [];
+    WORDS = words || [];
     let saved = readSavedLocal();
     // 首次访问：用内置种子数据填满，之后以本地记录为准
     if (!Object.keys(saved).length && seed && seed.saved && Object.keys(seed.saved).length) {
@@ -911,15 +987,56 @@ async function loadSents(){
 
 function applySec(){
   document.body.dataset.sec = SEC;
+  $('#viewPick').style.display = 'none';
+  $('#viewNote').style.display = 'none';
+  $('#viewSents').style.display = 'none';
+  $('#viewWords').style.display = 'none';
   if (SEC === 'sents') {
-    $('#viewPick').style.display = 'none';
-    $('#viewNote').style.display = 'none';
     $('#viewSents').style.display = '';
     renderSents();
+  } else if (SEC === 'vocab') {
+    $('#viewWords').style.display = '';
+    renderWords();
   } else {
-    $('#viewSents').style.display = 'none';
+    $('#viewPick').style.display = '';
     render();
   }
+}
+
+function renderWords(){
+  const q = query.toLowerCase();
+  const label = {root:'词根', similar:'形近', hyphen:'连字符'};
+  let html = '';
+  WORDS.forEach(g => {
+    if (q) {
+      const hay = (g.title + ' ' + (g.sub || '') + ' ' + (g.note || '') + ' ' +
+        (g.items || []).map(x => x.word + ' ' + x.zh + ' ' + (x.breakdown || '')).join(' ')).toLowerCase();
+      if (!hay.includes(q)) return;
+    }
+    const open = openWords.has(g.id) ? 'open' : '';
+    html += `<div class="wsec ${open}" data-id="${esc(g.id)}">
+      <div class="whead">
+        <span class="wtype ${esc(g.type)}">${label[g.type] || ''}</span>
+        <span class="wtitle">${esc(g.title)}</span>
+        ${g.sub ? `<span class="wsub">${esc(g.sub)}</span>` : ''}
+        <span class="wcount">${(g.items || []).length} 词</span>
+        <span class="warrow">▶</span>
+      </div>
+      ${g.note ? `<div class="wnote">${esc(g.note)}</div>` : ''}
+      <div class="wbody">
+        ${(g.items || []).map(it => `<div class="witem">
+          <div class="wline">
+            <span class="wword">${esc(it.word)}</span>
+            <span class="wpos">${esc(it.pos || '')}</span>
+            <span class="wzh">${esc(it.zh || '')}</span>
+          </div>
+          ${it.breakdown ? `<div class="wbreak">${esc(it.breakdown)}</div>` : ''}
+          ${it.eg ? `<div class="weg">${esc(it.eg)}</div>` : ''}
+        </div>`).join('')}
+      </div>
+    </div>`;
+  });
+  $('#viewWords').innerHTML = html || '<div class="empty">还没有单词归纳</div>';
 }
 
 function renderSents(){
@@ -1208,7 +1325,8 @@ document.querySelectorAll('.sectab').forEach(b => b.addEventListener('click', ()
   document.querySelectorAll('.sectab').forEach(x=>x.classList.remove('on'));
   b.classList.add('on');
   SEC = b.dataset.sec;
-  const st = $('#sectabs'); if (st) st.dataset.i = SEC === 'sents' ? '1' : '0';
+  const st = $('#sectabs');
+  if (st) st.dataset.i = SEC === 'sents' ? '1' : (SEC === 'vocab' ? '2' : '0');
   applySec();
 }));
 
@@ -1219,6 +1337,15 @@ $('#viewSents').addEventListener('click', e => {
   card.classList.toggle('open');
   const id = card.dataset.id;
   if (card.classList.contains('open')) openSents.add(id); else openSents.delete(id);
+});
+
+$('#viewWords').addEventListener('click', e => {
+  const head = e.target.closest('.whead');
+  if (!head) return;
+  const card = head.parentElement;
+  card.classList.toggle('open');
+  const id = card.dataset.id;
+  if (card.classList.contains('open')) openWords.add(id); else openWords.delete(id);
 });
 
 $('#viewPick').addEventListener('click', e => {
