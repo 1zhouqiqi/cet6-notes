@@ -3841,5 +3841,422 @@
         "pos": "adv."
       }
     ]
+  },
+  {
+    "key": "39",
+    "title": "阻止・抑制",
+    "items": [
+      {
+        "id": "AT1",
+        "en": "restrain",
+        "zh": "抑制、克制",
+        "pos": "v.",
+        "tag": "稳",
+        "brief": "本义“用绳子拉住”，对象是情绪、冲动、行为，不是“禁止”",
+        "obj": "restrain one's anger 抑制怒火 / restrain oneself 克制自己 / restrain sb from doing 阻止某人做",
+        "egs": [
+          "She could hardly restrain her excitement.",
+          "The government tried to restrain public spending.",
+          "He restrained himself from saying anything rude."
+        ],
+        "detail": "本义“拉住”，强调“已经起来的东西不让它越界”。对象是情绪、冲动、开支。名词 restraint（克制）：show restraint 保持克制。别当“禁止”用。"
+      },
+      {
+        "id": "AT2",
+        "en": "curb",
+        "zh": "遏制",
+        "pos": "v.",
+        "tag": "稳",
+        "brief": "经济语境最高频，本义“马缰”，画面是勒住已经跑起来的东西",
+        "obj": "curb inflation 抑制通胀 / curb spending 控制开支 / curb emissions 控制排放 / curb crime 遏制犯罪",
+        "egs": [
+          "The government has taken measures to curb inflation.",
+          "New rules aim to curb excessive spending on luxury goods.",
+          "China is working hard to curb carbon emissions."
+        ],
+        "detail": "只用于“过度的、需要压住的东西”：通胀、开支、排放、犯罪、消费。不能用于正常发展。是六级经济类翻译的首选。"
+      },
+      {
+        "id": "AT3",
+        "en": "check",
+        "zh": "抑制、制止",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "书面语，比 curb 更正式，多用于“遏制蔓延”",
+        "obj": "check the spread of disease 遏制疾病蔓延 / check inflation 抑制通胀",
+        "egs": [
+          "Doctors are trying to check the spread of the virus.",
+          "Strong measures were taken to check inflation.",
+          "Nothing could check the advance of the army."
+        ],
+        "detail": "书面词，新闻里常见。强调“拦住不让它继续发展”。与 contain 搭配接近，但 check 更强调“主动制止”。"
+      },
+      {
+        "id": "AT4",
+        "en": "contain",
+        "zh": "遏制、控制住（范围）",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "本义“装进容器”，强调限制在范围内不外溢",
+        "obj": "contain the spread 遏制蔓延 / contain the crisis 控制危机 / contain inflation 控制通胀",
+        "egs": [
+          "The fire was contained within two hours.",
+          "The government acted quickly to contain the crisis.",
+          "Efforts to contain the disease have succeeded."
+        ],
+        "detail": "强调“限制在容器内”，用于蔓延、危机、疫情。名词 containment 就是国际关系里的“遏制政策”。"
+      },
+      {
+        "id": "AT5",
+        "en": "suppress",
+        "zh": "镇压、压制",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "带权力或暴力色彩，力度最强，对象是反抗、消息、情绪",
+        "obj": "suppress a revolt 镇压叛乱 / suppress the news 封锁消息 / suppress a smile 忍住笑",
+        "egs": [
+          "The uprising was quickly suppressed.",
+          "The company tried to suppress the bad news.",
+          "She suppressed a smile and nodded."
+        ],
+        "detail": "力度最强，带权力色彩。只配：revolt 叛乱、protest 抗议、information 消息、emotion 情绪。写“抑制通胀”用它会显得过重，该用 curb。"
+      },
+      {
+        "id": "AT6",
+        "en": "deter",
+        "zh": "威慑、阻止",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "靠“吓住”来阻止，不是靠物理阻挡",
+        "obj": "deter crime 震慑犯罪 / deter investors 吓退投资者 / deter sb from doing 使某人不敢做",
+        "egs": [
+          "Strict laws help deter crime.",
+          "High prices deter many young people from buying homes.",
+          "The punishment is meant to deter others from doing the same."
+        ],
+        "detail": "靠“威慑”起作用。结构 deter sb from doing（使某人不敢做）。写“严厉打击犯罪”用 crack down on，写“震慑犯罪”才用 deter。"
+      },
+      {
+        "id": "AT7",
+        "en": "prevent",
+        "zh": "阻止（发生）",
+        "pos": "v.",
+        "tag": "稳",
+        "brief": "最通用的“阻止”，强调不让某事发生",
+        "obj": "prevent sb from doing 阻止某人做 / prevent the spread 阻止蔓延 / prevent accidents 防止事故",
+        "egs": [
+          "Nothing can prevent him from going.",
+          "Measures were taken to prevent the spread of the disease.",
+          "Careful planning prevents many problems."
+        ],
+        "detail": "最通用、最安全。固定搭配 prevent sb from doing，from 可省略但最好保留。与 hinder（只是变慢）不同，prevent 是“彻底不让发生”。"
+      },
+      {
+        "id": "AT8",
+        "en": "prohibit",
+        "zh": "禁止",
+        "pos": "v.",
+        "tag": "稳",
+        "brief": "法律、规定的“明令禁止”，正式",
+        "obj": "prohibit smoking 禁止吸烟 / be prohibited by law 法律禁止 / prohibit sb from doing 禁止某人做",
+        "egs": [
+          "Smoking is strictly prohibited in public buildings.",
+          "The law prohibits the sale of tobacco to minors.",
+          "Parking is prohibited on this street."
+        ],
+        "detail": "法律、规章层面的禁止，比 ban 更正式。常用被动 be prohibited。结构 prohibit sb from doing。名词 prohibition。"
+      },
+      {
+        "id": "AT9",
+        "en": "ban",
+        "zh": "明令禁止",
+        "pos": "v./n.",
+        "tag": "稳",
+        "brief": "权威机构下令禁止，比 prohibit 更常用于新闻",
+        "obj": "ban imports 禁止进口 / ban plastic bags 禁用塑料袋 / a ban on smoking 禁烟令",
+        "egs": [
+          "The city has banned plastic bags in supermarkets.",
+          "The government imposed a ban on tobacco advertising.",
+          "Several countries have banned the use of this chemical."
+        ],
+        "detail": "强调“官方下令”。作名词时用 a ban on sth（对……的禁令）。新闻高频，写“禁止使用/进口”用它最自然。"
+      },
+      {
+        "id": "AT10",
+        "en": "hold back",
+        "zh": "拖住、抑制",
+        "pos": "phr.",
+        "tag": "稳",
+        "brief": "短语动词，让某物停在原地或让它慢下来",
+        "obj": "hold back growth 拖累增长 / hold back tears 忍住眼泪 / hold sb back 阻碍某人",
+        "egs": [
+          "High costs are holding back the development of the industry.",
+          "She could not hold back her tears.",
+          "Lack of confidence held him back from trying."
+        ],
+        "detail": "既可指“拖住发展”，也可指“忍住情绪”。口语到书面都通用，但力度不如 prevent，只表示“拖住、让慢下来”。"
+      },
+      {
+        "id": "AT11",
+        "en": "rein in",
+        "zh": "控制、勒住",
+        "pos": "phr.",
+        "tag": "亮点",
+        "brief": "本义“拉缰绳”，比 curb 更有画面感，多用于开支、通胀、行为",
+        "obj": "rein in spending 控制开支 / rein in inflation 控住通胀 / rein in the banks 约束银行",
+        "egs": [
+          "The government is trying to rein in public spending.",
+          "New regulations aim to rein in the banks.",
+          "He finally managed to rein in his temper."
+        ],
+        "detail": "形象词，画面是“勒住缰绳”。比 curb 更生动，适合写政策类句子。同义表达 put a brake on。"
+      },
+      {
+        "id": "AT12",
+        "en": "keep ... in check",
+        "zh": "把……控制住",
+        "pos": "phr.",
+        "tag": "亮点",
+        "brief": "强调“保持在可控范围内”，不失控",
+        "obj": "keep inflation in check 把通胀控制在可控范围 / keep prices in check 稳住物价 / keep one's temper in check 压住脾气",
+        "egs": [
+          "The central bank is trying to keep inflation in check.",
+          "Measures were taken to keep house prices in check.",
+          "He struggled to keep his anger in check."
+        ],
+        "detail": "强调“保持不失控”，比 contain 更有“持续看住”的意味。写作中用一次很出彩，尤其适合经济类结论句。"
+      },
+      {
+        "id": "AT13",
+        "en": "crack down on",
+        "zh": "严厉打击",
+        "pos": "phr.",
+        "tag": "亮点",
+        "brief": "对违法行为采取强硬行动，新闻高频",
+        "obj": "crack down on crime 打击犯罪 / crack down on corruption 打击腐败 / crack down on smuggling 打击走私",
+        "egs": [
+          "The police are cracking down on drunk driving.",
+          "The government has launched a campaign to crack down on corruption.",
+          "Authorities cracked down on illegal parking in the area."
+        ],
+        "detail": "强调“采取强硬行动”，比 prevent 更有力度。只用于违法行为，不用于“限制发展”。名词 crackdown on sth。"
+      },
+      {
+        "id": "AT14",
+        "en": "stamp out",
+        "zh": "根除、彻底消灭",
+        "pos": "phr.",
+        "tag": "加分",
+        "brief": "力度最强，强调“彻底消灭、一个不留”",
+        "obj": "stamp out corruption 根除腐败 / stamp out poverty 消除贫困 / stamp out a disease 消灭疾病",
+        "egs": [
+          "The government is determined to stamp out corruption.",
+          "It will take years to stamp out this disease.",
+          "They vowed to stamp out illegal logging."
+        ],
+        "detail": "力度最强，强调“彻底”。比 eliminate 更有画面感（原义“用脚踩灭”）。同义 eradicate（更书面）。"
+      }
+    ]
+  },
+  {
+    "key": "40",
+    "title": "限制・阻碍",
+    "items": [
+      {
+        "id": "AU1",
+        "en": "limit",
+        "zh": "限制",
+        "pos": "v./n.",
+        "tag": "稳",
+        "brief": "设上限，针对数量、范围、程度",
+        "obj": "limit imports 限制进口 / limit growth 限制增长 / limit access 限制准入 / speed limit 限速",
+        "egs": [
+          "The government limited imports of foreign cars.",
+          "We should limit the time children spend on screens.",
+          "There is a limit to what we can do."
+        ],
+        "detail": "最常见的“限制”，针对数量与范围。作名词用 a limit to sth。不强调“压制”，只是“不能超过”。"
+      },
+      {
+        "id": "AU2",
+        "en": "restrict",
+        "zh": "限制（权限、自由、使用）",
+        "pos": "v.",
+        "tag": "稳",
+        "brief": "通过规定限制，比 limit 更强调“约束行为”",
+        "obj": "restrict access 限制访问 / restrict freedom 限制自由 / restrict the use of 限制使用",
+        "egs": [
+          "Access to the building is restricted to staff.",
+          "The new law restricts the use of plastic bags.",
+          "Some countries restrict the export of technology."
+        ],
+        "detail": "强调“通过规定约束”，配 access、freedom、use、export。被动 be restricted to（只限于）是高频结构。名词 restriction。"
+      },
+      {
+        "id": "AU3",
+        "en": "constrain",
+        "zh": "制约、约束",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "书面词，强调“受条件束缚”，多用于发展、增长",
+        "obj": "constrain development 制约发展 / constrain growth 抑制增长 / be constrained by 受……制约",
+        "egs": [
+          "Limited funding constrains the development of rural schools.",
+          "Economic growth is constrained by a lack of resources.",
+          "We are constrained by time and budget."
+        ],
+        "detail": "书面词，强调“受客观条件束缚”。名词 constraint（制约因素）：constraints on development。写“制约因素”必用它。"
+      },
+      {
+        "id": "AU4",
+        "en": "hinder",
+        "zh": "阻碍",
+        "pos": "v.",
+        "tag": "稳",
+        "brief": "让某事变慢、变难，不是完全阻止",
+        "obj": "hinder progress 阻碍进步 / hinder development 阻碍发展 / hinder sb from doing 妨碍某人做",
+        "egs": [
+          "Bad weather hindered the rescue work.",
+          "Heavy traffic hindered our progress.",
+          "Lack of money hindered the project from the start."
+        ],
+        "detail": "只是“让变慢、变难”，不是“彻底阻止”。写“完全阻止”要用 prevent。名词 hindrance。"
+      },
+      {
+        "id": "AU5",
+        "en": "impede",
+        "zh": "妨碍、阻碍",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "比 hinder 更书面，多用于进程、增长",
+        "obj": "impede economic growth 阻碍经济增长 / impede progress 妨碍进展 / impede traffic 阻碍交通",
+        "egs": [
+          "Bureaucracy impedes economic growth.",
+          "Heavy snow impeded traffic in the north.",
+          "Nothing should impede the peace process."
+        ],
+        "detail": "比 hinder 更书面、更正式，常见于政经文本。名词 impediment（障碍）。与 hinder 基本可换，但更正式。"
+      },
+      {
+        "id": "AU6",
+        "en": "hamper",
+        "zh": "妨碍",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "妨碍“努力、行动、救援”，比 impede 更强调“碍手碍脚”",
+        "obj": "hamper efforts 妨碍努力 / hamper recovery 拖累复苏 / hamper rescue work 妨碍救援",
+        "egs": [
+          "Heavy rain hampered the rescue efforts.",
+          "The dispute has hampered economic recovery.",
+          "Red tape hampers small businesses."
+        ],
+        "detail": "强调“碍手碍脚、施展不开”，多配 efforts、recovery、rescue。新闻里写“妨碍救援”几乎固定用 hamper。"
+      },
+      {
+        "id": "AU7",
+        "en": "obstruct",
+        "zh": "阻塞、阻挠",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "物理上“堵住”，或抽象上“阻挠（正义、调查）”",
+        "obj": "obstruct traffic 阻塞交通 / obstruct justice 妨碍司法 / obstruct the investigation 阻挠调查",
+        "egs": [
+          "A fallen tree obstructed the road.",
+          "He was accused of obstructing justice.",
+          "The crowd obstructed the entrance."
+        ],
+        "detail": "两层含义：物理阻塞（交通、通道），法律层面的“妨碍”（obstruct justice 妨碍司法公正）。"
+      },
+      {
+        "id": "AU8",
+        "en": "block",
+        "zh": "挡住、封锁",
+        "pos": "v.",
+        "tag": "稳",
+        "brief": "最通用，物理或抽象都能用，语气直接",
+        "obj": "block the road 堵路 / block a proposal 否决提案 / block access 封锁访问 / block imports 阻止进口",
+        "egs": [
+          "A truck blocked the narrow street.",
+          "The Senate blocked the new law.",
+          "The website was blocked in some regions."
+        ],
+        "detail": "最通用，物理与抽象都能用。写“否决提案”也用 block。口语感强，正式文本可换 obstruct / prevent。"
+      },
+      {
+        "id": "AU9",
+        "en": "stifle",
+        "zh": "扼杀、压制（活力）",
+        "pos": "v.",
+        "tag": "亮点",
+        "brief": "本义“让无法呼吸”，强调窒息感，配创新、竞争、增长",
+        "obj": "stifle innovation 扼杀创新 / stifle competition 压制竞争 / stifle growth 抑制增长 / stifle creativity 压抑创造力",
+        "egs": [
+          "Too much regulation can stifle innovation.",
+          "Monopolies stifle competition.",
+          "The rigid system stifled creativity."
+        ],
+        "detail": "本义“使窒息”，强调让活力无法生长。配 innovation、creativity、competition。比 suppress 更强调“扼杀在摇篮里”。"
+      },
+      {
+        "id": "AU10",
+        "en": "throttle",
+        "zh": "抑制、限制（增长、流量）",
+        "pos": "v.",
+        "tag": "亮点",
+        "brief": "本义“掐住喉咙”，形象感强，多用于增长与网络",
+        "obj": "throttle growth 抑制增长 / throttle the internet 限制网速 / throttle investment 限制投资",
+        "egs": [
+          "High taxes have throttled economic growth.",
+          "Some providers throttle internet speed during peak hours.",
+          "Over-regulation throttles small businesses."
+        ],
+        "detail": "本义“掐喉咙”，画面是“越收越紧”。科技与经济文本高频（限速、限流）。比 curb 更有压迫感。"
+      },
+      {
+        "id": "AU11",
+        "en": "dampen",
+        "zh": "抑制、打击（需求、热情）",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "本义“弄湿”，引申为“泼冷水、使减弱”",
+        "obj": "dampen demand 抑制需求 / dampen enthusiasm 打击热情 / dampen expectations 降低预期",
+        "egs": [
+          "Higher prices have dampened consumer demand.",
+          "The bad news dampened everyone's enthusiasm.",
+          "The measures dampened speculation in the housing market."
+        ],
+        "detail": "本义“浇水”，引申为“泼冷水”。多配 demand、enthusiasm、expectations。也可写 damp（英式更常见）。"
+      },
+      {
+        "id": "AU12",
+        "en": "temper",
+        "zh": "缓和、使减弱",
+        "pos": "v.",
+        "tag": "亮点",
+        "brief": "让过强的东西“降点温”，比 curb 温和",
+        "obj": "temper inflation 缓和通胀 / temper expectations 降低预期 / temper one's criticism 缓和批评",
+        "egs": [
+          "The central bank hopes to temper inflation without hurting growth.",
+          "He learned to temper his language in public.",
+          "The good news tempered our disappointment."
+        ],
+        "detail": "强调“降温、使之温和”，不是强硬压制。写“既控制又不伤经济”这类平衡句很好用。"
+      },
+      {
+        "id": "AU13",
+        "en": "discourage",
+        "zh": "劝阻、使不敢",
+        "pos": "v.",
+        "tag": "稳",
+        "brief": "力度最弱，靠“不鼓励”起作用",
+        "obj": "discourage investment 抑制投资 / discourage sb from doing 劝阻某人做 / discourage smoking 抑制吸烟",
+        "egs": [
+          "High taxes discourage foreign investment.",
+          "We should discourage young people from smoking.",
+          "The rain did not discourage the visitors."
+        ],
+        "detail": "力度最弱，靠“不鼓励、让人打消念头”。结构 discourage sb from doing。反义 encourage。"
+      }
+    ]
   }
 ]
