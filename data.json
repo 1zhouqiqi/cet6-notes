@@ -4258,5 +4258,398 @@
         "detail": "力度最弱，靠“不鼓励、让人打消念头”。结构 discourage sb from doing。反义 encourage。"
       }
     ]
+  },
+  {
+    "key": "41",
+    "title": "释放",
+    "items": [
+      {
+        "id": "AV1",
+        "en": "release",
+        "zh": "释放、发布",
+        "pos": "v.",
+        "tag": "稳",
+        "brief": "最通用的“释放”，宾语极广：人、能量、压力、消息、影片",
+        "obj": "release sb from prison 释放某人 / release energy 释放能量 / release pressure 释放压力 / release a report 发布报告",
+        "egs": [
+          "The prisoner was released after ten years.",
+          "Exercise helps release tension and stress.",
+          "The company released its annual report yesterday."
+        ],
+        "detail": "最万能的“释放”。既能指放人，也能指释放能量、压力，还能指“发布”（影片、报告、数据）。名词形式同为 release。"
+      },
+      {
+        "id": "AV2",
+        "en": "unleash",
+        "zh": "释放（强大力量）",
+        "pos": "v.",
+        "tag": "亮点",
+        "brief": "比 release 更有爆发感，像“解开皮带放猛兽”",
+        "obj": "unleash potential 释放潜能 / unleash a wave of 引发一波 / unleash chaos 造成混乱",
+        "egs": [
+          "The reform unleashed the creativity of the people.",
+          "New technology has unleashed a wave of innovation.",
+          "The decision unleashed a storm of criticism."
+        ],
+        "detail": "本义“解开皮带让狗冲出去”，含爆发、失控的意味，比 release 力量大得多。写“释放潜能、引发一波……”非常出彩。"
+      },
+      {
+        "id": "AV3",
+        "en": "let out",
+        "zh": "放出（声音、气）",
+        "pos": "phr.",
+        "tag": "稳",
+        "brief": "口语化，多用于声音、气息、房间",
+        "obj": "let out a cry 喊了一声 / let out a sigh 叹了口气 / let the air out 放气",
+        "egs": [
+          "She let out a cry of surprise.",
+          "He let out a long sigh.",
+          "Someone let the air out of the tires."
+        ],
+        "detail": "口语感强，具体动作。let out a cry / a sigh / a scream 是固定说法。抽象概念别用它，换 release。"
+      },
+      {
+        "id": "AV4",
+        "en": "set free",
+        "zh": "释放、使自由",
+        "pos": "phr.",
+        "tag": "稳",
+        "brief": "从束缚中放出来，人或动物",
+        "obj": "set sb free 释放某人 / set the birds free 放生",
+        "egs": [
+          "The government set the political prisoners free.",
+          "They set the captured birds free.",
+          "The judge set him free after the trial."
+        ],
+        "detail": "强调“从束缚中放出来”，对象是人或动物。也可说 set loose。抽象概念用 release。"
+      },
+      {
+        "id": "AV5",
+        "en": "discharge",
+        "zh": "排放、释放",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "专业词：排放废水废气、病人出院、解雇、履行职务",
+        "obj": "discharge waste water 排放废水 / be discharged from hospital 出院 / discharge one's duties 履行职责",
+        "egs": [
+          "The factory was fined for discharging waste water into the river.",
+          "He was discharged from hospital last week.",
+          "The soldier was discharged from the army."
+        ],
+        "detail": "一个词四个义项：排放（废水废气）、出院、解雇、履行职责。技术文本用“排放”，医疗文本用“出院”，看语境。"
+      },
+      {
+        "id": "AV6",
+        "en": "emit",
+        "zh": "发出（光、热、气、声）",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "物理层面释放，不带感情色彩",
+        "obj": "emit light 发光 / emit carbon dioxide 排放二氧化碳 / emit a sound 发出声音",
+        "egs": [
+          "The lamp emits a soft light.",
+          "Cars emit large amounts of carbon dioxide.",
+          "The device emits a warning sound."
+        ],
+        "detail": "只用于物理释放：光、热、声、气体、辐射。写环保话题“排放二氧化碳”几乎固定用 emit。名词 emission。"
+      },
+      {
+        "id": "AV7",
+        "en": "vent",
+        "zh": "发泄（情绪）",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "给情绪找个出口，常配 anger / frustration",
+        "obj": "vent one's anger 发泄怒火 / vent one's frustration 发泄不满",
+        "egs": [
+          "He vented his anger on his colleagues.",
+          "She needed someone to vent her frustration to.",
+          "Sports help young people vent their energy."
+        ],
+        "detail": "强调“给情绪找出口”。固定搭配 vent one's anger / frustration on sb（向某人发泄）。口语也说 let off steam。"
+      },
+      {
+        "id": "AV8",
+        "en": "unblock",
+        "zh": "解除阻塞、打通",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "字面“把堵的弄通”，也可指解除账户冻结",
+        "obj": "unblock a road 疏通道路 / unblock an account 解冻账户 / unblock negotiations 打破谈判僵局",
+        "egs": [
+          "Workers unblocked the drain after the storm.",
+          "The bank refused to unblock his account.",
+          "Both sides agreed to unblock the negotiations."
+        ],
+        "detail": "字面“把堵的弄通”，也可用于账户冻结、谈判僵局。反义 block。比 remove 更具体。"
+      }
+    ]
+  },
+  {
+    "key": "42",
+    "title": "解放",
+    "items": [
+      {
+        "id": "AW1",
+        "en": "liberate",
+        "zh": "解放",
+        "pos": "v.",
+        "tag": "稳",
+        "brief": "政治、社会层面：解放人民、地区、妇女",
+        "obj": "liberate the city 解放城市 / liberate people from poverty 使人民摆脱贫困 / liberate women 解放妇女",
+        "egs": [
+          "The city was liberated in 1945.",
+          "Education liberates people from ignorance.",
+          "The movement aimed to liberate women from traditional roles."
+        ],
+        "detail": "政治与社会层面的“解放”，带正面、进步的意味。名词 liberation（解放）：the liberation of the city。"
+      },
+      {
+        "id": "AW2",
+        "en": "emancipate",
+        "zh": "解放（书面）",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "法律、社会制度层面，多用于奴隶、妇女",
+        "obj": "emancipate slaves 解放奴隶 / emancipate women 解放妇女",
+        "egs": [
+          "The law emancipated all slaves in the country.",
+          "She fought to emancipate women from social prejudice.",
+          "Technology has emancipated people from heavy housework."
+        ],
+        "detail": "比 liberate 更书面、更法律化，常配 slaves、women。名词 emancipation。六级翻译里写“妇女解放”用它最准。"
+      },
+      {
+        "id": "AW3",
+        "en": "emancipation",
+        "zh": "解放（运动）",
+        "pos": "n.",
+        "tag": "亮点",
+        "brief": "名词，指“解放运动”这一历史进程",
+        "obj": "the emancipation of women 妇女解放 / the emancipation of slaves 奴隶解放",
+        "egs": [
+          "The emancipation of women is a long process.",
+          "He wrote about the emancipation of the working class.",
+          "Education is a key step toward emancipation."
+        ],
+        "detail": "名词形式，指“解放运动”本身。与 liberation 基本同义，但 emancipation 更强调“从法律、制度束缚中解脱”。"
+      },
+      {
+        "id": "AW4",
+        "en": "free ... from",
+        "zh": "使摆脱",
+        "pos": "phr.",
+        "tag": "稳",
+        "brief": "结构 free A from B，把 A 从 B 中解脱出来",
+        "obj": "free people from poverty 使人民摆脱贫困 / free sb from fear 使某人免于恐惧 / free up 腾出",
+        "egs": [
+          "Education can free people from poverty.",
+          "The new machine freed workers from heavy labor.",
+          "We need to free up more time for reading."
+        ],
+        "detail": "结构是 free A from B（把 A 从 B 中解脱）。另有 free up（腾出时间、资源），意思不同，别混。"
+      },
+      {
+        "id": "AW5",
+        "en": "deliver",
+        "zh": "解救、使脱离",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "书面，deliver sb from danger 把某人从危险中救出",
+        "obj": "deliver sb from danger 解救某人 / deliver sb from evil 使某人免于灾祸",
+        "egs": [
+          "They prayed to be delivered from danger.",
+          "The new policy delivered thousands from poverty.",
+          "He was delivered from a difficult situation."
+        ],
+        "detail": "书面用法，结构 deliver sb from sth（把某人从……中救出）。另有“交付、发表（演讲）”常用义，看语境。"
+      }
+    ]
+  },
+  {
+    "key": "43",
+    "title": "解除・废除",
+    "items": [
+      {
+        "id": "AX1",
+        "en": "lift",
+        "zh": "解除（禁令、限制）",
+        "pos": "v.",
+        "tag": "稳",
+        "brief": "“解除”最标准的译法，只配禁令、制裁、限制、宵禁",
+        "obj": "lift a ban 解除禁令 / lift sanctions 解除制裁 / lift restrictions 解除限制 / lift the curfew 解除宵禁",
+        "egs": [
+          "The government lifted the ban on foreign films.",
+          "Sanctions were lifted after the agreement.",
+          "The curfew was lifted last month."
+        ],
+        "detail": "“解除”的首选。只配：ban 禁令、sanctions 制裁、restrictions 限制、curfew 宵禁、state of emergency 紧急状态。不能配合同（用 terminate）。"
+      },
+      {
+        "id": "AX2",
+        "en": "remove",
+        "zh": "取消、消除（限制、障碍）",
+        "pos": "v.",
+        "tag": "稳",
+        "brief": "最通用的“去掉”，既可具体也可抽象",
+        "obj": "remove restrictions 取消限制 / remove barriers 消除障碍 / remove doubts 消除疑虑",
+        "egs": [
+          "The government removed restrictions on imports.",
+          "We must remove the barriers to equal education.",
+          "His explanation removed all my doubts."
+        ],
+        "detail": "最通用，具体（搬走）与抽象（取消限制、消除疑虑）都能用。比 lift 范围广，但不如 lift 精准。"
+      },
+      {
+        "id": "AX3",
+        "en": "ease",
+        "zh": "放宽、缓和",
+        "pos": "v.",
+        "tag": "亮点",
+        "brief": "让限制变松、让紧张缓和，温和而非彻底取消",
+        "obj": "ease restrictions 放宽限制 / ease tension 缓和紧张局势 / ease the burden 减轻负担",
+        "egs": [
+          "The city eased restrictions on foreign investment.",
+          "Both sides took steps to ease tension.",
+          "The new policy aims to ease the burden on small businesses."
+        ],
+        "detail": "强调“放松、缓和”，不是彻底取消。配 restrictions、tension、burden、pressure。写“逐步放宽”很贴。"
+      },
+      {
+        "id": "AX4",
+        "en": "relax",
+        "zh": "放宽（规定、管控）",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "把规定变松，配 rules / controls / policies",
+        "obj": "relax the rules 放宽规定 / relax controls 放松管控 / relax visa policies 放宽签证政策",
+        "egs": [
+          "The school relaxed its dress code.",
+          "China has relaxed its visa policy for tourists.",
+          "Do not relax your guard against fraud."
+        ],
+        "detail": "针对“规定、管控”的放宽，比 ease 更具体。常配 rules、controls、policies、standards。另有“放松（身体）”义。"
+      },
+      {
+        "id": "AX5",
+        "en": "scrap",
+        "zh": "废除、取消（计划、费用）",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "口语偏强，把不要的东西直接扔掉",
+        "obj": "scrap the plan 取消计划 / scrap tuition fees 取消学费 / scrap the rule 废除规定",
+        "egs": [
+          "The government scrapped the controversial plan.",
+          "Several countries have scrapped tuition fees.",
+          "They decided to scrap the old system."
+        ],
+        "detail": "口语感强，含“当废品扔掉”的意味。常用于取消计划、费用、旧制度。比 abolish 随意，比 cancel 彻底。"
+      },
+      {
+        "id": "AX6",
+        "en": "abolish",
+        "zh": "废除（制度、法律、习俗）",
+        "pos": "v.",
+        "tag": "稳",
+        "brief": "彻底废除一项制度，语气庄重",
+        "obj": "abolish slavery 废除奴隶制 / abolish the death penalty 废除死刑 / abolish homework 取消作业",
+        "egs": [
+          "Slavery was abolished in the 19th century.",
+          "Many countries have abolished the death penalty.",
+          "Some people argue that homework should be abolished."
+        ],
+        "detail": "彻底废除“制度性”的东西：奴隶制、死刑、考试制度。语气庄重，名词 abolition。不用于取消一次会议。"
+      },
+      {
+        "id": "AX7",
+        "en": "repeal",
+        "zh": "废除（法律）",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "只能配“法律、法案、条款”",
+        "obj": "repeal a law 废除法律 / repeal the act 废除法案",
+        "egs": [
+          "Parliament voted to repeal the old law.",
+          "The controversial act was finally repealed.",
+          "They are campaigning to repeal the tax."
+        ],
+        "detail": "专用于法律条文，范围比 abolish 窄。法律文本高频，写“废除某项法律”只能用 repeal。"
+      },
+      {
+        "id": "AX8",
+        "en": "revoke",
+        "zh": "撤销（许可、执照、权利）",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "官方收回已发的东西，不是废除制度",
+        "obj": "revoke a license 吊销执照 / revoke a visa 撤销签证 / revoke one's rights 剥夺权利",
+        "egs": [
+          "His driving license was revoked after the accident.",
+          "The government revoked the company's operating permit.",
+          "The court revoked the earlier decision."
+        ],
+        "detail": "“官方收回”性质：执照、签证、许可、判决。与 abolish（废制度）、lift（解禁令）分工明确。"
+      },
+      {
+        "id": "AX9",
+        "en": "dissolve",
+        "zh": "解散（议会、组织）",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "正式解散一个机构，也可指“溶解”",
+        "obj": "dissolve parliament 解散议会 / dissolve the organization 解散组织",
+        "egs": [
+          "The president dissolved parliament and called an election.",
+          "The company was dissolved last year.",
+          "Sugar dissolves quickly in hot water."
+        ],
+        "detail": "用于议会、公司等正式机构，另有“溶解”的化学义。写“解散议会”是固定搭配。"
+      },
+      {
+        "id": "AX10",
+        "en": "disband",
+        "zh": "解散（团体、军队）",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "指团体成员各奔东西，与 dissolve 的“机构注销”不同",
+        "obj": "disband the army 解散军队 / disband the team 解散团队",
+        "egs": [
+          "The club disbanded after ten years.",
+          "The government ordered the militia to disband.",
+          "The band disbanded in 2010."
+        ],
+        "detail": "强调“成员散伙”，用于乐队、社团、军队。与 dissolve（机构法人注销）不同，别混。"
+      },
+      {
+        "id": "AX11",
+        "en": "terminate",
+        "zh": "终止（合同、协议）",
+        "pos": "v.",
+        "tag": "加分",
+        "brief": "正式终止一项合约关系，法律与商务高频",
+        "obj": "terminate a contract 终止合同 / terminate the agreement 终止协议 / terminate employment 解除雇佣关系",
+        "egs": [
+          "Either party may terminate the contract with 30 days' notice.",
+          "The company terminated the agreement last month.",
+          "His employment was terminated without explanation."
+        ],
+        "detail": "专用于合同、协议、雇佣关系。写“解除合同”必须用它，用 lift 是错的。名词 termination。"
+      },
+      {
+        "id": "AX12",
+        "en": "relieve",
+        "zh": "解除（职务）、减轻",
+        "pos": "v.",
+        "tag": "亮点",
+        "brief": "两个义项：减轻（痛苦负担）+ 解除（职务）",
+        "obj": "relieve pain 缓解疼痛 / relieve the burden 减轻负担 / relieve sb of duty 解除某人职务",
+        "egs": [
+          "The medicine relieved his pain quickly.",
+          "The new policy relieved the burden on farmers.",
+          "The officer was relieved of his duties."
+        ],
+        "detail": "两个高频义项：① 减轻（痛苦、负担、压力）；② 解除职务（relieve sb of duty）。被动 be relieved 还可表示“感到宽慰”。"
+      }
+    ]
   }
 ]
