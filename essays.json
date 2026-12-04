@@ -1,0 +1,55 @@
+[
+  {
+    "id": "2025-12-1",
+    "year": "2025 年 12 月",
+    "set": "第一套",
+    "topic": "中国梦与青年自我价值",
+    "words": 199,
+    "prompt": "While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth.",
+    "require": "以此句开头（照抄）·150–200 词·可评论、举例或用个人经历",
+    "essay": [
+      "\"While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth.\" This statement captures a reality I see around me every day.",
+      "First, the country's development has created vast space for personal growth. In emerging fields such as artificial intelligence, new energy and aerospace, countless positions have opened up for the young. Second, education is now more accessible than ever, allowing students from small towns to compete on an equal footing.",
+      "Take my cousin as an example. Born in a county town, she studied hard and entered a university in Shanghai. After graduation, she joined a company specializing in clean energy and now leads a small team. She often says that without the opportunities brought by national progress, her dream would have remained a dream.",
+      "Of course, opportunities favor those who are prepared. The Chinese Dream is not a free gift; it demands effort, perseverance and a sense of responsibility. Only by improving ourselves can we turn these opportunities into real achievements.",
+      "In short, the Chinese Dream and personal self-worth grow together. As young people, we should be grateful for this era and work hard to make our own contribution."
+    ],
+    "outline": [
+      {"part": "第 1 段", "words": "28 词", "role": "照抄给定句 + 一句承接", "tip": "给定句是抽象论断，紧接一句“我身边就是这样”，把论点落到地面，同时为举例埋伏笔。"},
+      {"part": "第 2 段", "words": "51 词", "role": "两个原因（First / Second）", "tip": "不要把“机会多”写成空话，拆成具体领域：人工智能、新能源、航天。具体名词直接给分。"},
+      {"part": "第 3 段", "words": "34 词", "role": "个人经历举例", "tip": "四要素齐全：起点（小镇）→ 努力（考上大学）→ 结果（进公司带团队）→ 点题（虚拟语气扣题）。"},
+      {"part": "第 4 段", "words": "30 词", "role": "转折补充（Of course）", "tip": "只写机会多是单向论证，加一句“机会留给有准备的人”体现辩证，是拉开分差的关键。"},
+      {"part": "第 5 段", "words": "27 词", "role": "总结 + 号召", "tip": "一句凝练总结（grow together）+ 一句 As young people 的号召，干净收住。"}
+    ],
+    "tiers": [
+      {"label": "说“机会多”", "options": [
+        {"tier": "稳", "text": "There are more opportunities than before."},
+        {"tier": "加分", "text": "Young people now enjoy unprecedented opportunities."},
+        {"tier": "亮点", "text": "A wider door of opportunity has opened for my generation."}
+      ]},
+      {"label": "说“国家发展”", "options": [
+        {"tier": "稳", "text": "China has developed quickly."},
+        {"tier": "加分", "text": "China's rapid development has created vast space for personal growth."},
+        {"tier": "亮点", "text": "The nation's rise has paved the way for individual dreams."}
+      ]},
+      {"label": "说“实现自我价值”", "options": [
+        {"tier": "稳", "text": "realize their self-worth"},
+        {"tier": "加分", "text": "fulfill their potential / give full play to their talents"},
+        {"tier": "亮点", "text": "turn their personal value into a contribution to society"}
+      ]}
+    ],
+    "patterns": [
+      "分词状语开头：Born in a county town, she studied hard and entered a university in Shanghai.",
+      "虚拟语气点题：Without the opportunities brought by national progress, her dream would have remained a dream.",
+      "转折 + 条件：Of course, opportunities favor those who are prepared.",
+      "Only 倒装收尾：Only by improving ourselves can we turn these opportunities into real achievements."
+    ],
+    "pitfalls": [
+      "没照抄给定句：题目要求 copy the sentence given in quotes，必须一字不改放在第一句。",
+      "字数失控：低于 150 内容单薄，高于 200 直接扣分，控制在 180–195 最安全。",
+      "例子太笼统：✗ My friend is very successful　✓ Born in a county town, she entered a university in Shanghai and now leads a team in clean energy.",
+      "只有单向论证：只写机会多好、不写也要努力，深度不够。",
+      "时态混乱：国家发展用现在完成时，讲故事用一般过去时，讲道理用一般现在时。"
+    ]
+  }
+]
