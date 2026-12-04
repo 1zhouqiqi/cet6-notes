@@ -133,11 +133,12 @@
     color:var(--ink2); transition:color .2s; white-space:nowrap;
   }
   .tab.on, .sectab.on{color:var(--ink)}
-  /* 三段的 sectabs 单独处理滑块 */
-  .sectabs{grid-template-columns:repeat(3, 1fr)}
-  .sectabs::before{width:calc((100% - 4px)/3)}
+  /* 四段的 sectabs 单独处理滑块 */
+  .sectabs{grid-template-columns:repeat(4, 1fr)}
+  .sectabs::before{width:calc((100% - 4px)/4)}
   .sectabs[data-i="1"]::before{transform:translateX(100%)}
   .sectabs[data-i="2"]::before{transform:translateX(200%)}
+  .sectabs[data-i="3"]::before{transform:translateX(300%)}
   .short{display:none}
   .only-mobile{display:none}
 
@@ -516,6 +517,89 @@
   }
   body.dark .weg{border-left-color:rgba(255,255,255,.16)}
 
+  /* ── 作文 ── */
+  .ecard{
+    background:var(--card); -webkit-backdrop-filter:var(--glass); backdrop-filter:var(--glass);
+    border:.5px solid rgba(255,255,255,.85); border-radius:var(--r-card);
+    margin-bottom:11px; overflow:hidden; transition:.18s var(--ease);
+    box-shadow:0 1px 2px rgba(0,0,0,.05), 0 8px 24px rgba(0,0,0,.07), var(--hi);
+  }
+  body.dark .ecard{border-color:var(--line)}
+  .ehead{display:flex; align-items:center; gap:10px; padding:16px 19px; cursor:pointer; flex-wrap:wrap}
+  .ehead:hover{background:rgba(0,0,0,.02)}
+  body.dark .ehead:hover{background:rgba(255,255,255,.03)}
+  .eyear{
+    font-size:10.5px; font-weight:700; padding:3px 9px; border-radius:var(--r-pill);
+    color:var(--purple); background:var(--purple-bg); flex:0 0 auto; letter-spacing:.2px;
+  }
+  .etitle{font-size:18px; font-weight:600; letter-spacing:.2px}
+  .ewords{
+    font-size:12px; color:var(--ink3); margin-left:auto; font-weight:600;
+    background:rgba(120,120,128,.12); padding:3px 10px; border-radius:var(--r-pill);
+    font-variant-numeric:tabular-nums; flex:0 0 auto;
+  }
+  .earrow{color:var(--ink3); font-size:11px; transition:transform .22s var(--ease); flex:0 0 auto}
+  .ecard.open .earrow{transform:rotate(90deg); color:var(--accent)}
+  .ebody{display:none; padding:0 18px 18px; border-top:.5px solid var(--line2)}
+  .ecard.open .ebody{display:block}
+
+  .eprompt{
+    margin-top:14px; padding:13px 15px; border-radius:12px;
+    background:var(--blue-bg); border-left:3px solid var(--blue);
+    font-size:13px; line-height:1.75; color:var(--ink); font-style:italic;
+  }
+  .eprompt .k{font-style:normal; font-size:10.5px; font-weight:700; color:var(--blue); display:block; margin-bottom:5px; letter-spacing:.3px}
+
+  .esec{margin-top:18px}
+  .esec h4{
+    margin:0 0 9px; font-size:12px; font-weight:700; color:var(--ink3);
+    letter-spacing:.6px; display:flex; align-items:center; gap:8px;
+  }
+  .esec h4::after{content:""; flex:1; height:1px; background:var(--line2)}
+
+  .epara{
+    font-size:14px; line-height:1.85; color:var(--ink);
+    padding:11px 13px; border-radius:11px; background:rgba(0,0,0,.022);
+    margin-bottom:8px; position:relative; padding-left:34px;
+  }
+  body.dark .epara{background:rgba(255,255,255,.05)}
+  .epara .pn{
+    position:absolute; left:11px; top:11px; font-size:10.5px; font-weight:700;
+    color:var(--accent); width:16px; text-align:center;
+  }
+
+  .oitem{
+    border:.5px solid var(--line); border-radius:11px; padding:11px 13px;
+    margin-bottom:7px; background:var(--panel);
+  }
+  .oline{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap}
+  .opart{font-size:12.5px; font-weight:700; color:var(--accent)}
+  .owords{font-size:11.5px; color:var(--ink3); background:rgba(120,120,128,.12); padding:1px 7px; border-radius:5px}
+  .orole{font-size:13px; color:var(--ink); font-weight:600}
+  .otip{font-size:12.5px; color:var(--ink2); line-height:1.7; margin-top:6px}
+
+  .tiergrp{margin-bottom:10px}
+  .tierlabel{font-size:12.5px; font-weight:600; color:var(--ink2); margin-bottom:6px}
+  .tierrow{display:flex; gap:8px; align-items:flex-start; padding:6px 0; flex-wrap:wrap}
+  .tierbadge{
+    font-size:10.5px; font-weight:700; padding:2px 7px; border-radius:5px; flex:0 0 auto;
+  }
+  .tierbadge.稳{color:var(--green); background:var(--green-bg)}
+  .tierbadge.加分{color:var(--blue); background:var(--blue-bg)}
+  .tierbadge.亮点{color:var(--purple); background:var(--purple-bg)}
+  .tiertext{font-size:13px; color:var(--ink); line-height:1.65; flex:1; min-width:0}
+
+  .plist{margin:0; padding:0; list-style:none}
+  .plist li{
+    font-size:13px; line-height:1.75; color:var(--ink); padding-left:16px;
+    position:relative; margin-bottom:7px;
+  }
+  .plist li::before{
+    content:""; position:absolute; left:4px; top:8px; width:5px; height:5px;
+    border-radius:50%; background:var(--accent);
+  }
+  .plist.warn li::before{background:var(--orange)}
+
   /* ── 底部悬浮胶囊 ── */
   footer{
     position:fixed; left:50%; bottom:22px; transform:translateX(-50%); z-index:30;
@@ -633,9 +717,10 @@
         <span class="pill" id="statPill">0/0</span>
       </div>
       <nav class="sectabs" id="sectabs">
-        <button class="sectab on" data-sec="words"><span class="full">词组表达</span><span class="short">词组</span></button>
-        <button class="sectab" data-sec="sents">句子</button>
+        <button class="sectab on" data-sec="words"><span class="full">翻译表达</span><span class="short">表达</span></button>
+        <button class="sectab" data-sec="sents"><span class="full">翻译原句</span><span class="short">原句</span></button>
         <button class="sectab" data-sec="vocab"><span class="full">单词归纳</span><span class="short">单词</span></button>
+        <button class="sectab" data-sec="essay"><span class="full">作文表达</span><span class="short">作文</span></button>
       </nav>
       <span class="grow"></span>
       <nav class="tabs" id="viewtabs">
@@ -669,6 +754,7 @@
   <section id="viewNote" style="display:none"></section>
   <section id="viewSents" style="display:none"></section>
   <section id="viewWords" style="display:none"></section>
+  <section id="viewEssay" style="display:none"></section>
 </main>
 
 <footer>
@@ -691,6 +777,7 @@ let view = 'pick', activeTag = 'all', query = '';
 let openFolders = new Set(), openItems = new Set(), openGroups = new Set();
 let SEC = 'words', SENTS = [], openSents = new Set();
 let WORDS = [], openWords = new Set();
+let ESSAYS = [], openEssays = new Set();
 let MODE = 'server';   // server：本地 Python 服务；static：纯静态托管
 
 /* ── 静态模式：勾选存浏览器 ── */
@@ -954,16 +1041,20 @@ async function load() {
       SENTS = s.sentences || [];
       const w = await (await fetch('api/words', {cache:'no-store'})).json();
       WORDS = w.words || [];
-    } catch (e) { SENTS = SENTS || []; WORDS = WORDS || []; }
+      const es = await (await fetch('api/essays', {cache:'no-store'})).json();
+      ESSAYS = es.essays || [];
+    } catch (e) { SENTS = SENTS || []; WORDS = WORDS || []; ESSAYS = ESSAYS || []; }
   } else {
-    const [groups, sents, words, seed] = await Promise.all([
+    const [groups, sents, words, essays, seed] = await Promise.all([
       fetch('data.json', {cache:'no-store'}).then(r => r.json()),
       fetch('sentences.json', {cache:'no-store'}).then(r => r.json()).catch(() => []),
       fetch('words.json', {cache:'no-store'}).then(r => r.json()).catch(() => []),
+      fetch('essays.json', {cache:'no-store'}).then(r => r.json()).catch(() => []),
       fetch('seed.json', {cache:'no-store'}).then(r => r.json()).catch(() => null)
     ]);
     SENTS = sents || [];
     WORDS = words || [];
+    ESSAYS = essays || [];
     let saved = readSavedLocal();
     // 首次访问：用内置种子数据填满，之后以本地记录为准
     if (!Object.keys(saved).length && seed && seed.saved && Object.keys(seed.saved).length) {
@@ -991,16 +1082,62 @@ function applySec(){
   $('#viewNote').style.display = 'none';
   $('#viewSents').style.display = 'none';
   $('#viewWords').style.display = 'none';
+  $('#viewEssay').style.display = 'none';
   if (SEC === 'sents') {
     $('#viewSents').style.display = '';
     renderSents();
   } else if (SEC === 'vocab') {
     $('#viewWords').style.display = '';
     renderWords();
+  } else if (SEC === 'essay') {
+    $('#viewEssay').style.display = '';
+    renderEssays();
   } else {
     $('#viewPick').style.display = '';
     render();
   }
+}
+
+function renderEssays(){
+  const q = query.toLowerCase();
+  let html = '';
+  ESSAYS.forEach(e => {
+    if (q) {
+      const hay = (e.year + ' ' + e.set + ' ' + e.topic + ' ' + e.prompt + ' ' +
+        (e.essay || []).join(' ')).toLowerCase();
+      if (!hay.includes(q)) return;
+    }
+    const open = openEssays.has(e.id) ? 'open' : '';
+    const outline = (e.outline || []).map(o => `<div class="oitem">
+        <div class="oline"><span class="opart">${esc(o.part)}</span><span class="owords">${esc(o.words)}</span><span class="orole">${esc(o.role)}</span></div>
+        <div class="otip">${esc(o.tip)}</div>
+      </div>`).join('');
+    const tiers = (e.tiers || []).map(t => `<div class="tiergrp">
+        <div class="tierlabel">${esc(t.label)}</div>
+        ${(t.options || []).map(o => `<div class="tierrow"><span class="tierbadge ${esc(o.tier)}">${esc(o.tier)}</span><div class="tiertext">${esc(o.text)}</div></div>`).join('')}
+      </div>`).join('');
+    html += `<div class="ecard ${open}" data-id="${esc(e.id)}">
+      <div class="ehead">
+        <span class="eyear">${esc(e.year)} · ${esc(e.set)}</span>
+        <span class="etitle">${esc(e.topic)}</span>
+        <span class="ewords">${e.words} 词</span>
+        <span class="earrow">▶</span>
+      </div>
+      <div class="ebody">
+        <div class="eprompt"><span class="k">题目要求</span>${esc(e.prompt)}<br><span style="font-size:12px;color:var(--ink3);font-style:normal">${esc(e.require)}</span></div>
+
+        <div class="esec"><h4>范文</h4>
+          ${(e.essay || []).map((p, i) => `<div class="epara"><span class="pn">${i + 1}</span>${esc(p)}</div>`).join('')}
+        </div>
+
+        <div class="esec"><h4>逐段作用</h4>${outline}</div>
+        ${tiers ? `<div class="esec"><h4>三档替换表达</h4>${tiers}</div>` : ''}
+        ${(e.patterns || []).length ? `<div class="esec"><h4>可复用句型</h4><ul class="plist">${e.patterns.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>` : ''}
+        ${(e.pitfalls || []).length ? `<div class="esec"><h4>常见失分点</h4><ul class="plist warn">${e.pitfalls.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>` : ''}
+      </div>
+    </div>`;
+  });
+  $('#viewEssay').innerHTML = html || '<div class="empty">还没有作文</div>';
 }
 
 function renderWords(){
@@ -1326,7 +1463,7 @@ document.querySelectorAll('.sectab').forEach(b => b.addEventListener('click', ()
   b.classList.add('on');
   SEC = b.dataset.sec;
   const st = $('#sectabs');
-  if (st) st.dataset.i = SEC === 'sents' ? '1' : (SEC === 'vocab' ? '2' : '0');
+  if (st) st.dataset.i = SEC === 'sents' ? '1' : (SEC === 'vocab' ? '2' : (SEC === 'essay' ? '3' : '0'));
   applySec();
 }));
 
@@ -1346,6 +1483,15 @@ $('#viewWords').addEventListener('click', e => {
   card.classList.toggle('open');
   const id = card.dataset.id;
   if (card.classList.contains('open')) openWords.add(id); else openWords.delete(id);
+});
+
+$('#viewEssay').addEventListener('click', e => {
+  const head = e.target.closest('.ehead');
+  if (!head) return;
+  const card = head.parentElement;
+  card.classList.toggle('open');
+  const id = card.dataset.id;
+  if (card.classList.contains('open')) openEssays.add(id); else openEssays.delete(id);
 });
 
 $('#viewPick').addEventListener('click', e => {
