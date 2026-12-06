@@ -787,6 +787,13 @@ function readSavedLocal(){
 function writeSavedLocal(obj){
   localStorage.setItem('savedNotes', JSON.stringify(obj));
 }
+/* 用户主动移出的条目，避免被 seed 又加回来 */
+function readRemoved(){
+  try { return new Set(JSON.parse(localStorage.getItem('removedNotes') || '[]')); } catch (e) { return new Set(); }
+}
+function writeRemoved(s){
+  localStorage.setItem('removedNotes', JSON.stringify([...s]));
+}
 async function detectMode(){
   try {
     const r = await fetch('api/state', {cache:'no-store'});
@@ -1056,10 +1063,17 @@ async function load() {
     WORDS = words || [];
     ESSAYS = essays || [];
     let saved = readSavedLocal();
-    // 首次访问：用内置种子数据填满，之后以本地记录为准
-    if (!Object.keys(saved).length && seed && seed.saved && Object.keys(seed.saved).length) {
-      saved = seed.saved;
-      writeSavedLocal(saved);
+    // 每次都把 seed 里“新增的”合并进来（不覆盖已有的，也不碰用户主动移出的）
+    if (seed && seed.saved) {
+      const removed = readRemoved();
+      let changed = false;
+      Object.keys(seed.saved).forEach(k => {
+        if (!saved[k] && !removed.has(k)) {
+          saved[k] = seed.saved[k];
+          changed = true;
+        }
+      });
+      if (changed) writeSavedLocal(saved);
     }
     j = { groups: groups, saved: saved };
   }
@@ -1524,6 +1538,7 @@ $('#viewNote').addEventListener('click', async e => {
       await fetch('api/remove', {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ids:[id]})});
     } else {
       const s = readSavedLocal(); delete s[id]; writeSavedLocal(s);
+      const rm = readRemoved(); rm.add(id); writeRemoved(rm);
     }
     await load(); toast(`${id} 已移出`);
     return;
@@ -1563,6 +1578,7 @@ $('#saveBtn').addEventListener('click', async () => {
     const added = [];
     ids.forEach(i => { if (!s[i]) { s[i] = today; added.push(i); } });
     writeSavedLocal(s);
+    const rm = readRemoved(); ids.forEach(i => rm.delete(i)); writeRemoved(rm);
     j = { added, total: Object.keys(s).length };
   }
   selected.clear(); openItems.clear();
