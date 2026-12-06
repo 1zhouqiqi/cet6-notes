@@ -5052,7 +5052,7 @@
       {
         "id": "BB1",
         "en": "service-oriented",
-        "zh": "服务型的、面向服务的",
+        "zh": "服务型的",
         "pos": "adj.",
         "tag": "加分",
         "brief": "以“服务”为导向，政策文本高频",
@@ -5062,12 +5062,12 @@
           "The city has developed a service-oriented economy.",
           "A service-oriented approach puts customers' needs first."
         ],
-        "detail": "构词：service + oriented。作定语必须带连字符 a service-oriented government。同类：customer-oriented（以客户为中心的）。"
+        "detail": "构词：service + oriented。作定语必须带连字符 a service-oriented government。同类：customer-oriented（以客户为中心的）。 中文译法三选一：① 已成固定术语的机构、经济模式用「……型」——服务型政府、外向型经济；② 强调方向性的政策、战略、评价用「以……为导向的」——以市场为导向、以结果为导向；③ 主语是人、企业、教育时用「面向……的」——面向消费者的、面向就业的。作定语必须带连字符；作表语时不带：The economy is market oriented."
       },
       {
         "id": "BB2",
         "en": "people-oriented",
-        "zh": "以人为本的",
+        "zh": "以人为本的、以人民为导向的",
         "pos": "adj.",
         "tag": "亮点",
         "brief": "政策话语高频，与 people-centered 基本同义",
@@ -5077,7 +5077,7 @@
           "The new policy is people-oriented rather than economy-oriented.",
           "A people-oriented approach is essential to social harmony."
         ],
-        "detail": "与 people-centered 同义。辨析：-oriented 强调“导向”，-centered 强调“以……为中心”，两者常可互换。作定语带连字符。"
+        "detail": "与 people-centered 同义。辨析：-oriented 强调“导向”，-centered 强调“以……为中心”，两者常可互换。作定语带连字符。 译「以人为本的」比「以人民为导向的」更常见；与 people-centered 可互换，但 -oriented 强调政策导向，-centered 强调主体地位。"
       },
       {
         "id": "BB3",
@@ -5107,12 +5107,12 @@
           "Export-oriented industries create many jobs.",
           "The country is shifting from an export-oriented model to domestic demand."
         ],
-        "detail": "对比 domestic-oriented（内需导向的）。写经济转型类句子时，用这对概念能体现对比。"
+        "detail": "对比 domestic-oriented（内需导向的）。写经济转型类句子时，用这对概念能体现对比。 中文固定说「外向型经济」，不说「以外向为导向的经济」——这属于已成术语的一类。"
       },
       {
         "id": "BB5",
         "en": "exam-oriented",
-        "zh": "应试的",
+        "zh": "应试型的、以考试为导向的",
         "pos": "adj.",
         "tag": "亮点",
         "brief": "教育话题高频，与 quality-oriented 对立",
@@ -5122,12 +5122,12 @@
           "The reform aims to change the exam-oriented system.",
           "Students under exam-oriented pressure have little free time."
         ],
-        "detail": "教育话题高频。exam-oriented education（应试教育）与 quality-oriented education（素质教育）是一对，成对使用很出彩。"
+        "detail": "教育话题高频。exam-oriented education（应试教育）与 quality-oriented education（素质教育）是一对，成对使用很出彩。 中文常说「应试教育」或「应试型教育」，与 quality-oriented education（素质教育）成对。"
       },
       {
         "id": "BB6",
         "en": "money-oriented",
-        "zh": "以金钱为导向的",
+        "zh": "以金钱为导向的、金钱至上的",
         "pos": "adj.",
         "tag": "加分",
         "brief": "带贬义，批评价值观时用",
@@ -5157,7 +5157,7 @@
       {
         "id": "BB8",
         "en": "result-oriented",
-        "zh": "结果导向的",
+        "zh": "以结果为导向的",
         "pos": "adj.",
         "tag": "亮点",
         "brief": "管理与评价语境，看结果不看过程",
@@ -5167,12 +5167,12 @@
           "Result-oriented evaluation focuses on what is achieved.",
           "A result-oriented approach may ignore the process."
         ],
-        "detail": "对比 process-oriented（过程导向的）。写作中用一对能体现辩证思维：A result-oriented approach is efficient but may ignore the process."
+        "detail": "对比 process-oriented（过程导向的）。写作中用一对能体现辩证思维：A result-oriented approach is efficient but may ignore the process. 「以结果为导向的管理」比「结果型管理」自然，因为主语是管理方式而不是机构。"
       },
       {
         "id": "BB9",
         "en": "quality-oriented",
-        "zh": "质量导向的、素质的",
+        "zh": "以质量为导向的（素质教育）",
         "pos": "adj.",
         "tag": "加分",
         "brief": "与 exam-oriented 对立，教育改革高频",
@@ -5182,12 +5182,12 @@
           "Quality-oriented development replaces the pursuit of speed.",
           "The shift to quality-oriented growth takes time."
         ],
-        "detail": "与 exam-oriented 成对出现，写教育改革必用。经济语境对应 high-quality development（高质量发展）。"
+        "detail": "与 exam-oriented 成对出现，写教育改革必用。经济语境对应 high-quality development（高质量发展）。 教育领域译「素质教育」，经济领域译「以质量为导向的发展」，同一构词在不同语境下中文不同。"
       },
       {
         "id": "BB10",
         "en": "technology-oriented",
-        "zh": "技术导向的",
+        "zh": "以技术为导向的",
         "pos": "adj.",
         "tag": "加分",
         "brief": "产业与创新语境",
