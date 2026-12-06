@@ -5044,5 +5044,161 @@
         "detail": "固定并列，area 要加 s。高频搭配：the gap between urban and rural areas（城乡差距）、balanced development of urban and rural areas（城乡协调发展）。"
       }
     ]
+  },
+  {
+    "key": "47",
+    "title": "-oriented 系列",
+    "items": [
+      {
+        "id": "BB1",
+        "en": "service-oriented",
+        "zh": "服务型的、面向服务的",
+        "pos": "adj.",
+        "tag": "加分",
+        "brief": "以“服务”为导向，政策文本高频",
+        "obj": "a service-oriented government 服务型政府 / service-oriented industry 服务业 / service-oriented economy 服务型经济",
+        "egs": [
+          "China is working to build a service-oriented government.",
+          "The city has developed a service-oriented economy.",
+          "A service-oriented approach puts customers' needs first."
+        ],
+        "detail": "构词：service + oriented。作定语必须带连字符 a service-oriented government。同类：customer-oriented（以客户为中心的）。"
+      },
+      {
+        "id": "BB2",
+        "en": "people-oriented",
+        "zh": "以人为本的",
+        "pos": "adj.",
+        "tag": "亮点",
+        "brief": "政策话语高频，与 people-centered 基本同义",
+        "obj": "a people-oriented policy 以人为本的政策 / people-oriented development 以人为本的发展",
+        "egs": [
+          "China follows a people-oriented development strategy.",
+          "The new policy is people-oriented rather than economy-oriented.",
+          "A people-oriented approach is essential to social harmony."
+        ],
+        "detail": "与 people-centered 同义。辨析：-oriented 强调“导向”，-centered 强调“以……为中心”，两者常可互换。作定语带连字符。"
+      },
+      {
+        "id": "BB3",
+        "en": "market-oriented",
+        "zh": "以市场为导向的",
+        "pos": "adj.",
+        "tag": "加分",
+        "brief": "经济类高频，配 economy / reform",
+        "obj": "a market-oriented economy 市场经济 / market-oriented reform 市场化改革",
+        "egs": [
+          "China has developed a market-oriented economy.",
+          "The reform is market-oriented rather than government-led.",
+          "Market-oriented policies encourage competition."
+        ],
+        "detail": "经济文本高频。同类：market-driven（市场驱动的）。作定语带连字符；作表语时不带：The economy is market oriented."
+      },
+      {
+        "id": "BB4",
+        "en": "export-oriented",
+        "zh": "外向型的",
+        "pos": "adj.",
+        "tag": "加分",
+        "brief": "描述以出口为导向的经济模式",
+        "obj": "an export-oriented economy 外向型经济 / export-oriented industry 出口导向产业",
+        "egs": [
+          "The region has an export-oriented economy.",
+          "Export-oriented industries create many jobs.",
+          "The country is shifting from an export-oriented model to domestic demand."
+        ],
+        "detail": "对比 domestic-oriented（内需导向的）。写经济转型类句子时，用这对概念能体现对比。"
+      },
+      {
+        "id": "BB5",
+        "en": "exam-oriented",
+        "zh": "应试的",
+        "pos": "adj.",
+        "tag": "亮点",
+        "brief": "教育话题高频，与 quality-oriented 对立",
+        "obj": "exam-oriented education 应试教育 / an exam-oriented system 应试体制",
+        "egs": [
+          "Exam-oriented education has been widely criticized.",
+          "The reform aims to change the exam-oriented system.",
+          "Students under exam-oriented pressure have little free time."
+        ],
+        "detail": "教育话题高频。exam-oriented education（应试教育）与 quality-oriented education（素质教育）是一对，成对使用很出彩。"
+      },
+      {
+        "id": "BB6",
+        "en": "money-oriented",
+        "zh": "以金钱为导向的",
+        "pos": "adj.",
+        "tag": "加分",
+        "brief": "带贬义，批评价值观时用",
+        "obj": "money-oriented values 金钱至上的价值观 / a money-oriented society 金钱社会",
+        "egs": [
+          "Some criticize the money-oriented values of modern society.",
+          "A money-oriented approach harms trust between people.",
+          "We should not judge success in a money-oriented way."
+        ],
+        "detail": "多带贬义，用于批评价值观。同类：profit-oriented（以盈利为导向的）。作定语带连字符。"
+      },
+      {
+        "id": "BB7",
+        "en": "profit-oriented",
+        "zh": "以盈利为导向的",
+        "pos": "adj.",
+        "tag": "加分",
+        "brief": "商务语境，中性偏贬",
+        "obj": "a profit-oriented company 以盈利为导向的公司 / profit-oriented behavior 逐利行为",
+        "egs": [
+          "Companies are naturally profit-oriented.",
+          "Profit-oriented decisions may harm the environment.",
+          "Some hospitals have become too profit-oriented."
+        ],
+        "detail": "中性偏贬。对比 public-oriented（面向公共利益的）。商务与批评类文本常用。"
+      },
+      {
+        "id": "BB8",
+        "en": "result-oriented",
+        "zh": "结果导向的",
+        "pos": "adj.",
+        "tag": "亮点",
+        "brief": "管理与评价语境，看结果不看过程",
+        "obj": "a result-oriented approach 结果导向的方法 / result-oriented management 结果管理",
+        "egs": [
+          "The company adopts a result-oriented management style.",
+          "Result-oriented evaluation focuses on what is achieved.",
+          "A result-oriented approach may ignore the process."
+        ],
+        "detail": "对比 process-oriented（过程导向的）。写作中用一对能体现辩证思维：A result-oriented approach is efficient but may ignore the process."
+      },
+      {
+        "id": "BB9",
+        "en": "quality-oriented",
+        "zh": "质量导向的、素质的",
+        "pos": "adj.",
+        "tag": "加分",
+        "brief": "与 exam-oriented 对立，教育改革高频",
+        "obj": "quality-oriented education 素质教育 / quality-oriented development 质量导向发展",
+        "egs": [
+          "China is promoting quality-oriented education.",
+          "Quality-oriented development replaces the pursuit of speed.",
+          "The shift to quality-oriented growth takes time."
+        ],
+        "detail": "与 exam-oriented 成对出现，写教育改革必用。经济语境对应 high-quality development（高质量发展）。"
+      },
+      {
+        "id": "BB10",
+        "en": "technology-oriented",
+        "zh": "技术导向的",
+        "pos": "adj.",
+        "tag": "加分",
+        "brief": "产业与创新语境",
+        "obj": "a technology-oriented company 技术导向型企业 / technology-oriented strategy 技术导向战略",
+        "egs": [
+          "The city is building a technology-oriented economy.",
+          "Technology-oriented firms invest heavily in research.",
+          "A technology-oriented strategy requires long-term funding."
+        ],
+        "detail": "产业与创新语境。同类：innovation-oriented（创新驱动的）、research-oriented（研究型的）。"
+      }
+    ]
   }
 ]
