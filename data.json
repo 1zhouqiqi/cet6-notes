@@ -4651,5 +4651,398 @@
         "detail": "两个高频义项：① 减轻（痛苦、负担、压力）；② 解除职务（relieve sb of duty）。被动 be relieved 还可表示“感到宽慰”。"
       }
     ]
+  },
+  {
+    "key": "44",
+    "title": "政治与政策",
+    "items": [
+      {
+        "id": "AY1",
+        "en": "the Chinese government",
+        "zh": "中国政府",
+        "pos": "n.",
+        "tag": "稳",
+        "brief": "特指中国政府，前面必须加 the；一般不写复数",
+        "obj": "the Chinese government has... / the Chinese government's policy 中国政府的政策 / local governments 地方政府",
+        "egs": [
+          "The Chinese government attaches great importance to education.",
+          "The Chinese government has taken a series of measures to reduce poverty.",
+          "Local governments also play an important role."
+        ],
+        "detail": "特指，前面必须加 the。指“政府”这一机构时用单数；只有“多国政府”才用 governments。中文“我国政府”译 the Chinese government 或 our government，不写 China government。"
+      },
+      {
+        "id": "AY2",
+        "en": "a series of measures / initiatives",
+        "zh": "一系列措施",
+        "pos": "phr.",
+        "tag": "稳",
+        "brief": "series 单复数同形；measure 可数，必须加 s",
+        "obj": "a series of measures to do sth / a series of initiatives 一系列举措 / take measures 采取措施",
+        "egs": [
+          "The government has taken a series of measures to protect the environment.",
+          "A series of measures were introduced last year.",
+          "These initiatives have produced good results."
+        ],
+        "detail": "series 单复数同形（a series / two series），of 后接复数名词。谓语用单数或复数都不算错，考试用单数更稳。initiatives 比 measures 更强调“主动举措”。不会写 a series of 时退一步用 many measures，能保底但拿不到分。"
+      },
+      {
+        "id": "AY3",
+        "en": "a series of policies",
+        "zh": "一系列政策",
+        "pos": "n.",
+        "tag": "稳",
+        "brief": "policy 可数，表“许多”必须加 s",
+        "obj": "a series of policies on... 关于……的一系列政策 / carry out policies 实施政策",
+        "egs": [
+          "The government has introduced a series of policies to support small businesses.",
+          "These policies have helped farmers increase their income.",
+          "A series of policies were adopted to boost the economy."
+        ],
+        "detail": "policy 是可数名词，泛指多项政策必须写 policies，单个政策是 a policy。注意 policy（政策）、politics（政治）、police（警察）三者别混。"
+      },
+      {
+        "id": "AY4",
+        "en": "take a series of measures",
+        "zh": "采取一系列措施",
+        "pos": "phr.",
+        "tag": "稳",
+        "brief": "固定动宾搭配，动词用 take，不用 make",
+        "obj": "take measures to do sth / take effective measures 采取有效措施 / measures should be taken 应采取措施",
+        "egs": [
+          "The government has taken a series of measures to improve air quality.",
+          "We must take effective measures to protect wild animals.",
+          "Measures should be taken to prevent the spread of the disease."
+        ],
+        "detail": "动词固定用 take（采取），不写 make measures。结构 take measures to do sth。被动式 Measures should be taken to... 是六级作文的万能句。"
+      },
+      {
+        "id": "AY5",
+        "en": "policy guidance",
+        "zh": "政策引导",
+        "pos": "n.",
+        "tag": "加分",
+        "brief": "名词短语，guidance 不可数，不加 s、不加 a",
+        "obj": "under the policy guidance of... 在……的政策引导下 / provide policy guidance 提供政策引导",
+        "egs": [
+          "Under the policy guidance of the government, the industry has grown rapidly.",
+          "The country provides policy guidance for green development.",
+          "Policy guidance plays a key role in rural revitalization."
+        ],
+        "detail": "guidance 是不可数名词。同类表达：under the leadership of（在……领导下）、under the guidance of（在……指导下）。"
+      },
+      {
+        "id": "AY6",
+        "en": "basic national policy",
+        "zh": "基本国策",
+        "pos": "n.",
+        "tag": "加分",
+        "brief": "固定译法，basic 比 fundamental 更常见",
+        "obj": "a basic national policy / adhere to the basic national policy 坚持基本国策",
+        "egs": [
+          "Family planning was once a basic national policy of China.",
+          "Protecting the environment is a basic national policy.",
+          "The country adheres to its basic national policies."
+        ],
+        "detail": "固定译法。动词常配 adhere to（坚持）、carry out（执行）。写“环境保护是一项基本国策”用这个结构最标准。"
+      },
+      {
+        "id": "AY7",
+        "en": "national conditions",
+        "zh": "国情",
+        "pos": "n.",
+        "tag": "稳",
+        "brief": "一般用复数 conditions，因“国情”包含多方面",
+        "obj": "China's national conditions / according to national conditions 根据国情 / take into account 考虑",
+        "egs": [
+          "Policies must be made according to China's national conditions.",
+          "Every country has its own national conditions.",
+          "We should take national conditions into account when making plans."
+        ],
+        "detail": "一般用复数 conditions，单数 national condition 很少见。常配 according to（根据）、take into account（把……考虑在内）。"
+      }
+    ]
+  },
+  {
+    "key": "45",
+    "title": "国家与发展",
+    "items": [
+      {
+        "id": "AZ1",
+        "en": "the country's modernization process",
+        "zh": "国家现代化进程",
+        "pos": "n.",
+        "tag": "稳",
+        "brief": "两种写法都行：the country's... 或 the modernization process of the country",
+        "obj": "accelerate the modernization process 加快现代化进程 / push forward 推进",
+        "egs": [
+          "Science and technology have greatly accelerated the country's modernization process.",
+          "The modernization process of the country has entered a new stage.",
+          "Reform has pushed forward the modernization process."
+        ],
+        "detail": "两种写法都对：the country's modernization process 更简洁，the modernization process of the country 更正式。动词配 accelerate（加快）、push forward（推进）。"
+      },
+      {
+        "id": "AZ2",
+        "en": "comprehensive national strength",
+        "zh": "综合国力",
+        "pos": "n.",
+        "tag": "亮点",
+        "brief": "固定译法，strength 此处不可数",
+        "obj": "enhance comprehensive national strength 增强综合国力 / increase 提升",
+        "egs": [
+          "China's comprehensive national strength has increased significantly.",
+          "Education is the foundation for enhancing comprehensive national strength.",
+          "The country has made great progress in comprehensive national strength."
+        ],
+        "detail": "固定译法。comprehensive（综合的）是最标准的修饰词，换 overall 可以但不地道。strength 此处不可数，不加 s。"
+      },
+      {
+        "id": "AZ3",
+        "en": "international influence",
+        "zh": "国际影响力",
+        "pos": "n.",
+        "tag": "稳",
+        "brief": "influence 作“影响力”时不可数",
+        "obj": "enhance / expand international influence 提升国际影响力 / influence on 对……的影响",
+        "egs": [
+          "China's international influence has grown rapidly.",
+          "The country is expanding its international influence through cooperation.",
+          "Culture plays an important role in enhancing international influence."
+        ],
+        "detail": "influence 作“影响力”时不可数，不加 s。动词配 enhance、expand、increase。注意 influence on sth（对……的影响）介词用 on。"
+      },
+      {
+        "id": "AZ4",
+        "en": "the Chinese Dream",
+        "zh": "中国梦",
+        "pos": "n.",
+        "tag": "稳",
+        "brief": "专有名词，首字母大写，前面加 the",
+        "obj": "realize the Chinese Dream 实现中国梦 / the Chinese Dream of national rejuvenation",
+        "egs": [
+          "The Chinese Dream is the dream of national rejuvenation.",
+          "Young people should work hard to realize the Chinese Dream.",
+          "The Chinese Dream belongs to every Chinese person."
+        ],
+        "detail": "专有名词，Chinese 与 Dream 首字母大写，前面有 the。完整说法 the Chinese Dream of national rejuvenation。注：与 09 组 H8 内容相同，此处按政策语境重复收录。"
+      },
+      {
+        "id": "AZ5",
+        "en": "international cooperation",
+        "zh": "国际合作",
+        "pos": "n.",
+        "tag": "稳",
+        "brief": "不可数，动词配 strengthen / promote",
+        "obj": "strengthen international cooperation 加强国际合作 / in cooperation with 与……合作",
+        "egs": [
+          "China attaches great importance to international cooperation.",
+          "International cooperation is essential to solving global problems.",
+          "The two countries have strengthened cooperation in science and technology."
+        ],
+        "detail": "cooperation 不可数，不加 s。动词配 strengthen、promote、enhance。固定短语 in cooperation with（与……合作）。"
+      },
+      {
+        "id": "AZ6",
+        "en": "peaceful development",
+        "zh": "和平发展",
+        "pos": "n.",
+        "tag": "加分",
+        "brief": "政策话语高频，常与 path of 搭配",
+        "obj": "the path of peaceful development 和平发展道路 / pursue peaceful development 走和平发展道路",
+        "egs": [
+          "China remains on the path of peaceful development.",
+          "The country pursues peaceful development and opposes hegemony.",
+          "Peaceful development benefits both China and the world."
+        ],
+        "detail": "六级翻译高频。常配 the path of（……道路）、pursue（追求）。同类：the path of sustainable development（可持续发展道路）。"
+      },
+      {
+        "id": "AZ7",
+        "en": "national image",
+        "zh": "国家形象",
+        "pos": "n.",
+        "tag": "加分",
+        "brief": "image 作“形象”时不可数",
+        "obj": "improve the national image 提升国家形象 / build a positive national image",
+        "egs": [
+          "Cultural exchanges help improve the national image.",
+          "Every citizen can contribute to the national image.",
+          "The country has built a positive national image."
+        ],
+        "detail": "image 作“形象”时不可数，不加 s。动词配 improve、enhance、build。注意 image 另有“图像、影像”义，看语境。"
+      },
+      {
+        "id": "AZ8",
+        "en": "national security",
+        "zh": "国家安全",
+        "pos": "n.",
+        "tag": "稳",
+        "brief": "security 不可数，不加 s",
+        "obj": "safeguard national security 维护国家安全 / national security strategy 国家安全战略",
+        "egs": [
+          "Every country has the right to protect its national security.",
+          "Safeguarding national security is the duty of every citizen.",
+          "The law aims to protect national security."
+        ],
+        "detail": "security 不可数。动词配 safeguard（维护）、protect（保护）。注意与美式 homeland security（国土安全）区分。"
+      }
+    ]
+  },
+  {
+    "key": "46",
+    "title": "社会与民生",
+    "items": [
+      {
+        "id": "BA1",
+        "en": "social security system",
+        "zh": "社会保障体系",
+        "pos": "n.",
+        "tag": "稳",
+        "brief": "固定说法，system 可数，前面加 the",
+        "obj": "improve the social security system / a sound social security system 健全的社会保障体系",
+        "egs": [
+          "China has built a comprehensive social security system.",
+          "The social security system covers both urban and rural residents.",
+          "Improving the social security system is essential to social stability."
+        ],
+        "detail": "固定说法。常配 improve（完善）、build（建立）、perfect（健全）、comprehensive（全面的）。"
+      },
+      {
+        "id": "BA2",
+        "en": "rights and interests",
+        "zh": "权益",
+        "pos": "n.",
+        "tag": "稳",
+        "brief": "固定并列，两个词都要用复数",
+        "obj": "protect people's rights and interests 保护人们的权益 / safeguard one's rights and interests",
+        "egs": [
+          "The law protects the rights and interests of consumers.",
+          "Workers should learn to safeguard their own rights and interests.",
+          "The policy aims to protect the rights and interests of farmers."
+        ],
+        "detail": "固定搭配，right 与 interest 都必须加 s。辨析：right 是“权利”，power 是“权力”（当局的），interest 单数指“兴趣”、复数才是“利益”。"
+      },
+      {
+        "id": "BA3",
+        "en": "protect people's rights and interests",
+        "zh": "保护人们的权益",
+        "pos": "phr.",
+        "tag": "稳",
+        "brief": "动宾结构，动词配 protect 或 safeguard（后者更正式）",
+        "obj": "protect the rights and interests of... / safeguard rights and interests / legitimate rights 合法权益",
+        "egs": [
+          "The government must protect people's rights and interests.",
+          "New laws were passed to protect the rights and interests of migrant workers.",
+          "We should protect the legitimate rights and interests of consumers."
+        ],
+        "detail": "动词配 protect（保护）或 safeguard（维护）。加 legitimate（合法的）能提档：legitimate rights and interests 合法权益。"
+      },
+      {
+        "id": "BA4",
+        "en": "people-centered development philosophy",
+        "zh": "以人民为中心的发展思想",
+        "pos": "n.",
+        "tag": "亮点",
+        "brief": "官方固定译法，people-centered 必须带连字符",
+        "obj": "uphold the people-centered development philosophy 坚持 / follow 遵循",
+        "egs": [
+          "China follows a people-centered development philosophy.",
+          "The people-centered development philosophy puts people's well-being first.",
+          "This philosophy has guided the country's social policies."
+        ],
+        "detail": "官方固定译法。people-centered 带连字符，是复合形容词。philosophy 在此指“理念、指导思想”，不是“哲学”。同类：people-oriented（以人为本的）。"
+      },
+      {
+        "id": "BA5",
+        "en": "service-oriented government",
+        "zh": "服务型政府",
+        "pos": "n.",
+        "tag": "加分",
+        "brief": "oriented 带连字符，与名词构成复合形容词",
+        "obj": "build a service-oriented government 建设服务型政府",
+        "egs": [
+          "China is working to build a service-oriented government.",
+          "A service-oriented government puts people's needs first.",
+          "The reform aims to turn the government into a service-oriented one."
+        ],
+        "detail": "oriented 带连字符构成复合形容词。同类：market-oriented（以市场为导向的）、export-oriented（外向型的）。"
+      },
+      {
+        "id": "BA6",
+        "en": "social governance",
+        "zh": "社会治理",
+        "pos": "n.",
+        "tag": "亮点",
+        "brief": "governance 不可数；与 government（政府）不是一回事",
+        "obj": "improve social governance 完善社会治理 / social governance system 社会治理体系",
+        "egs": [
+          "China is improving its social governance system.",
+          "Public participation is important for social governance.",
+          "Better social governance leads to a more harmonious society."
+        ],
+        "detail": "governance 是“治理（方式、能力）”，government 是“政府（机构）”，两者不能互换。这是政策文本的高频区分点，写错会失分。"
+      },
+      {
+        "id": "BA7",
+        "en": "social stability",
+        "zh": "社会稳定",
+        "pos": "n.",
+        "tag": "稳",
+        "brief": "stability 不可数，不加 s",
+        "obj": "maintain social stability 维护社会稳定 / ensure 确保 / threaten 威胁",
+        "egs": [
+          "Economic development helps maintain social stability.",
+          "Social stability is the foundation of people's happiness.",
+          "The government attaches great importance to social stability."
+        ],
+        "detail": "stability 不可数。动词配 maintain（维护）、ensure（确保）、threaten（威胁）。"
+      },
+      {
+        "id": "BA8",
+        "en": "social fairness and justice",
+        "zh": "社会公平和正义",
+        "pos": "n.",
+        "tag": "加分",
+        "brief": "固定并列，两词都不可数，顺序固定",
+        "obj": "promote social fairness and justice 促进社会公平正义 / safeguard 维护",
+        "egs": [
+          "Education is key to social fairness and justice.",
+          "The law aims to promote social fairness and justice.",
+          "Everyone should have equal access to social fairness and justice."
+        ],
+        "detail": "固定并列，fairness 与 justice 都不可数。动词配 promote（促进）、safeguard（维护）。顺序固定：先说公平、后说正义。"
+      },
+      {
+        "id": "BA9",
+        "en": "public participation",
+        "zh": "公共参与、公众参与",
+        "pos": "n.",
+        "tag": "亮点",
+        "brief": "participation 不可数，介词用 in",
+        "obj": "public participation in... 对……的公众参与 / encourage public participation 鼓励公众参与",
+        "egs": [
+          "Public participation is essential to environmental protection.",
+          "The government encourages public participation in decision-making.",
+          "Public participation makes policies more effective."
+        ],
+        "detail": "participation 不可数，介词固定用 in（participation in sth）。动词配 encourage（鼓励）、promote（促进）。"
+      },
+      {
+        "id": "BA10",
+        "en": "urban and rural areas",
+        "zh": "城乡地区",
+        "pos": "n.",
+        "tag": "稳",
+        "brief": "固定并列，area 必须加 s",
+        "obj": "in urban and rural areas / the gap between urban and rural areas 城乡差距 / balanced development 城乡协调发展",
+        "egs": [
+          "The gap between urban and rural areas is narrowing.",
+          "Education resources are unevenly distributed in urban and rural areas.",
+          "The policy benefits people in both urban and rural areas."
+        ],
+        "detail": "固定并列，area 要加 s。高频搭配：the gap between urban and rural areas（城乡差距）、balanced development of urban and rural areas（城乡协调发展）。"
+      }
+    ]
   }
 ]
